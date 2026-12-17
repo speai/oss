@@ -4,15 +4,7 @@ main { padding: 26px 0 36px; }
 .page-head { padding: 12px 0 8px; }
 .page-head .eyebrow,
 .kicker {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin: 0 0 10px;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  color: var(--accent, #22c55e);
-  text-transform: uppercase;
+  display: flex; align-items: center; gap: 8px; margin: 0 0 10px;
 }
 .page-head .eyebrow::before,
 .kicker::before {
@@ -70,9 +62,7 @@ main { padding: 26px 0 36px; }
   letter-spacing: -0.02em;
 }
 .section-head a {
-  color: var(--accent, #22c55e);
-  font-size: 13px;
-  text-decoration: none;
+  font-size: 13px; text-decoration: none;
 }
 .section-head .sub {
   color: var(--ink-dim, rgba(235, 235, 245, 0.6));
