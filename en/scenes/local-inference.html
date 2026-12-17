@@ -1,8 +1,6 @@
 <!DOCTYPE html>
-
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Local Inference &amp; Serving | OSS</title>
@@ -18,11 +16,12 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
-<link href="/oss.css" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Local Inference & Serving | OSS","description":"Run models on hardware you control: check quantisation, memory fit, concurrency and serving API before choosing.","url":"https://oss.specul.com/en/scenes/local-inference.html","inLanguage":"en","isPartOf":{"@type":"WebSite","url":"https://oss.specul.com/en/scenes/local-inference.html"}}</script>
-<meta content="Local Inference &amp; Serving | OSS" name="twitter:title"/><meta content="Run models on hardware you control: check quantisation, memory fit, concurrency and serving API before choosing." name="twitter:description"/><meta content="index,follow" name="robots"/><link href="https://oss.specul.com/en/scenes/local-inference.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/local-inference.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/scenes/local-inference.html" hreflang="x-default" rel="alternate"/></head>
+<link href="/oss.css?v=07e5c0fa" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Local Inference & Serving | OSS","description":"Run models on hardware you control: check quantisation, memory fit, concurrency and serving API before choosing.","url":"https://oss.specul.com/en/scenes/local-inference.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<meta content="Local Inference &amp; Serving | OSS" name="twitter:title"/><meta content="Run models on hardware you control: check quantisation, memory fit, concurrency and serving API before choosing." name="twitter:description"/><link href="https://oss.specul.com/scenes/local-inference.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/scenes/local-inference.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/local-inference.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -34,14 +33,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -59,24 +58,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/scenes/local-inference.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/scenes/local-inference.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -107,10 +106,10 @@
 <a class="btn" href="/en/compare.html?ids=ollama,llama-cpp,vllm">Compare first 3</a>
 <a class="btn" href="../index.html">Home</a>
 </div>
-<div class="stats"><div><b>15</b><span>selected repos</span></div><div><b>For privacy-sensitive work, offline use or predictable long-running cost.</b><span>Who it is for</span></div></div>
+<div class="stats"><div><b>18</b><span>selected repos</span></div><div><b>For privacy-sensitive work, offline use or predictable long-running cost.</b><span>Who it is for</span></div></div>
 <div class="section-head"><h2>How to choose</h2></div>
 <div class="note">• First local run: Ollama; production serving: vLLM or SGLang.<br/>• Mac or small VRAM: check quantised formats and unified memory.<br/>• Measure tokens/s and time-to-first-token on your own workload.<br/><b>Not for: </b>Do not assume a 7B model replaces a frontier model on hard reasoning.</div>
-<div class="section-head"><h2>15 repos</h2><span class="sub">Ordered by onboarding, not stars</span></div>
+<div class="section-head"><h2>18 repos</h2><span class="sub">Ordered by onboarding, not stars</span></div>
 <div class="repo-grid"><article class="repo-card" data-id="ollama" data-lang="Go" data-license="permissive" data-scene="local-inference" data-search="ollama 一条命令拉模型、跑本地推理，自带模型库与 openai 兼容 api。 go mit 本地推理" data-tier="start">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-start">Start here</span></div>
 <h3 class="repo-name"><a href="/en/repos/ollama.html">Ollama</a></h3>
@@ -118,11 +117,11 @@
 <p>Pull and run local models with one command, with a built-in model library and an OpenAI-compatible API.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Go</dd></div>
-<div><dt>Licence</dt><dd>MIT</dd></div>
+<div><dt>License</dt><dd>MIT</dd></div>
 <div><dt>Stars</dt><dd>187.6k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-18</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-18</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/ollama.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/ollama.html">View repo card →</a>
 </article><article class="repo-card" data-id="llama-cpp" data-lang="C++" data-license="permissive" data-scene="local-inference" data-search="llama.cpp c/c++ 推理引擎，cpu、apple silicon、消费级 gpu 都能跑，量化格式丰富。 c++ mit gguf" data-tier="local">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-local">Local-first</span></div>
 <h3 class="repo-name"><a href="/en/repos/llama-cpp.html">llama.cpp</a></h3>
@@ -130,11 +129,11 @@
 <p>A C/C++ inference engine that runs on CPUs, Apple Silicon and consumer GPUs, with a wide range of quantisation formats.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>C++</dd></div>
-<div><dt>Licence</dt><dd>MIT</dd></div>
+<div><dt>License</dt><dd>MIT</dd></div>
 <div><dt>Stars</dt><dd>135.6k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-18</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-18</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/llama-cpp.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/llama-cpp.html">View repo card →</a>
 </article><article class="repo-card" data-id="vllm" data-lang="Python" data-license="permissive" data-scene="local-inference" data-search="vllm 高吞吐推理与服务引擎，pagedattention、连续批处理、多卡并行。 python/c++ apache-2.0 高吞吐" data-tier="scale">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-scale">Scale / performance</span></div>
 <h3 class="repo-name"><a href="/en/repos/vllm.html">vLLM</a></h3>
@@ -142,11 +141,11 @@
 <p>A high-throughput inference and serving engine with PagedAttention, continuous batching and multi-GPU support.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>97.2k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-18</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-18</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/vllm.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/vllm.html">View repo card →</a>
 </article><article class="repo-card" data-id="sglang" data-lang="Python" data-license="permissive" data-scene="local-inference" data-search="sglang 高性能推理运行时，擅长结构化生成、前缀缓存与多卡服务。 python apache-2.0 高性能" data-tier="scale">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-scale">Scale / performance</span></div>
 <h3 class="repo-name"><a href="/en/repos/sglang.html">SGLang</a></h3>
@@ -154,11 +153,11 @@
 <p>A high-performance inference runtime strong at structured generation, prefix caching and multi-GPU serving.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>39.0k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-19</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-19</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/sglang.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/sglang.html">View repo card →</a>
 </article><article class="repo-card" data-id="localai" data-lang="Go" data-license="permissive" data-scene="local-inference" data-search="localai 本地 openai 兼容 api，支持文本、图像、语音等多模态后端。 go mit openai 兼容" data-tier="local">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-local">Local-first</span></div>
 <h3 class="repo-name"><a href="/en/repos/localai.html">LocalAI</a></h3>
@@ -166,11 +165,11 @@
 <p>A local OpenAI-compatible API supporting text, image and speech backends.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Go</dd></div>
-<div><dt>Licence</dt><dd>MIT</dd></div>
+<div><dt>License</dt><dd>MIT</dd></div>
 <div><dt>Stars</dt><dd>50.4k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-18</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-18</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/localai.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/localai.html">View repo card →</a>
 </article><article class="repo-card" data-id="tgi" data-lang="Python" data-license="permissive" data-scene="local-inference" data-search="text generation inference hugging face 的生产级文本生成服务，支持张量并行、量化与流式输出。 rust/python apache-2.0 hf 生态" data-tier="prod">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/tgi.html">Text Generation Inference</a></h3>
@@ -178,11 +177,11 @@
 <p>Hugging Face’s production text-generation service with tensor parallelism, quantisation and streaming.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>10.9k</dd></div>
-<div><dt>Updated</dt><dd>2026-03-21</dd></div>
+<div><dt>Latest updates</dt><dd>2026-03-21</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/tgi.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/tgi.html">View repo card →</a>
 </article><article class="repo-card" data-id="tensorrt-llm" data-lang="Python" data-license="permissive" data-scene="local-inference" data-search="tensorrt-llm nvidia 的 llm 推理优化栈：自定义 kernel、量化、in-flight batching 与多卡并行，面向生产吞吐。 c++/python apache-2.0 nvidia" data-tier="scale">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-scale">Scale / performance</span></div>
 <h3 class="repo-name"><a href="/en/repos/tensorrt-llm.html">TensorRT-LLM</a></h3>
@@ -190,11 +189,11 @@
 <p>NVIDIA’s LLM inference optimisation stack: custom kernels, quantisation, in-flight batching and multi-GPU for production throughput.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>15.1k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-20</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-20</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/tensorrt-llm.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/tensorrt-llm.html">View repo card →</a>
 </article><article class="repo-card" data-id="textgen-webui" data-lang="Python" data-license="strong" data-scene="local-inference" data-search="text generation webui 本地 llm 的 web 界面，支持 llama.cpp、transformers、exllama 等后端，模型加载、角色对话与扩展都在一个页面里。 python agpl-3.0 webui" data-tier="local">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-local">Local-first</span></div>
 <h3 class="repo-name"><a href="/en/repos/textgen-webui.html">Text Generation WebUI</a></h3>
@@ -202,11 +201,11 @@
 <p>A local LLM web UI supporting llama.cpp, Transformers and ExLlama backends, with model loading, chat and extensions on one page.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>AGPL-3.0</dd></div>
+<div><dt>License</dt><dd>AGPL-3.0</dd></div>
 <div><dt>Stars</dt><dd>47.7k</dd></div>
-<div><dt>Updated</dt><dd>2026-08-17</dd></div>
+<div><dt>Latest updates</dt><dd>2026-08-17</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/textgen-webui.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/textgen-webui.html">View repo card →</a>
 </article><article class="repo-card" data-id="open-webui" data-lang="Svelte" data-license="other" data-scene="local-inference" data-search="open webui 自托管 ai 聊天/工作台：接 ollama 与 openai 兼容 api，带 rag、联网搜索、多用户权限与工具扩展。 svelte 自定义许可 自托管 rag 多用户" data-tier="prod">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/open-webui.html">Open WebUI</a></h3>
@@ -214,11 +213,11 @@
 <p>A self-hosted AI chat and workbench for Ollama and OpenAI-compatible APIs, with RAG, web search, multi-user permissions and tool extensions.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Svelte</dd></div>
-<div><dt>Licence</dt><dd>NOASSERTION</dd></div>
+<div><dt>License</dt><dd>NOASSERTION</dd></div>
 <div><dt>Stars</dt><dd>159.1k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-19</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-19</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/open-webui.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/open-webui.html">View repo card →</a>
 </article><article class="repo-card" data-id="lmdeploy" data-lang="Python" data-license="permissive" data-scene="local-inference" data-search="lmdeploy 高吞吐 llm 推理与部署工具，提供 turbomind/pytorch 引擎、kv 量化、多卡并行和 openai 兼容 api。 python apache-2.0 推理服务 量化 openai api" data-tier="prod">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/lmdeploy.html">LMDeploy</a></h3>
@@ -226,11 +225,11 @@
 <p>A high-throughput inference and deployment toolkit with TurboMind and PyTorch engines, KV quantisation, multi-GPU and an OpenAI-compatible API.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>8.2k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-20</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-20</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/lmdeploy.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/lmdeploy.html">View repo card →</a>
 </article><article class="repo-card" data-id="mlc-llm" data-lang="Python" data-license="permissive" data-scene="local-inference" data-search="mlc llm 基于 tvm 的通用 llm 编译部署引擎，可把模型编译到 cuda、rocm、metal、vulkan、webgpu 等后端。 python apache-2.0 tvm 跨平台 webgpu" data-tier="local">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-local">Local-first</span></div>
 <h3 class="repo-name"><a href="/en/repos/mlc-llm.html">MLC LLM</a></h3>
@@ -238,11 +237,11 @@
 <p>A TVM-based compiler and deployment engine that compiles LLMs to CUDA, ROCm, Metal, Vulkan and WebGPU backends.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>23.4k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-20</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-20</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/mlc-llm.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/mlc-llm.html">View repo card →</a>
 </article><article class="repo-card" data-id="llamafile" data-lang="C++" data-license="other" data-scene="local-inference" data-search="llamafile 把 llama.cpp 与模型权重打包成单个可执行文件，跨 macos/windows/linux/bsd 运行，无需安装 python。 c++ apache-2.0 单文件 便携 gguf" data-tier="light">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-light">Lightweight</span></div>
 <h3 class="repo-name"><a href="/en/repos/llamafile.html">llamafile</a></h3>
@@ -250,11 +249,11 @@
 <p>Package llama.cpp and model weights into a single executable that runs on macOS, Windows, Linux and BSD without Python.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>C++</dd></div>
-<div><dt>Licence</dt><dd>NOASSERTION</dd></div>
+<div><dt>License</dt><dd>NOASSERTION</dd></div>
 <div><dt>Stars</dt><dd>26.7k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-09</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-09</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/llamafile.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/llamafile.html">View repo card →</a>
 </article><article class="repo-card" data-id="litellm" data-lang="Python" data-license="permissive" data-scene="local-inference" data-search="litellm 把 100+ 模型 api 统一成 openai 兼容格式的网关与 sdk：rust 核心、虚拟密钥、成本追踪、限流/负载均衡、guardrails、日志与缓存，可自托管。 python rust mit + enterprise ai 网关" data-tier="prod">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/litellm.html">LiteLLM</a></h3>
@@ -262,11 +261,11 @@
 <p>A gateway and SDK that normalises 100+ model APIs into an OpenAI-compatible format, with a Rust core, virtual keys, cost tracking, rate limits, load balancing, guardrails, logging and caching, self-hostable.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>MIT + Enterprise</dd></div>
+<div><dt>License</dt><dd>MIT + Enterprise</dd></div>
 <div><dt>Stars</dt><dd>63.6k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-20</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-20</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/litellm.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/litellm.html">View repo card →</a>
 </article><article class="repo-card" data-id="transformers" data-lang="Python" data-license="permissive" data-scene="local-inference" data-search="transformers hugging face 的模型库与统一接口：automodel / autotokenizer 覆盖文本、视觉、音频与多模态，支持 pytorch、tensorflow、flax；能直接加载 hub 权重，也能接 peft、vllm、tgi 等后端。 python apache-2.0 模型库 多模态" data-tier="prod">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/transformers.html">Transformers</a></h3>
@@ -274,11 +273,11 @@
 <p>Hugging Face’s model library and unified interface: AutoModel / AutoTokenizer cover text, vision, audio and multimodal models across PyTorch, TensorFlow and Flax; load Hub weights directly or hand them to PEFT, vLLM or TGI.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>169.3k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-20</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-20</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/transformers.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/transformers.html">View repo card →</a>
 </article><article class="repo-card" data-id="outlines" data-lang="Python" data-license="permissive" data-scene="local-inference" data-search="outlines 结构化生成库：用正则、json schema 或 cfg 约束 token 采样，保证输出可解析；支持 transformers、vllm、llama.cpp 等后端。 python apache-2.0 结构化生成 本地推理" data-tier="prod">
 <div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/outlines.html">Outlines</a></h3>
@@ -286,57 +285,57 @@
 <p>Structured generation: constrain token sampling with regex, JSON schema or a CFG so output is parseable; supports Transformers, vLLM, llama.cpp and other backends.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>16.0k</dd></div>
-<div><dt>Updated</dt><dd>2026-09-21</dd></div>
+<div><dt>Latest updates</dt><dd>2026-09-21</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/outlines.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/outlines.html">View repo card →</a>
 </article><article class="repo-card" data-id="candle" data-lang="Rust" data-license="permissive" data-scene="local-inference" data-search="candle hugging face 出品的 rust 极简机器学习框架：无 python 依赖，可在本地、服务器与浏览器（wasm）跑推理与微调。 rust apache-2.0 本地推理 wasm" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">本地推理与部署</span><span data-en="">Local Inference &amp; Serving</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="../repos/candle.html">Candle</a></h3>
+<div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-start">Start here</span></div>
+<h3 class="repo-name"><a href="/en/repos/candle.html">Candle</a></h3>
 <p class="repo-owner">huggingface / candle</p>
-<p><span data-zh="">Hugging Face 出品的 Rust 极简机器学习框架：无 Python 依赖，可在本地、服务器与浏览器（WASM）跑推理与微调。</span><span data-en="">A minimalist Rust ML framework from Hugging Face: no Python runtime, inference and fine-tuning locally, on servers or in the browser via WASM.</span></p>
+<p>A minimalist Rust ML framework from Hugging Face: no Python runtime, inference and fine-tuning locally, on servers or in the browser via WASM.</p>
 <dl class="repo-facts">
-<div><dt>语言</dt><dd>Rust</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
+<div><dt>Language</dt><dd>Rust</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>21.5k</dd></div>
-<div><dt>最近推送</dt><dd>2026-12-03</dd></div>
+<div><dt>Latest updates</dt><dd>2026-12-03</dd></div>
 </dl>
-<a class="repo-link" href="../repos/candle.html">看仓库卡 →</a>
+<a class="repo-link" href="/en/repos/candle.html">View repo card →</a>
 </article><article class="repo-card" data-id="tokenizers" data-lang="Rust" data-license="permissive" data-scene="local-inference" data-search="tokenizers hugging face 的高性能分词器：rust 内核、python/rust/node 绑定，训练与推理都快，是 transformers 的底层组件。 rust apache-2.0 分词 预处理" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">本地推理与部署</span><span data-en="">Local Inference &amp; Serving</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="../repos/tokenizers.html">Tokenizers</a></h3>
+<div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-start">Start here</span></div>
+<h3 class="repo-name"><a href="/en/repos/tokenizers.html">Tokenizers</a></h3>
 <p class="repo-owner">huggingface / tokenizers</p>
-<p><span data-zh="">Hugging Face 的高性能分词器：Rust 内核、Python/Rust/Node 绑定，训练与推理都快，是 Transformers 的底层组件。</span><span data-en="">Hugging Face’s high-performance tokenizer: Rust core with Python/Rust/Node bindings, fast for both training and inference, and the engine under Transformers.</span></p>
+<p>Hugging Face’s high-performance tokenizer: Rust core with Python/Rust/Node bindings, fast for both training and inference, and the engine under Transformers.</p>
 <dl class="repo-facts">
-<div><dt>语言</dt><dd>Rust</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
+<div><dt>Language</dt><dd>Rust</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>11.4k</dd></div>
-<div><dt>最近推送</dt><dd>2026-12-04</dd></div>
+<div><dt>Latest updates</dt><dd>2026-12-04</dd></div>
 </dl>
-<a class="repo-link" href="../repos/tokenizers.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="tei" data-lang="Rust" data-license="permissive" data-scene="local-inference" data-search="tei hugging face 的向量/序列分类推理服务：rust 编写， screened pooling、批处理与量化，openai 兼容 api。 rust apache-2.0 向量检索 服务" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">本地推理与部署</span><span data-en="">Local Inference &amp; Serving</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/tei.html">Text Embeddings Inference</a></h3>
+<a class="repo-link" href="/en/repos/tokenizers.html">View repo card →</a>
+</article><article class="repo-card" data-id="tei" data-lang="Rust" data-license="permissive" data-scene="local-inference" data-search="text embeddings inference hugging face 的向量/序列分类推理服务：rust 编写， screened pooling、批处理与量化，openai 兼容 api。 rust apache-2.0 向量检索 服务" data-tier="prod">
+<div class="repo-top"><span class="badge">Local Inference &amp; Serving</span><span class="badge tier-prod">Production</span></div>
+<h3 class="repo-name"><a href="/en/repos/tei.html">Text Embeddings Inference</a></h3>
 <p class="repo-owner">huggingface / text-embeddings-inference</p>
-<p><span data-zh="">Hugging Face 的向量/序列分类推理服务：Rust 编写， screened pooling、批处理与量化，OpenAI 兼容 API。</span><span data-en="">Hugging Face’s embedding and sequence-classification server in Rust: optimized pooling, batching and quantization with an OpenAI-compatible API.</span></p>
+<p>Hugging Face’s embedding and sequence-classification server in Rust: optimized pooling, batching and quantization with an OpenAI-compatible API.</p>
 <dl class="repo-facts">
-<div><dt>语言</dt><dd>Rust</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
+<div><dt>Language</dt><dd>Rust</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>5.2k</dd></div>
-<div><dt>最近推送</dt><dd>2026-12-02</dd></div>
+<div><dt>Latest updates</dt><dd>2026-12-02</dd></div>
 </dl>
-<a class="repo-link" href="../repos/tei.html">看仓库卡 →</a>
+<a class="repo-link" href="/en/repos/tei.html">View repo card →</a>
 </article></div>
-<div class="section-head"></div>
-<div class="compare-wrap"><table class="compare-table"><thead><tr><th></th><th><a href="/en/repos/ollama.html">Ollama</a></th><th><a href="/en/repos/llama-cpp.html">llama.cpp</a></th><th><a href="/en/repos/vllm.html">vLLM</a></th><th><a href="/en/repos/sglang.html">SGLang</a></th><th><a href="/en/repos/localai.html">LocalAI</a></th><th><a href="/en/repos/tgi.html">Text Generation Inference</a></th><th><a href="/en/repos/tensorrt-llm.html">TensorRT-LLM</a></th><th><a href="/en/repos/textgen-webui.html">Text Generation WebUI</a></th><th><a href="/en/repos/open-webui.html">Open WebUI</a></th><th><a href="/en/repos/lmdeploy.html">LMDeploy</a></th><th><a href="/en/repos/mlc-llm.html">MLC LLM</a></th><th><a href="/en/repos/llamafile.html">llamafile</a></th><th><a href="/en/repos/litellm.html">LiteLLM</a></th><th><a href="/en/repos/transformers.html">Transformers</a></th><th><a href="/en/repos/outlines.html">Outlines</a></th></tr></thead><tbody>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Go</td><td>C++</td><td>Python</td><td>Python</td><td>Go</td><td>Python</td><td>Python</td><td>Python</td><td>Svelte</td><td>Python</td><td>Python</td><td>C++</td><td>Python</td><td>Python</td><td>Python</td></tr>
-<tr><td></td><td>MIT</td><td>MIT</td><td>Apache-2.0</td><td>Apache-2.0</td><td>MIT</td><td>Apache-2.0</td><td>Apache-2.0</td><td>AGPL-3.0</td><td>NOASSERTION</td><td>Apache-2.0</td><td>Apache-2.0</td><td>NOASSERTION</td><td>MIT + Enterprise</td><td>Apache-2.0</td><td>Apache-2.0</td></tr>
-<tr><td>Stars</td><td>187.6k</td><td>135.6k</td><td>97.2k</td><td>39.0k</td><td>50.4k</td><td>10.9k</td><td>15.1k</td><td>47.7k</td><td>159.1k</td><td>8.2k</td><td>23.4k</td><td>26.7k</td><td>63.6k</td><td>169.3k</td><td>16.0k</td></tr>
-<tr><td></td><td>2026-11-18</td><td>2026-11-18</td><td>2026-11-18</td><td>2026-11-19</td><td>2026-11-18</td><td>2026-03-21</td><td>2026-11-20</td><td>2026-08-17</td><td>2026-11-19</td><td>2026-11-20</td><td>2026-11-20</td><td>2026-11-09</td><td>2026-11-20</td><td>2026-11-20</td><td>2026-09-21</td></tr>
-<tr><td></td><td></td><td>Mac CPU</td><td>API</td><td></td><td></td><td>HF /Tokenizers</td><td>NVIDIA GPU</td><td>GGUF / safetensors</td><td>Ollama OpenAI API</td><td>TurboMind + KV serving</td><td>NVIDIA AMD Apple kernel</td><td>demo</td><td>model fallback</td><td>checkpoint</td><td></td></tr>
-<tr><td></td><td>vLLM/SGLang</td><td>vLLM</td><td>Ollama</td><td></td><td>vLLM/SGLang</td><td>Ollama</td><td>NVIDIA AMD/CPU</td><td>vLLM/TGI</td><td>BSD-3 + Open WebUI LICENSE</td><td>day-0 vLLM</td><td>serving vLLM</td><td>serving batching</td><td>vLLM Ollama</td><td>vLLM SGLang TGI</td><td></td></tr>
+<div class="section-head"><h2>Side by side</h2><span class="sub">Licence, language, activity, fit / not fit</span></div>
+<div class="compare-wrap"><table class="compare-table"><thead><tr><th>Field</th><th><a href="/en/repos/ollama.html">Ollama</a></th><th><a href="/en/repos/llama-cpp.html">llama.cpp</a></th><th><a href="/en/repos/vllm.html">vLLM</a></th><th><a href="/en/repos/sglang.html">SGLang</a></th><th><a href="/en/repos/localai.html">LocalAI</a></th><th><a href="/en/repos/tgi.html">Text Generation Inference</a></th><th><a href="/en/repos/tensorrt-llm.html">TensorRT-LLM</a></th><th><a href="/en/repos/textgen-webui.html">Text Generation WebUI</a></th><th><a href="/en/repos/open-webui.html">Open WebUI</a></th><th><a href="/en/repos/lmdeploy.html">LMDeploy</a></th><th><a href="/en/repos/mlc-llm.html">MLC LLM</a></th><th><a href="/en/repos/llamafile.html">llamafile</a></th><th><a href="/en/repos/litellm.html">LiteLLM</a></th><th><a href="/en/repos/transformers.html">Transformers</a></th><th><a href="/en/repos/outlines.html">Outlines</a></th><th><a href="/en/repos/candle.html">Candle</a></th><th><a href="/en/repos/tokenizers.html">Tokenizers</a></th><th><a href="/en/repos/tei.html">Text Embeddings Inference</a></th></tr></thead><tbody>
+<tr><td>Starting tier</td><td>Start here</td><td>Local-first</td><td>Scale / performance</td><td>Scale / performance</td><td>Local-first</td><td>Production</td><td>Scale / performance</td><td>Local-first</td><td>Production</td><td>Production</td><td>Local-first</td><td>Lightweight</td><td>Production</td><td>Production</td><td>Production</td><td>Start here</td><td>Start here</td><td>Production</td></tr>
+<tr><td>Language</td><td>Go</td><td>C++</td><td>Python</td><td>Python</td><td>Go</td><td>Python</td><td>Python</td><td>Python</td><td>Svelte</td><td>Python</td><td>Python</td><td>C++</td><td>Python</td><td>Python</td><td>Python</td><td>Rust</td><td>Rust</td><td>Rust</td></tr>
+<tr><td>Licence</td><td>MIT</td><td>MIT</td><td>Apache-2.0</td><td>Apache-2.0</td><td>MIT</td><td>Apache-2.0</td><td>Apache-2.0</td><td>AGPL-3.0</td><td>NOASSERTION</td><td>Apache-2.0</td><td>Apache-2.0</td><td>NOASSERTION</td><td>MIT + Enterprise</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td></tr>
+<tr><td>Stars</td><td>187.6k</td><td>135.6k</td><td>97.2k</td><td>39.0k</td><td>50.4k</td><td>10.9k</td><td>15.1k</td><td>47.7k</td><td>159.1k</td><td>8.2k</td><td>23.4k</td><td>26.7k</td><td>63.6k</td><td>169.3k</td><td>16.0k</td><td>21.5k</td><td>11.4k</td><td>5.2k</td></tr>
+<tr><td>Last push</td><td>2026-11-18</td><td>2026-11-18</td><td>2026-11-18</td><td>2026-11-19</td><td>2026-11-18</td><td>2026-03-21</td><td>2026-11-20</td><td>2026-08-17</td><td>2026-11-19</td><td>2026-11-20</td><td>2026-11-20</td><td>2026-11-09</td><td>2026-11-20</td><td>2026-11-20</td><td>2026-09-21</td><td>2026-12-03</td><td>2026-12-04</td><td>2026-12-02</td></tr>
+<tr><td>Fit</td><td>The model library and one-command pull remove setup friction.</td><td>Runs without a Python stack on many platforms.</td><td>Throughput is the main design goal.</td><td>Structured output and constrained decoding are first-class.</td><td>One API surface across several modalities.</td><td>Production-oriented serving with streaming and batching.</td><td>Optimised for NVIDIA hardware and production throughput.</td><td>Many backends behind one interface.</td><td>A full chat UI rather than a raw API.</td><td>Two engines let you trade compatibility for speed.</td><td>Compilation targets many hardware backends, including browsers.</td><td>One file to distribute; no Python environment.</td><td>One API shape across providers.</td><td>The broadest model compatibility layer; switching checkpoints rarely requires rewriting the call site.</td><td>Guarantees format at the sampling layer instead of post-hoc parsing and retries.</td><td>Written in Rust with no Python dependency; ships as a lightweight binary.</td><td>Rust core delivers high throughput for large-corpus preprocessing.</td><td>Self-hosted vector service keeps data inside your network.</td></tr>
+<tr><td>Not for</td><td>You need multi-node serving at production throughput.</td><td>You need high-throughput multi-user serving.</td><td>You only run one model for one user on a laptop.</td><td>You need the broadest model compatibility above all.</td><td>You need the fastest text-only serving engine.</td><td>You only need a local desktop chat.</td><td>You run on AMD, Apple or CPU only.</td><td>You need a production API with multi-user isolation.</td><td>You need a single-user desktop app with no server.</td><td>Your model architecture is not supported by either engine.</td><td>You need same-day support for every new model.</td><td>You need multi-user serving or GPU scaling.</td><td>You use one provider and one key with no routing needs.</td><td>Not an inference server; high-throughput serving still needs vLLM, SGLang or TGI.</td><td>Constraints change the output distribution and may reduce diversity.</td><td>Large-scale training or the widest operator coverage — PyTorch is more mature.</td><td>You just call hosted models and never touch tokenization.</td><td>A handful of vectors — a local library is simpler.</td></tr>
 </tbody></table></div>
 </div>
 </main>
@@ -368,7 +367,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

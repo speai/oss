@@ -1,8 +1,6 @@
 <!DOCTYPE html>
-
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Evaluation &amp; Observability | OSS</title>
@@ -18,11 +16,12 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
-<link href="/oss.css" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Evaluation & Observability | OSS","description":"Measure quality and trace failures: choose tools that record prompts, retrieval, tool calls, latency and cost.","url":"https://oss.specul.com/en/scenes/eval-observability.html","inLanguage":"en","isPartOf":{"@type":"WebSite","url":"https://oss.specul.com/en/scenes/eval-observability.html"}}</script>
-<meta content="Evaluation &amp; Observability | OSS" name="twitter:title"/><meta content="Measure quality and trace failures: choose tools that record prompts, retrieval, tool calls, latency and cost." name="twitter:description"/><meta content="index,follow" name="robots"/><link href="https://oss.specul.com/en/scenes/eval-observability.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/eval-observability.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/scenes/eval-observability.html" hreflang="x-default" rel="alternate"/></head>
+<link href="/oss.css?v=07e5c0fa" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Evaluation & Observability | OSS","description":"Measure quality and trace failures: choose tools that record prompts, retrieval, tool calls, latency and cost.","url":"https://oss.specul.com/en/scenes/eval-observability.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<meta content="Evaluation &amp; Observability | OSS" name="twitter:title"/><meta content="Measure quality and trace failures: choose tools that record prompts, retrieval, tool calls, latency and cost." name="twitter:description"/><link href="https://oss.specul.com/scenes/eval-observability.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/scenes/eval-observability.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/eval-observability.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -34,14 +33,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -59,24 +58,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/scenes/eval-observability.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/scenes/eval-observability.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -107,10 +106,10 @@
 <a class="btn" href="/en/compare.html?ids=langfuse,ragas,deepeval">Compare first 3</a>
 <a class="btn" href="../index.html">Home</a>
 </div>
-<div class="stats"><div><b>12</b><span>selected repos</span></div><div><b>For teams shipping agents or RAG and needing regression tests.</b><span>Who it is for</span></div></div>
+<div class="stats"><div><b>15</b><span>selected repos</span></div><div><b>For teams shipping agents or RAG and needing regression tests.</b><span>Who it is for</span></div></div>
 <div class="section-head"><h2>How to choose</h2></div>
 <div class="note">• Start with a small labelled set and a failure taxonomy.<br/>• Trace every step: Langfuse and similar tools; offline scoring: promptfoo.<br/>• Track cost and latency beside quality; a score alone is not a release gate.<br/><b>Not for: </b>Do not optimise a dashboard before defining what a failure looks like.</div>
-<div class="section-head"><h2>12 repos</h2><span class="sub">Ordered by onboarding, not stars</span></div>
+<div class="section-head"><h2>15 repos</h2><span class="sub">Ordered by onboarding, not stars</span></div>
 <div class="repo-grid"><article class="repo-card" data-id="langfuse" data-lang="TypeScript" data-license="other" data-scene="eval-observability" data-search="langfuse llm 应用的追踪、评测、prompt 管理与成本分析平台，可自托管。 typescript/python mit 可观测" data-tier="prod">
 <div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/langfuse.html">Langfuse</a></h3>
@@ -118,11 +117,11 @@
 <p>Tracing, evaluation, prompt management and cost analytics for LLM applications, available self-hosted.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>TypeScript</dd></div>
-<div><dt>Licence</dt><dd>NOASSERTION</dd></div>
+<div><dt>License</dt><dd>NOASSERTION</dd></div>
 <div><dt>Stars</dt><dd>37.6k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-19</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-19</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/langfuse.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/langfuse.html">View repo card →</a>
 </article><article class="repo-card" data-id="ragas" data-lang="Python" data-license="permissive" data-scene="eval-observability" data-search="ragas rag 评测库：检索相关性、答案忠实度、上下文召回等指标。 python apache-2.0 rag 评测" data-tier="start">
 <div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-start">Start here</span></div>
 <h3 class="repo-name"><a href="/en/repos/ragas.html">Ragas</a></h3>
@@ -130,11 +129,11 @@
 <p>A RAG evaluation library covering retrieval relevance, answer faithfulness and context recall.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>16.4k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-14</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-14</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/ragas.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/ragas.html">View repo card →</a>
 </article><article class="repo-card" data-id="deepeval" data-lang="Python" data-license="permissive" data-scene="eval-observability" data-search="deepeval 像写单元测试一样测 llm：断言、指标、数据集与 ci 集成。 python apache-2.0 单元测试" data-tier="start">
 <div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-start">Start here</span></div>
 <h3 class="repo-name"><a href="/en/repos/deepeval.html">DeepEval</a></h3>
@@ -142,11 +141,11 @@
 <p>Test LLMs like unit tests: assertions, metrics, datasets and CI integration.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>19.5k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-18</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-18</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/deepeval.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/deepeval.html">View repo card →</a>
 </article><article class="repo-card" data-id="promptfoo" data-lang="TypeScript" data-license="permissive" data-scene="eval-observability" data-search="promptfoo prompt / 模型 / agent 的对比评测工具，配置化跑多模型多 prompt。 typescript mit prompt 评测" data-tier="start">
 <div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-start">Start here</span></div>
 <h3 class="repo-name"><a href="/en/repos/promptfoo.html">promptfoo</a></h3>
@@ -154,11 +153,11 @@
 <p>A config-driven comparison harness for prompts, models and agents across many providers.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>TypeScript</dd></div>
-<div><dt>Licence</dt><dd>MIT</dd></div>
+<div><dt>License</dt><dd>MIT</dd></div>
 <div><dt>Stars</dt><dd>27.4k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-18</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-18</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/promptfoo.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/promptfoo.html">View repo card →</a>
 </article><article class="repo-card" data-id="phoenix" data-lang="Python" data-license="other" data-scene="eval-observability" data-search="arize phoenix 开源 llm 追踪与评测平台，基于 opentelemetry，带可视化与数据集管理。 python apache-2.0 otel" data-tier="prod">
 <div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/phoenix.html">Arize Phoenix</a></h3>
@@ -166,11 +165,11 @@
 <p>Open-source LLM tracing and evaluation on OpenTelemetry, with visual exploration and dataset management.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>NOASSERTION</dd></div>
+<div><dt>License</dt><dd>NOASSERTION</dd></div>
 <div><dt>Stars</dt><dd>12.3k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-18</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-18</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/phoenix.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/phoenix.html">View repo card →</a>
 </article><article class="repo-card" data-id="inspect-ai" data-lang="Python" data-license="permissive" data-scene="eval-observability" data-search="inspect ai 英国 ai 安全研究院的评测框架，适合做严谨、可复现的任务评测。 python mit 评测框架" data-tier="niche">
 <div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-niche">Niche</span></div>
 <h3 class="repo-name"><a href="/en/repos/inspect-ai.html">Inspect AI</a></h3>
@@ -178,11 +177,11 @@
 <p>An evaluation framework from the UK AI Safety Institute for rigorous, reproducible task evaluation.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>MIT</dd></div>
+<div><dt>License</dt><dd>MIT</dd></div>
 <div><dt>Stars</dt><dd>3.3k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-18</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-18</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/inspect-ai.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/inspect-ai.html">View repo card →</a>
 </article><article class="repo-card" data-id="trulens" data-lang="Python" data-license="permissive" data-scene="eval-observability" data-search="trulens llm 应用与 agent 的评测、追踪工具，基于 opentelemetry，把检索、生成与评分串成可解释的 trace。 python mit 可解释评分" data-tier="prod">
 <div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/trulens.html">TruLens</a></h3>
@@ -190,11 +189,11 @@
 <p>Evaluation and tracing for LLM apps and agents on OpenTelemetry, connecting retrieval, generation and feedback into an explainable trace.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>MIT</dd></div>
+<div><dt>License</dt><dd>MIT</dd></div>
 <div><dt>Stars</dt><dd>3.7k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-20</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-20</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/trulens.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/trulens.html">View repo card →</a>
 </article><article class="repo-card" data-id="evidently" data-lang="Jupyter Notebook" data-license="permissive" data-scene="eval-observability" data-search="evidently 数据与模型监控框架：数据漂移、质量、llm 输出评测都能出报表、测试与带告警的看板。 python apache-2.0 监控" data-tier="prod">
 <div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/evidently.html">Evidently</a></h3>
@@ -202,11 +201,11 @@
 <p>A data and model monitoring framework: drift, quality and LLM output checks with reports, tests and alerting dashboards.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Jupyter Notebook</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>8.1k</dd></div>
-<div><dt>Updated</dt><dd>2026-09-29</dd></div>
+<div><dt>Latest updates</dt><dd>2026-09-29</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/evidently.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/evidently.html">View repo card →</a>
 </article><article class="repo-card" data-id="giskard" data-lang="Python" data-license="permissive" data-scene="eval-observability" data-search="giskard 开源 ml/llm 测试与红队工具：扫描提示注入、越权、幻觉与 rag 质量问题，并生成可复现测试。 python apache-2.0 红队" data-tier="niche">
 <div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-niche">Niche</span></div>
 <h3 class="repo-name"><a href="/en/repos/giskard.html">Giskard</a></h3>
@@ -214,11 +213,11 @@
 <p>Open-source ML and LLM testing and red-teaming: scan prompt injection, authorization, hallucination and RAG quality issues, then generate reproducible tests.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>6.0k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-20</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-20</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/giskard.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/giskard.html">View repo card →</a>
 </article><article class="repo-card" data-id="lm-evaluation-harness" data-lang="Python" data-license="permissive" data-scene="eval-observability" data-search="lm evaluation harness 标准 llm 评测框架，覆盖数百任务、few-shot、loglikelihood 与生成式指标，支持 hf、vllm 和 api 后端。 python mit 评测 benchmark 复现" data-tier="prod">
 <div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/lm-evaluation-harness.html">LM Evaluation Harness</a></h3>
@@ -226,11 +225,11 @@
 <p>A standard LLM evaluation harness covering hundreds of tasks, few-shot settings, log-likelihood and generative metrics, with HF, vLLM and API backends.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>MIT</dd></div>
+<div><dt>License</dt><dd>MIT</dd></div>
 <div><dt>Stars</dt><dd>14.5k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-04</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-04</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/lm-evaluation-harness.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/lm-evaluation-harness.html">View repo card →</a>
 </article><article class="repo-card" data-id="swe-bench" data-lang="Python" data-license="permissive" data-scene="eval-observability" data-search="swe-bench 软件工程 agent 的基准与评测 harness：从真实 github issue 与对应 pr 构造任务，测模型能否生成通过测试的 patch。 python mit agent 评测 swe-bench" data-tier="prod">
 <div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/swe-bench.html">SWE-bench</a></h3>
@@ -238,11 +237,11 @@
 <p>A software-engineering benchmark and evaluation harness built from real GitHub issues and their pull requests, testing whether a model can produce a patch that passes the tests.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>MIT</dd></div>
+<div><dt>License</dt><dd>MIT</dd></div>
 <div><dt>Stars</dt><dd>6.2k</dd></div>
-<div><dt>Updated</dt><dd>2026-09-18</dd></div>
+<div><dt>Latest updates</dt><dd>2026-09-18</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/swe-bench.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/swe-bench.html">View repo card →</a>
 </article><article class="repo-card" data-id="mlflow" data-lang="Python" data-license="permissive" data-scene="eval-observability" data-search="mlflow 实验跟踪、模型注册、打包与部署的开源平台：记录参数、指标与产物，比较 run，注册模型版本并部署 rest/grpc 服务。 python apache-2.0 实验跟踪 模型注册" data-tier="prod">
 <div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/mlflow.html">MLflow</a></h3>
@@ -250,57 +249,57 @@
 <p>An open-source platform for experiment tracking, model registry, packaging and deployment: log params, metrics and artifacts, compare runs, register model versions and serve over REST/gRPC.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>28.9k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-20</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-20</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/mlflow.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/mlflow.html">View repo card →</a>
 </article><article class="repo-card" data-id="lighteval" data-lang="Python" data-license="permissive" data-scene="eval-observability" data-search="lighteval hugging face 的一站式 llm 评测工具：多种后端、数百个任务与自定义指标，单进程即可跑完整评测。 python mit 评测 基准" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">评测与可观测</span><span data-en="">Evaluation &amp; Observability</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/lighteval.html">LightEval</a></h3>
+<div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-prod">Production</span></div>
+<h3 class="repo-name"><a href="/en/repos/lighteval.html">LightEval</a></h3>
 <p class="repo-owner">huggingface / lighteval</p>
-<p><span data-zh="">Hugging Face 的一站式 LLM 评测工具：多种后端、数百个任务与自定义指标，单进程即可跑完整评测。</span><span data-en="">Hugging Face’s all-in-one LLM evaluation toolkit: multiple backends, hundreds of tasks and custom metrics in a single process.</span></p>
+<p>Hugging Face’s all-in-one LLM evaluation toolkit: multiple backends, hundreds of tasks and custom metrics in a single process.</p>
 <dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
+<div><dt>Language</dt><dd>Python</dd></div>
+<div><dt>License</dt><dd>MIT</dd></div>
 <div><dt>Stars</dt><dd>2.6k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-17</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-17</dd></div>
 </dl>
-<a class="repo-link" href="../repos/lighteval.html">看仓库卡 →</a>
+<a class="repo-link" href="/en/repos/lighteval.html">View repo card →</a>
 </article><article class="repo-card" data-id="opik" data-lang="Python" data-license="permissive" data-scene="eval-observability" data-search="opik comet 开源的 llm 追踪、评测与监控平台：trace 树、数据集实验、llm 评审与生产看板，可完全自托管。 python/typescript apache-2.0 可观测 评测" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">评测与可观测</span><span data-en="">Evaluation &amp; Observability</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/opik.html">Opik</a></h3>
+<div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-prod">Production</span></div>
+<h3 class="repo-name"><a href="/en/repos/opik.html">Opik</a></h3>
 <p class="repo-owner">comet-ml / opik</p>
-<p><span data-zh="">Comet 开源的 LLM 追踪、评测与监控平台：trace 树、数据集实验、LLM 评审与生产看板，可完全自托管。</span><span data-en="">Comet’s open-source LLM tracing, evaluation and monitoring platform: trace trees, dataset experiments, LLM judges and production dashboards, fully self-hostable.</span></p>
+<p>Comet’s open-source LLM tracing, evaluation and monitoring platform: trace trees, dataset experiments, LLM judges and production dashboards, fully self-hostable.</p>
 <dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
+<div><dt>Language</dt><dd>Python</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>23.6k</dd></div>
-<div><dt>最近推送</dt><dd>2026-12-05</dd></div>
+<div><dt>Latest updates</dt><dd>2026-12-05</dd></div>
 </dl>
-<a class="repo-link" href="../repos/opik.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="formal-papers" data-lang="—" data-license="permissive" data-scene="eval-observability" data-search="formal-papers deepmind 开源的 lean 4 形式化集合，覆盖数学与计算机科学论文，规模约 2.8 万篇的机器可检查形式化。 lean 4 apache-2.0 formalisation deepmind research" data-tier="niche">
-<div class="repo-top"><span class="badge"><span data-zh="">评测与可观测</span><span data-en="">Evaluation &amp; Observability</span></span><span class="badge tier-niche"><span data-zh="">特定场景</span><span data-en="">Niche</span></span></div>
-<h3 class="repo-name"><a href="../repos/formal-papers.html">Formal Papers</a></h3>
+<a class="repo-link" href="/en/repos/opik.html">View repo card →</a>
+</article><article class="repo-card" data-id="formal-papers" data-lang="—" data-license="permissive" data-scene="eval-observability" data-search="formal papers deepmind 开源的 lean 4 形式化集合，覆盖数学与计算机科学论文，规模约 2.8 万篇的机器可检查形式化。 lean 4 apache-2.0 形式化" data-tier="niche">
+<div class="repo-top"><span class="badge">Evaluation &amp; Observability</span><span class="badge tier-niche">Niche</span></div>
+<h3 class="repo-name"><a href="/en/repos/formal-papers.html">Formal Papers</a></h3>
 <p class="repo-owner">google-deepmind / formal-papers</p>
-<p><span data-zh="">DeepMind 开源的 Lean 4 形式化集合，覆盖数学与计算机科学论文，规模约 2.8 万篇的机器可检查形式化。</span><span data-en="">DeepMind’s open Lean 4 formalisation collection covering mathematics and computer science papers, roughly 28,000 machine-checked formalisations.</span></p>
+<p>DeepMind’s open Lean 4 formalisation collection covering mathematics and computer science papers, roughly 28,000 machine-checked formalisations.</p>
 <dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
+<div><dt>Language</dt><dd>—</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>952</dd></div>
-<div><dt>最近推送</dt><dd>2026-12-05</dd></div>
+<div><dt>Latest updates</dt><dd>2026-12-05</dd></div>
 </dl>
-<a class="repo-link" href="../repos/formal-papers.html"><span data-zh="">看仓库卡 →</span><span data-en="">View repo card →</span></a>
+<a class="repo-link" href="/en/repos/formal-papers.html">View repo card →</a>
 </article></div>
-<div class="section-head"></div>
-<div class="compare-wrap"><table class="compare-table"><thead><tr><th></th><th><a href="/en/repos/langfuse.html">Langfuse</a></th><th><a href="/en/repos/ragas.html">Ragas</a></th><th><a href="/en/repos/deepeval.html">DeepEval</a></th><th><a href="/en/repos/promptfoo.html">promptfoo</a></th><th><a href="/en/repos/phoenix.html">Arize Phoenix</a></th><th><a href="/en/repos/inspect-ai.html">Inspect AI</a></th><th><a href="/en/repos/trulens.html">TruLens</a></th><th><a href="/en/repos/evidently.html">Evidently</a></th><th><a href="/en/repos/giskard.html">Giskard</a></th><th><a href="/en/repos/lm-evaluation-harness.html">LM Evaluation Harness</a></th><th><a href="/en/repos/swe-bench.html">SWE-bench</a></th><th><a href="/en/repos/mlflow.html">MLflow</a></th></tr></thead><tbody>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>TypeScript</td><td>Python</td><td>Python</td><td>TypeScript</td><td>Python</td><td>Python</td><td>Python</td><td>Jupyter Notebook</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td></tr>
-<tr><td></td><td>NOASSERTION</td><td>Apache-2.0</td><td>Apache-2.0</td><td>MIT</td><td>NOASSERTION</td><td>MIT</td><td>MIT</td><td>Apache-2.0</td><td>Apache-2.0</td><td>MIT</td><td>MIT</td><td>Apache-2.0</td></tr>
-<tr><td>Stars</td><td>37.6k</td><td>16.4k</td><td>19.5k</td><td>27.4k</td><td>12.3k</td><td>3.3k</td><td>3.7k</td><td>8.1k</td><td>6.0k</td><td>14.5k</td><td>6.2k</td><td>28.9k</td></tr>
-<tr><td></td><td>2026-11-19</td><td>2026-11-14</td><td>2026-11-18</td><td>2026-11-18</td><td>2026-11-18</td><td>2026-11-18</td><td>2026-11-20</td><td>2026-09-29</td><td>2026-11-20</td><td>2026-11-04</td><td>2026-09-18</td><td>2026-11-20</td></tr>
-<tr><td></td><td>trace session</td><td>RAG</td><td>pytest</td><td>YAML</td><td>OTel trace</td><td></td><td></td><td>ML LLM</td><td>API</td><td>MMLU HellaSwag GSM8K prompt metric</td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td>agent</td><td>Langfuse</td><td></td><td></td><td>agent TruLens/Langfuse</td><td></td><td>agent harness</td><td>scaffold</td><td>LLM prompt/trace Langfuse Phoenix</td></tr>
+<div class="section-head"><h2>Side by side</h2><span class="sub">Licence, language, activity, fit / not fit</span></div>
+<div class="compare-wrap"><table class="compare-table"><thead><tr><th>Field</th><th><a href="/en/repos/langfuse.html">Langfuse</a></th><th><a href="/en/repos/ragas.html">Ragas</a></th><th><a href="/en/repos/deepeval.html">DeepEval</a></th><th><a href="/en/repos/promptfoo.html">promptfoo</a></th><th><a href="/en/repos/phoenix.html">Arize Phoenix</a></th><th><a href="/en/repos/inspect-ai.html">Inspect AI</a></th><th><a href="/en/repos/trulens.html">TruLens</a></th><th><a href="/en/repos/evidently.html">Evidently</a></th><th><a href="/en/repos/giskard.html">Giskard</a></th><th><a href="/en/repos/lm-evaluation-harness.html">LM Evaluation Harness</a></th><th><a href="/en/repos/swe-bench.html">SWE-bench</a></th><th><a href="/en/repos/mlflow.html">MLflow</a></th><th><a href="/en/repos/lighteval.html">LightEval</a></th><th><a href="/en/repos/opik.html">Opik</a></th><th><a href="/en/repos/formal-papers.html">Formal Papers</a></th></tr></thead><tbody>
+<tr><td>Starting tier</td><td>Production</td><td>Start here</td><td>Start here</td><td>Start here</td><td>Production</td><td>Niche</td><td>Production</td><td>Production</td><td>Niche</td><td>Production</td><td>Production</td><td>Production</td><td>Production</td><td>Production</td><td>Niche</td></tr>
+<tr><td>Language</td><td>TypeScript</td><td>Python</td><td>Python</td><td>TypeScript</td><td>Python</td><td>Python</td><td>Python</td><td>Jupyter Notebook</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>—</td></tr>
+<tr><td>Licence</td><td>NOASSERTION</td><td>Apache-2.0</td><td>Apache-2.0</td><td>MIT</td><td>NOASSERTION</td><td>MIT</td><td>MIT</td><td>Apache-2.0</td><td>Apache-2.0</td><td>MIT</td><td>MIT</td><td>Apache-2.0</td><td>MIT</td><td>Apache-2.0</td><td>Apache-2.0</td></tr>
+<tr><td>Stars</td><td>37.6k</td><td>16.4k</td><td>19.5k</td><td>27.4k</td><td>12.3k</td><td>3.3k</td><td>3.7k</td><td>8.1k</td><td>6.0k</td><td>14.5k</td><td>6.2k</td><td>28.9k</td><td>2.6k</td><td>23.6k</td><td>952</td></tr>
+<tr><td>Last push</td><td>2026-11-19</td><td>2026-11-14</td><td>2026-11-18</td><td>2026-11-18</td><td>2026-11-18</td><td>2026-11-18</td><td>2026-11-20</td><td>2026-09-29</td><td>2026-11-20</td><td>2026-11-04</td><td>2026-09-18</td><td>2026-11-20</td><td>2026-11-17</td><td>2026-12-05</td><td>2026-12-05</td></tr>
+<tr><td>Fit</td><td>Traces connect a request to its prompts, retrieval and model cost.</td><td>Metrics are split by retrieval and generation, so failures are easier to locate.</td><td>Assertions make regressions visible in CI.</td><td>YAML configs make experiments reproducible and reviewable.</td><td>OpenTelemetry-based traces fit existing observability stacks.</td><td>Task, solver and scorer are separate, making evaluations auditable.</td><td>Feedback functions attach scores to individual trace spans.</td><td>Data drift and model quality live in one report.</td><td>Scans produce concrete failing examples, not just scores.</td><td>A shared harness makes scores comparable across models.</td><td>Tasks come from real repositories and issues.</td><td>Turns “which run, which params, which metrics” into a queryable record.</td><td>Works with local Transformers, vLLM, TGI and API backends.</td><td>Tracing, evaluation and prompt management in one Apache-2.0 stack.</td><td>The official repo describes "machine-checked mathematical and computer science formalizations in Lean 4", under Apache-2.0.</td></tr>
+<tr><td>Not for</td><td>You only need a one-off script with no repeated evaluation.</td><td>You need a full tracing platform rather than a metrics library.</td><td>You need exploratory analysis rather than pass/fail tests.</td><td>You need a hosted dashboard as the primary interface.</td><td>You need a fully managed SaaS with no local service.</td><td>You need a quick leaderboard-style score with no custom scorer.</td><td>You only need aggregate metrics with no span-level diagnosis.</td><td>You need only offline evaluation with no production monitoring.</td><td>You need a one-time penetration test with no regression suite.</td><td>You need a business-specific evaluation that the public tasks do not cover.</td><td>You need a quick smoke test for a chat model.</td><td>Not an LLM-specific observability platform; prompt/trace needs Langfuse or Phoenix.</td><td>Production trace/cost observability — use Langfuse or Phoenix.</td><td>An offline one-off script where logs are enough.</td><td>Anyone treating paper conclusions as reliable facts directly; the maintainers expect errors.</td></tr>
 </tbody></table></div>
 </div>
 </main>
@@ -332,7 +331,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

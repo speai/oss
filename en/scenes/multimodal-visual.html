@@ -1,8 +1,6 @@
 <!DOCTYPE html>
-
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Multimodal, Image &amp; Video | OSS</title>
@@ -18,11 +16,12 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
-<link href="/oss.css" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Multimodal, Image & Video | OSS","description":"Generate and edit images or video: check model licence, VRAM, input limits and commercial-use terms.","url":"https://oss.specul.com/en/scenes/multimodal-visual.html","inLanguage":"en","isPartOf":{"@type":"WebSite","url":"https://oss.specul.com/en/scenes/multimodal-visual.html"}}</script>
-<meta content="Multimodal, Image &amp; Video | OSS" name="twitter:title"/><meta content="Generate and edit images or video: check model licence, VRAM, input limits and commercial-use terms." name="twitter:description"/><meta content="index,follow" name="robots"/><link href="https://oss.specul.com/en/scenes/multimodal-visual.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/multimodal-visual.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/scenes/multimodal-visual.html" hreflang="x-default" rel="alternate"/></head>
+<link href="/oss.css?v=07e5c0fa" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Multimodal, Image & Video | OSS","description":"Generate and edit images or video: check model licence, VRAM, input limits and commercial-use terms.","url":"https://oss.specul.com/en/scenes/multimodal-visual.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<meta content="Multimodal, Image &amp; Video | OSS" name="twitter:title"/><meta content="Generate and edit images or video: check model licence, VRAM, input limits and commercial-use terms." name="twitter:description"/><link href="https://oss.specul.com/scenes/multimodal-visual.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/scenes/multimodal-visual.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/multimodal-visual.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -34,14 +33,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -59,24 +58,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/scenes/multimodal-visual.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/scenes/multimodal-visual.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -107,10 +106,10 @@
 <a class="btn" href="/en/compare.html?ids=comfyui,sd-webui,diffusers">Compare first 3</a>
 <a class="btn" href="../index.html">Home</a>
 </div>
-<div class="stats"><div><b>19</b><span>selected repos</span></div><div><b>For visual content teams that need repeatable pipelines, not one-off prompts.</b><span>Who it is for</span></div></div>
+<div class="stats"><div><b>20</b><span>selected repos</span></div><div><b>For visual content teams that need repeatable pipelines, not one-off prompts.</b><span>Who it is for</span></div></div>
 <div class="section-head"><h2>How to choose</h2></div>
 <div class="note">• Image editing with masks: ComfyUI; video generation: check duration and resolution limits.<br/>• Review output rights and training-data claims before shipping.<br/>• Keep a human review step for faces, text and brand assets.<br/><b>Not for: </b>Do not treat a demo output as a production licence.</div>
-<div class="section-head"><h2>19 repos</h2><span class="sub">Ordered by onboarding, not stars</span></div>
+<div class="section-head"><h2>20 repos</h2><span class="sub">Ordered by onboarding, not stars</span></div>
 <div class="repo-grid"><article class="repo-card" data-id="comfyui" data-lang="Python" data-license="strong" data-scene="multimodal-visual" data-search="comfyui 节点式图像/视频生成工作流，把模型、采样、控制网、后处理拼成图。 python gpl-3.0 节点工作流" data-tier="start">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-start">Start here</span></div>
 <h3 class="repo-name"><a href="/en/repos/comfyui.html">ComfyUI</a></h3>
@@ -118,11 +117,11 @@
 <p>A node-based image and video generation workflow that wires models, samplers, ControlNet and post-processing into a graph.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>GPL-3.0</dd></div>
+<div><dt>License</dt><dd>GPL-3.0</dd></div>
 <div><dt>Stars</dt><dd>147.5k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-18</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-18</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/comfyui.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/comfyui.html">View repo card →</a>
 </article><article class="repo-card" data-id="sd-webui" data-lang="Python" data-license="strong" data-scene="multimodal-visual" data-search="stable diffusion webui 最经典的 sd 图形界面，文生图、图生图、lora、controlnet 都在一个页面。 python agpl-3.0 sd 界面" data-tier="start">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-start">Start here</span></div>
 <h3 class="repo-name"><a href="/en/repos/sd-webui.html">Stable Diffusion WebUI</a></h3>
@@ -130,11 +129,11 @@
 <p>The classic Stable Diffusion web UI: text-to-image, image-to-image, LoRA and ControlNet on one page.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>AGPL-3.0</dd></div>
+<div><dt>License</dt><dd>AGPL-3.0</dd></div>
 <div><dt>Stars</dt><dd>165.3k</dd></div>
-<div><dt>Updated</dt><dd>2026-03-02</dd></div>
+<div><dt>Latest updates</dt><dd>2026-03-02</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/sd-webui.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/sd-webui.html">View repo card →</a>
 </article><article class="repo-card" data-id="diffusers" data-lang="Python" data-license="permissive" data-scene="multimodal-visual" data-search="diffusers 扩散模型的 python 库：pipeline、调度器、训练与量化，适合写代码而不是点界面。 python apache-2.0 扩散库" data-tier="prod">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/diffusers.html">Diffusers</a></h3>
@@ -142,11 +141,11 @@
 <p>A Python library for diffusion models: pipelines, schedulers, training and quantisation, built for code rather than a UI.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>34.9k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-18</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-18</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/diffusers.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/diffusers.html">View repo card →</a>
 </article><article class="repo-card" data-id="fooocus" data-lang="Python" data-license="strong" data-scene="multimodal-visual" data-search="fooocus 把 sdxl 的常用参数收起来，主打“少调参也能出好图”。 python gpl-3.0 sdxl" data-tier="light">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-light">Lightweight</span></div>
 <h3 class="repo-name"><a href="/en/repos/fooocus.html">Fooocus</a></h3>
@@ -154,11 +153,11 @@
 <p>A simplified SDXL interface that hides most parameters and aims at good images with little tuning.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>GPL-3.0</dd></div>
+<div><dt>License</dt><dd>GPL-3.0</dd></div>
 <div><dt>Stars</dt><dd>54.0k</dd></div>
-<div><dt>Updated</dt><dd>2025-12-01</dd></div>
+<div><dt>Latest updates</dt><dd>2025-12-01</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/fooocus.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/fooocus.html">View repo card →</a>
 </article><article class="repo-card" data-id="invokeai" data-lang="TypeScript" data-license="permissive" data-scene="multimodal-visual" data-search="invokeai 面向创作者的图像生成工作台，统一画布、图层、模型管理与批量生成。 python apache-2.0 创作工作台" data-tier="prod">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/invokeai.html">InvokeAI</a></h3>
@@ -166,11 +165,11 @@
 <p>A creator-oriented image generation workbench with a unified canvas, layers, model management and batch generation.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>TypeScript</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>29.1k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-19</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-19</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/invokeai.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/invokeai.html">View repo card →</a>
 </article><article class="repo-card" data-id="wan21" data-lang="Python" data-license="permissive" data-scene="multimodal-visual" data-search="wan2.1 开源视频生成模型与推理代码，支持文生视频、图生视频与多尺寸。 python apache-2.0 视频生成" data-tier="niche">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-niche">Niche</span></div>
 <h3 class="repo-name"><a href="/en/repos/wan21.html">Wan2.1</a></h3>
@@ -178,11 +177,11 @@
 <p>Open-source video generation models and inference code for text-to-video, image-to-video and multiple resolutions.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>17.5k</dd></div>
-<div><dt>Updated</dt><dd>2026-03-05</dd></div>
+<div><dt>Latest updates</dt><dd>2026-03-05</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/wan21.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/wan21.html">View repo card →</a>
 </article><article class="repo-card" data-id="comfyui-manager" data-lang="Python" data-license="strong" data-scene="multimodal-visual" data-search="comfyui manager comfyui 的扩展与模型管理器：装缺失节点、下载模型、检查版本冲突，还能做环境快照与恢复。 python gpl-3.0 comfyui 扩展" data-tier="light">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-light">Lightweight</span></div>
 <h3 class="repo-name"><a href="/en/repos/comfyui-manager.html">ComfyUI Manager</a></h3>
@@ -190,11 +189,11 @@
 <p>An extension and model manager for ComfyUI: install missing nodes, download models, check version conflicts and snapshot or restore an environment.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>GPL-3.0</dd></div>
+<div><dt>License</dt><dd>GPL-3.0</dd></div>
 <div><dt>Stars</dt><dd>16.9k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-20</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-20</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/comfyui-manager.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/comfyui-manager.html">View repo card →</a>
 </article><article class="repo-card" data-id="sdnext" data-lang="Python" data-license="permissive" data-scene="multimodal-visual" data-search="sd.next stable diffusion webui 的现代分支，支持新模型、diffusers/onnx/openvino 多后端，也兼顾 amd 与 intel。 python apache-2.0 sd 分支" data-tier="prod">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/sdnext.html">SD.Next</a></h3>
@@ -202,11 +201,11 @@
 <p>A modern fork of Stable Diffusion WebUI supporting new models, Diffusers/ONNX/OpenVINO backends and AMD or Intel hardware.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>7.4k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-20</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-20</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/sdnext.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/sdnext.html">View repo card →</a>
 </article><article class="repo-card" data-id="real-esrgan" data-lang="Python" data-license="permissive" data-scene="multimodal-visual" data-search="real-esrgan 真实场景图像/视频超分与修复：盲超分、降噪、去压缩伪影，提供 python api 与轻量 ncnn 可执行文件。 python bsd-3-clause 超分" data-tier="light">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-light">Lightweight</span></div>
 <h3 class="repo-name"><a href="/en/repos/real-esrgan.html">Real-ESRGAN</a></h3>
@@ -214,11 +213,11 @@
 <p>Real-world image and video super-resolution and restoration: blind upscaling, denoising and compression-artifact removal, with a Python API and a lightweight ncnn binary.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>BSD-3-Clause</dd></div>
+<div><dt>License</dt><dd>BSD-3-Clause</dd></div>
 <div><dt>Stars</dt><dd>37.6k</dd></div>
-<div><dt>Updated</dt><dd>2024-08-06</dd></div>
+<div><dt>Latest updates</dt><dd>2024-08-06</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/real-esrgan.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/real-esrgan.html">View repo card →</a>
 </article><article class="repo-card" data-id="hunyuanvideo" data-lang="Python" data-license="other" data-scene="multimodal-visual" data-search="hunyuanvideo 腾讯混元的开源视频生成模型与推理代码，支持文本/图像到视频。 python 自定义许可 视频生成" data-tier="niche">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-niche">Niche</span></div>
 <h3 class="repo-name"><a href="/en/repos/hunyuanvideo.html">HunyuanVideo</a></h3>
@@ -226,11 +225,11 @@
 <p>Tencent Hunyuan’s open video generation models and inference code for text-to-video and image-to-video.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>NOASSERTION</dd></div>
+<div><dt>License</dt><dd>NOASSERTION</dd></div>
 <div><dt>Stars</dt><dd>12.8k</dd></div>
-<div><dt>Updated</dt><dd>2026-10-08</dd></div>
+<div><dt>Latest updates</dt><dd>2026-10-08</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/hunyuanvideo.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/hunyuanvideo.html">View repo card →</a>
 </article><article class="repo-card" data-id="cogvideo" data-lang="Python" data-license="permissive" data-scene="multimodal-visual" data-search="cogvideo 智谱 cogvideox 系列视频生成模型与推理代码，支持文本/图像到视频。 python apache-2.0 视频生成" data-tier="prod">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/cogvideo.html">CogVideo</a></h3>
@@ -238,11 +237,11 @@
 <p>Zhipu’s CogVideoX family of video generation models and inference code for text-to-video and image-to-video.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>13.2k</dd></div>
-<div><dt>Updated</dt><dd>2025-11-04</dd></div>
+<div><dt>Latest updates</dt><dd>2025-11-04</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/cogvideo.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/cogvideo.html">View repo card →</a>
 </article><article class="repo-card" data-id="ltx-video" data-lang="Python" data-license="permissive" data-scene="multimodal-visual" data-search="ltx-video lightricks 的实时视频生成模型与代码，基于 dit，强调速度与较低显存。 python apache-2.0 视频生成" data-tier="niche">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-niche">Niche</span></div>
 <h3 class="repo-name"><a href="/en/repos/ltx-video.html">LTX-Video</a></h3>
@@ -250,11 +249,11 @@
 <p>Lightricks’ real-time video generation model and code, based on a DiT and focused on speed and lower VRAM.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>11.4k</dd></div>
-<div><dt>Updated</dt><dd>2026-11-02</dd></div>
+<div><dt>Latest updates</dt><dd>2026-11-02</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/ltx-video.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/ltx-video.html">View repo card →</a>
 </article><article class="repo-card" data-id="flux1" data-lang="Python" data-license="permissive" data-scene="multimodal-visual" data-search="flux.1 black forest labs 的图像生成模型与推理代码：flux.1 [schnell] / [dev] / [pro] 三条线。 python apache-2.0 图像生成 flux" data-tier="prod">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/flux1.html">FLUX.1</a></h3>
@@ -262,11 +261,11 @@
 <p>Black Forest Labs image-generation models and inference code: FLUX.1 [schnell] / [dev] / [pro].</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>26.1k</dd></div>
-<div><dt>Updated</dt><dd>2025-07-31</dd></div>
+<div><dt>Latest updates</dt><dd>2025-07-31</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/flux1.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/flux1.html">View repo card →</a>
 </article><article class="repo-card" data-id="open-sora" data-lang="Python" data-license="permissive" data-scene="multimodal-visual" data-search="open-sora 开源视频生成全流程：数据清洗、vae、dit 训练、推理，支持文生视频与图生视频。 python apache-2.0 视频生成 dit 训练" data-tier="scale">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-scale">Scale / performance</span></div>
 <h3 class="repo-name"><a href="/en/repos/open-sora.html">Open-Sora</a></h3>
@@ -274,11 +273,11 @@
 <p>A full open video-generation pipeline: data cleaning, VAE, DiT training and inference for text-to-video and image-to-video.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>29.9k</dd></div>
-<div><dt>Updated</dt><dd>2026-04-09</dd></div>
+<div><dt>Latest updates</dt><dd>2026-04-09</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/open-sora.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/open-sora.html">View repo card →</a>
 </article><article class="repo-card" data-id="qwen-image" data-lang="Python" data-license="permissive" data-scene="multimodal-visual" data-search="qwen-image qwen 的图像生成与编辑模型，20b mmdit，主打复杂中文文字渲染、海报排版和多图编辑。 python apache-2.0 图像生成 图像编辑 中文文字" data-tier="scale">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-scale">Scale / performance</span></div>
 <h3 class="repo-name"><a href="/en/repos/qwen-image.html">Qwen-Image</a></h3>
@@ -286,11 +285,11 @@
 <p>Qwen’s image generation and editing model, a 20B MMDiT focused on complex Chinese text rendering, poster layout and multi-image editing.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>8.5k</dd></div>
-<div><dt>Updated</dt><dd>2026-02-10</dd></div>
+<div><dt>Latest updates</dt><dd>2026-02-10</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/qwen-image.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/qwen-image.html">View repo card →</a>
 </article><article class="repo-card" data-id="framepack" data-lang="Python" data-license="permissive" data-scene="multimodal-visual" data-search="framepack 面向低显存的视频生成框架，用下一帧预测和分段生成，把长视频生成压到 6gb 笔记本 gpu 可跑。 python apache-2.0 视频生成 低显存 长视频" data-tier="local">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-local">Local-first</span></div>
 <h3 class="repo-name"><a href="/en/repos/framepack.html">FramePack</a></h3>
@@ -298,11 +297,11 @@
 <p>A low-VRAM video generation framework using next-frame prediction and segmented generation, aiming at long clips on a 6GB laptop GPU.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>Apache-2.0</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>17.4k</dd></div>
-<div><dt>Updated</dt><dd>2025-10-16</dd></div>
+<div><dt>Latest updates</dt><dd>2025-10-16</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/framepack.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/framepack.html">View repo card →</a>
 </article><article class="repo-card" data-id="hunyuan3d-2" data-lang="Python" data-license="other" data-scene="multimodal-visual" data-search="hunyuan3d-2 腾讯混元的 3d 生成模型：图/文生 3d mesh，两阶段 shape + texture，支持轻量版与 pbr 纹理。 python 3d 生成 mesh 纹理 腾讯混元" data-tier="scale">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-scale">Scale / performance</span></div>
 <h3 class="repo-name"><a href="/en/repos/hunyuan3d-2.html">Hunyuan3D-2</a></h3>
@@ -310,11 +309,11 @@
 <p>Tencent Hunyuan’s 3D generation model: image or text to a 3D mesh with a two-stage shape and texture pipeline, including a lightweight variant and PBR textures.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>NOASSERTION</dd></div>
+<div><dt>License</dt><dd>NOASSERTION</dd></div>
 <div><dt>Stars</dt><dd>15.5k</dd></div>
-<div><dt>Updated</dt><dd>2025-10-28</dd></div>
+<div><dt>Latest updates</dt><dd>2025-10-28</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/hunyuan3d-2.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/hunyuan3d-2.html">View repo card →</a>
 </article><article class="repo-card" data-id="trellis" data-lang="Python" data-license="permissive" data-scene="multimodal-visual" data-search="trellis 微软的 3d 资产生成模型：文本或图片输入，输出辐射场、3d gaussian 与 mesh；核心是 structured latent（slat）统一表示与 rectified flow transformer。 python mit 3d 生成 cvpr 2025" data-tier="prod">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/trellis.html">TRELLIS</a></h3>
@@ -322,11 +321,11 @@
 <p>Microsoft’s 3D asset generation model: text or image input to a radiance field, 3D Gaussians and a mesh, built on a Structured LATent (SLAT) representation and a Rectified Flow Transformer.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>Python</dd></div>
-<div><dt>Licence</dt><dd>MIT</dd></div>
+<div><dt>License</dt><dd>MIT</dd></div>
 <div><dt>Stars</dt><dd>14.4k</dd></div>
-<div><dt>Updated</dt><dd>2026-10-27</dd></div>
+<div><dt>Latest updates</dt><dd>2026-10-27</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/trellis.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/trellis.html">View repo card →</a>
 </article><article class="repo-card" data-id="cvat" data-lang="—" data-license="permissive" data-scene="multimodal-visual" data-search="cvat 图像、视频、音频与 3d 数据的标注平台：框、多边形、关键点、轨迹、审核与团队协作都在一套 web 应用里。 python mit 标注 视频 / 3d" data-tier="prod">
 <div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/cvat.html">CVAT</a></h3>
@@ -334,33 +333,33 @@
 <p>An annotation platform for image, video, audio and 3D data: boxes, polygons, keypoints, tracks, review and team collaboration in one web app.</p>
 <dl class="repo-facts">
 <div><dt>Language</dt><dd>—</dd></div>
-<div><dt>Licence</dt><dd>MIT</dd></div>
+<div><dt>License</dt><dd>MIT</dd></div>
 <div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>Updated</dt><dd>—</dd></div>
+<div><dt>Latest updates</dt><dd>—</dd></div>
 </dl>
-<a class="repo-link" href="/en/repos/cvat.html">Open repo card →</a>
+<a class="repo-link" href="/en/repos/cvat.html">View repo card →</a>
 </article><article class="repo-card" data-id="lerobot" data-lang="Python" data-license="permissive" data-scene="multimodal-visual" data-search="lerobot hugging face 的机器人端到端学习库：统一数据集、策略模型与真实/仿真机器人接口，把具身智能流程开源化。 python apache-2.0 机器人 具身智能" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">多模态与视觉</span><span data-en="">Multimodal &amp; Visual</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/lerobot.html">LeRobot</a></h3>
+<div class="repo-top"><span class="badge">Multimodal, Image &amp; Video</span><span class="badge tier-prod">Production</span></div>
+<h3 class="repo-name"><a href="/en/repos/lerobot.html">LeRobot</a></h3>
 <p class="repo-owner">huggingface / lerobot</p>
-<p><span data-zh="">Hugging Face 的机器人端到端学习库：统一数据集、策略模型与真实/仿真机器人接口，把具身智能流程开源化。</span><span data-en="">Hugging Face’s end-to-end robot learning library: unified datasets, policies and real/sim robot interfaces for open embodied AI.</span></p>
+<p>Hugging Face’s end-to-end robot learning library: unified datasets, policies and real/sim robot interfaces for open embodied AI.</p>
 <dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
+<div><dt>Language</dt><dd>Python</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
 <div><dt>Stars</dt><dd>29.3k</dd></div>
-<div><dt>最近推送</dt><dd>2026-12-06</dd></div>
+<div><dt>Latest updates</dt><dd>2026-12-06</dd></div>
 </dl>
-<a class="repo-link" href="../repos/lerobot.html">看仓库卡 →</a>
+<a class="repo-link" href="/en/repos/lerobot.html">View repo card →</a>
 </article></div>
-<div class="section-head"></div>
-<div class="compare-wrap"><table class="compare-table"><thead><tr><th></th><th><a href="/en/repos/comfyui.html">ComfyUI</a></th><th><a href="/en/repos/sd-webui.html">Stable Diffusion WebUI</a></th><th><a href="/en/repos/diffusers.html">Diffusers</a></th><th><a href="/en/repos/fooocus.html">Fooocus</a></th><th><a href="/en/repos/invokeai.html">InvokeAI</a></th><th><a href="/en/repos/wan21.html">Wan2.1</a></th><th><a href="/en/repos/comfyui-manager.html">ComfyUI Manager</a></th><th><a href="/en/repos/sdnext.html">SD.Next</a></th><th><a href="/en/repos/real-esrgan.html">Real-ESRGAN</a></th><th><a href="/en/repos/hunyuanvideo.html">HunyuanVideo</a></th><th><a href="/en/repos/cogvideo.html">CogVideo</a></th><th><a href="/en/repos/ltx-video.html">LTX-Video</a></th><th><a href="/en/repos/flux1.html">FLUX.1</a></th><th><a href="/en/repos/open-sora.html">Open-Sora</a></th><th><a href="/en/repos/qwen-image.html">Qwen-Image</a></th><th><a href="/en/repos/framepack.html">FramePack</a></th><th><a href="/en/repos/hunyuan3d-2.html">Hunyuan3D-2</a></th><th><a href="/en/repos/trellis.html">TRELLIS</a></th><th><a href="/en/repos/cvat.html">CVAT</a></th></tr></thead><tbody>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>TypeScript</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>—</td></tr>
-<tr><td></td><td>GPL-3.0</td><td>AGPL-3.0</td><td>Apache-2.0</td><td>GPL-3.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>GPL-3.0</td><td>Apache-2.0</td><td>BSD-3-Clause</td><td>NOASSERTION</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>NOASSERTION</td><td>MIT</td><td>MIT</td></tr>
-<tr><td>Stars</td><td>147.5k</td><td>165.3k</td><td>34.9k</td><td>54.0k</td><td>29.1k</td><td>17.5k</td><td>16.9k</td><td>7.4k</td><td>37.6k</td><td>12.8k</td><td>13.2k</td><td>11.4k</td><td>26.1k</td><td>29.9k</td><td>8.5k</td><td>17.4k</td><td>15.5k</td><td>14.4k</td><td>—</td></tr>
-<tr><td></td><td>2026-11-18</td><td>2026-03-02</td><td>2026-11-18</td><td>2025-12-01</td><td>2026-11-19</td><td>2026-03-05</td><td>2026-11-20</td><td>2026-11-20</td><td>2024-08-06</td><td>2026-10-08</td><td>2025-11-04</td><td>2026-11-02</td><td>2025-07-31</td><td>2026-04-09</td><td>2026-02-10</td><td>2025-10-16</td><td>2025-10-28</td><td>2026-10-27</td><td>—</td></tr>
-<tr><td></td><td></td><td></td><td>API</td><td></td><td></td><td></td><td></td><td>Flux/SD3 WebUI</td><td></td><td></td><td></td><td></td><td></td><td>DiT API pipeline</td><td></td><td>6–8GB</td><td>3D image-to-3D + texture</td><td>3D mesh</td><td>3D</td></tr>
-<tr><td></td><td>Fooocus</td><td>ComfyUI</td><td>UI ComfyUI / WebUI</td><td>ComfyUI</td><td></td><td></td><td>GitHub</td><td>AUTOMATIC1111</td><td></td><td>24GB</td><td></td><td></td><td>dev</td><td></td><td>20B</td><td></td><td>CAD mesh</td><td>UV</td><td>Label Studio</td></tr>
+<div class="section-head"><h2>Side by side</h2><span class="sub">Licence, language, activity, fit / not fit</span></div>
+<div class="compare-wrap"><table class="compare-table"><thead><tr><th>Field</th><th><a href="/en/repos/comfyui.html">ComfyUI</a></th><th><a href="/en/repos/sd-webui.html">Stable Diffusion WebUI</a></th><th><a href="/en/repos/diffusers.html">Diffusers</a></th><th><a href="/en/repos/fooocus.html">Fooocus</a></th><th><a href="/en/repos/invokeai.html">InvokeAI</a></th><th><a href="/en/repos/wan21.html">Wan2.1</a></th><th><a href="/en/repos/comfyui-manager.html">ComfyUI Manager</a></th><th><a href="/en/repos/sdnext.html">SD.Next</a></th><th><a href="/en/repos/real-esrgan.html">Real-ESRGAN</a></th><th><a href="/en/repos/hunyuanvideo.html">HunyuanVideo</a></th><th><a href="/en/repos/cogvideo.html">CogVideo</a></th><th><a href="/en/repos/ltx-video.html">LTX-Video</a></th><th><a href="/en/repos/flux1.html">FLUX.1</a></th><th><a href="/en/repos/open-sora.html">Open-Sora</a></th><th><a href="/en/repos/qwen-image.html">Qwen-Image</a></th><th><a href="/en/repos/framepack.html">FramePack</a></th><th><a href="/en/repos/hunyuan3d-2.html">Hunyuan3D-2</a></th><th><a href="/en/repos/trellis.html">TRELLIS</a></th><th><a href="/en/repos/cvat.html">CVAT</a></th><th><a href="/en/repos/lerobot.html">LeRobot</a></th></tr></thead><tbody>
+<tr><td>Starting tier</td><td>Start here</td><td>Start here</td><td>Production</td><td>Lightweight</td><td>Production</td><td>Niche</td><td>Lightweight</td><td>Production</td><td>Lightweight</td><td>Niche</td><td>Production</td><td>Niche</td><td>Production</td><td>Scale / performance</td><td>Scale / performance</td><td>Local-first</td><td>Scale / performance</td><td>Production</td><td>Production</td><td>Production</td></tr>
+<tr><td>Language</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>TypeScript</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>—</td><td>Python</td></tr>
+<tr><td>Licence</td><td>GPL-3.0</td><td>AGPL-3.0</td><td>Apache-2.0</td><td>GPL-3.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>GPL-3.0</td><td>Apache-2.0</td><td>BSD-3-Clause</td><td>NOASSERTION</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>NOASSERTION</td><td>MIT</td><td>MIT</td><td>Apache-2.0</td></tr>
+<tr><td>Stars</td><td>147.5k</td><td>165.3k</td><td>34.9k</td><td>54.0k</td><td>29.1k</td><td>17.5k</td><td>16.9k</td><td>7.4k</td><td>37.6k</td><td>12.8k</td><td>13.2k</td><td>11.4k</td><td>26.1k</td><td>29.9k</td><td>8.5k</td><td>17.4k</td><td>15.5k</td><td>14.4k</td><td>—</td><td>29.3k</td></tr>
+<tr><td>Last push</td><td>2026-11-18</td><td>2026-03-02</td><td>2026-11-18</td><td>2025-12-01</td><td>2026-11-19</td><td>2026-03-05</td><td>2026-11-20</td><td>2026-11-20</td><td>2024-08-06</td><td>2026-10-08</td><td>2025-11-04</td><td>2026-11-02</td><td>2025-07-31</td><td>2026-04-09</td><td>2026-02-10</td><td>2025-10-16</td><td>2025-10-28</td><td>2026-10-27</td><td>—</td><td>2026-12-06</td></tr>
+<tr><td>Fit</td><td>Graph workflows are reproducible and inspectable.</td><td>The most familiar interface for SD workflows.</td><td>Pipelines make model loading and inference composable.</td><td>Low parameter count lowers the learning curve.</td><td>Canvas and layers support iterative editing.</td><td>Covers both text and image conditioning.</td><td>Finds missing nodes instead of hand-installing dependencies.</td><td>Multiple backends beyond CUDA.</td><td>Handles real degradation, not only clean bicubic downscaling.</td><td>Open weights and code for local video work.</td><td>Open code and weights across several sizes.</td><td>Speed-oriented design.</td><td>Open weights and code; runs locally and can be fine-tuned.</td><td>Covers data preparation through training, not only inference.</td><td>Strong Chinese text rendering compared with many image models.</td><td>Designed for very small GPU memory.</td><td>Generates a usable mesh, not only a point cloud.</td><td>One representation supports several 3D outputs.</td><td>Video and 3D annotation are the strengths: track interpolation, multi-view, review and QC are finer than generic tools.</td><td>Covers data collection, training, evaluation and deployment.</td></tr>
+<tr><td>Not for</td><td>You want a one-click app with no graph editing.</td><td>You need a modern multi-user production service.</td><td>You want a visual workflow editor.</td><td>You need precise control over samplers and composition.</td><td>You only need a single text-to-image call.</td><td>You need real-time generation on a laptop.</td><td>You run ComfyUI without custom nodes.</td><td>You need the most conservative, widely tested UI.</td><td>You need creative generation rather than restoration.</td><td>You need short generation times on small GPUs.</td><td>You need CPU-only generation.</td><td>You need the highest visual fidelity regardless of cost.</td><td>For free commercial use, read the weight license; [dev] is typically non-commercial.</td><td>You only want to generate a clip from a prompt.</td><td>You need fast generation on a small GPU.</td><td>You need the highest motion quality.</td><td>You need CAD-precision geometry.</td><td>You need production-ready asset pipelines with retopology.</td><td>A few dozen images with no team review: Label Studio is lighter.</td><td>No robot hardware and no simulation research.</td></tr>
 </tbody></table></div>
 </div>
 </main>
@@ -392,7 +391,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

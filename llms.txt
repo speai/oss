@@ -1,9 +1,10 @@
 # 开源 AI 工具库
 
-> 150 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
+> 152 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
 
 - [首页](https://oss.specul.com/)
 - [全部仓库](https://oss.specul.com/all.html)
+- [2026 增补](https://oss.specul.com/2026.html)
 - [并排对比](https://oss.specul.com/compare.html)
 - [收录方法](https://oss.specul.com/about.html)
 
@@ -165,7 +166,7 @@
 - [Opik](https://oss.specul.com/repos/opik.html) — Comet 开源的 LLM 追踪、评测与监控平台：trace 树、数据集实验、LLM 评审与生产看板，可完全自托管。 许可 Apache-2.0。
 - [MCP Toolbox for Databases](https://oss.specul.com/repos/mcp-toolbox.html) — Google 开源的数据库 MCP server：把数据库连接池、认证与工具定义集中管理，让 coding agent 安全查库。 许可 Apache-2.0。
 - [MarkItDown](https://oss.specul.com/repos/markitdown.html) — 微软开源的文件转 Markdown 工具：PDF、Office、图片、音频、HTML 等转结构化 Markdown，便于喂给 LLM。 许可 MIT。
-- [Forma](https://oss.specul.com/repos/forma.html) — 给 AI agent 用的纯 Rust headless 3D 建模引擎：提供命令行与 MCP 接口，替代 agent 用 Python bpy 驱动 953MB 的 headless Blender。 许可 GPL-3.0。
-- [Formal Papers](https://oss.specul.com/repos/formal-papers.html) — DeepMind 开源的 Lean 4 形式化集合，覆盖数学与计算机科学论文，规模约 2.8 万篇的机器可检查形式化。 许可 Apache-2.0。
 - [Sakana Code](https://oss.specul.com/repos/sakana-code.html) — Sakana AI 开源的编程智能体：Rust 核心（sakanacode-core）+ CLI + 插件 SDK，循环 / 工具 / 中间件可插件化；默认编排模型 Fugu Max v2。 许可 Apache-2.0。
 - [deepseek-recipe](https://oss.specul.com/repos/deepseek-recipe.html) — DeepSeek 开源的 API 转换与提示词编码库（Rust + Python 绑定）：把 Messages / Chat Completions / Responses 统一成 Conversation 格式，渲染 V4/V4.1 提示词、编码 token、解析输出，便于自建推理后端接入多格式 API。 许可 MIT。
+- [Forma](https://oss.specul.com/repos/forma.html) — 给 AI agent 用的纯 Rust headless 3D 建模引擎：提供命令行与 MCP 接口，替代 agent 用 Python bpy 驱动 953MB 的 headless Blender。 许可 GPL-3.0。
+- [Formal Papers](https://oss.specul.com/repos/formal-papers.html) — DeepMind 开源的 Lean 4 形式化集合，覆盖数学与计算机科学论文，规模约 2.8 万篇的机器可检查形式化。 许可 Apache-2.0。
