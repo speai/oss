@@ -1,8 +1,6 @@
 <!DOCTYPE html>
-
 <html lang="zh-CN">
 <head>
-<script src="brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>怎么挑仓库 · 开源 AI 工具库</title>
@@ -18,11 +16,12 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="brand.css?v=37d1072be69b" rel="stylesheet"/>
+<script src="brand.js?v=56ca1930681b"></script>
+<link href="brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="site.css" rel="stylesheet"/>
-<link href="oss.css?v=c93c2fbc" rel="stylesheet"/>
+<link href="oss.css?v=07e5c0fa" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"怎么挑仓库 · 开源 AI 工具库","description":"OSS 站里都是什么仓库、卡片字段怎么看、开源许可与安全边界，以及和工具站的分工；读完能判断一个仓库值不值得拿下来跑。","url":"https://oss.specul.com/about.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link href="https://oss.specul.com/en/about.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/about.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/about.html" hreflang="x-default" rel="alternate"/></head>
+<link href="https://oss.specul.com/about.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/about.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/about.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -100,19 +99,19 @@
 <header class="page-head">
 <p class="eyebrow">OSS · About</p>
 <h1><span data-zh="">怎么挑这里面的仓库</span><span data-en="">How to choose a repository here</span></h1>
-<p class="lede">这个站帮你判断一个仓库能不能拿下来、读得懂、跑得动、改得动。至于“哪个最强”，这里不回答，也回答不了。</p>
+<p class="lede"><span data-zh="">这个站帮你判断一个仓库能不能拿下来、读得懂、跑得动、改得动。至于“哪个最强”，这里不回答，也回答不了。</span><span data-en="">This site helps you judge whether a repository can be picked up, understood, run and modified. It does not answer — and cannot answer — “which one is strongest”.</span></p>
 </header>
 <div class="detail-body">
-<h2>这里都是什么仓库</h2>
-<p>公开 GitHub、AI 相关、有明确用途，拿下来能读、能改、能部署。优先收文档齐全、许可清楚、最近一年有维护的。只有宣传页没有代码的、许可不清的、纯模型权重的、商业 SaaS 的，不在这里。</p>
-<h2>卡片上的字段怎么看</h2>
-<p>star / fork / 语言 / 许可 / 最近推送来自 GitHub。star 是快照，能说明关注度，不能说明质量；许可以仓库 LICENSE 为准；“适合 / 不适合”是编辑判断，不是 GitHub 元数据。</p>
-<h2>开源不等于随便用</h2>
-<p>GPL / AGPL 有传染性，模型权重和代码可能用不同许可；商用、再分发前请自己读许可原文。代码、脚本、权重也有安全风险，本站只做索引和提示，不审计代码。</p>
-<h2>和工具站怎么分</h2>
-<p>工具站写“别人帮你跑的服务怎么用”：价格、权限、能力、限制。OSS 写“你自己拿下来跑”：许可、活跃度、依赖、上手成本、能不能改。同一个项目可以两站各一张卡，但正文不复制，互相链一次。</p>
-<h2>发现错误</h2>
-<p>写清哪个仓库、哪个字段、证据链接，发到 <a href="https://specul.com/correct.html">纠错页</a>。</p>
+<h2><span data-zh="">这里都是什么仓库</span><span data-en="">What repositories are listed here</span></h2>
+<p><span data-zh="">公开 GitHub、AI 相关、有明确用途，拿下来能读、能改、能部署。优先收文档齐全、许可清楚、最近一年有维护的。只有宣传页没有代码的、许可不清的、纯模型权重的、商业 SaaS 的，不在这里。</span><span data-en="">Public GitHub projects, AI-related, with a clear purpose, that you can pick up, read, modify and deploy. Preference goes to well-documented, clearly licensed projects maintained within the last year. Landing pages with no code, unclear licences, weights-only releases and commercial SaaS are not included.</span></p>
+<h2><span data-zh="">卡片上的字段怎么看</span><span data-en="">How to read the fields on a card</span></h2>
+<p><span data-zh="">star / fork / 语言 / 许可 / 最近推送来自 GitHub。star 是快照，能说明关注度，不能说明质量；许可以仓库 LICENSE 为准；“适合 / 不适合”是编辑判断，不是 GitHub 元数据。</span><span data-en="">Stars, forks, language, licence and last push come from GitHub. Stars are a snapshot: they show attention, not quality. The licence follows the repository LICENSE; “fit / not fit” are editorial judgements, not GitHub metadata.</span></p>
+<h2><span data-zh="">开源不等于随便用</span><span data-en="">Open source does not mean use it however you like</span></h2>
+<p><span data-zh="">GPL / AGPL 有传染性，模型权重和代码可能用不同许可；商用、再分发前请自己读许可原文。代码、脚本、权重也有安全风险，本站只做索引和提示，不审计代码。</span><span data-en="">GPL / AGPL are copyleft, and model weights and code may use different licences; read the licence text yourself before commercial use or redistribution. Code, scripts and weights also carry security risks; this site only indexes and flags them, it does not audit code.</span></p>
+<h2><span data-zh="">和工具站怎么分</span><span data-en="">How this differs from the tools site</span></h2>
+<p><span data-zh="">工具站写“别人帮你跑的服务怎么用”：价格、权限、能力、限制。OSS 写“你自己拿下来跑”：许可、活跃度、依赖、上手成本、能不能改。同一个项目可以两站各一张卡，但正文不复制，互相链一次。</span><span data-en="">The tools site covers how to use a service someone else runs for you: pricing, permissions, capabilities, limits. OSS covers what you take down and run yourself: licence, activity, dependencies, onboarding cost and whether you can change it. The same project can have a card on both sites, but body text is not copied; they link to each other once.</span></p>
+<h2><span data-zh="">发现错误</span><span data-en="">Found an error</span></h2>
+<p><span data-zh="">写清哪个仓库、哪个字段、证据链接，发到 <a href="https://specul.com/correct.html">纠错页</a>。</span><span data-en="">Tell us which repository, which field and the evidence link via the <a href="https://specul.com/correct.html">corrections page</a>.</span></p>
 </div>
 <div class="note"><b>English index:</b> see <a href="llms.en.txt">llms.en.txt</a> for a short English map of this site.</div>
 </div>

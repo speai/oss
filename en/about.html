@@ -1,28 +1,27 @@
 <!DOCTYPE html>
-
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>How to choose a repository here | OSS</title>
-<meta content="This site helps you decide whether a repository can be picked up, understood, run and changed. It does not answer “which is strongest”, and cannot." name="description"/>
+<meta content="This site helps you judge whether a repository can be picked up, understood, run and modified. It does not answer — and cannot answer — “which one is…" name="description"/>
 <link href="https://oss.specul.com/en/about.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="OSS" property="og:site_name"/>
 <meta content="https://oss.specul.com/en/about.html" property="og:url"/>
 <meta content="How to choose a repository here | OSS" property="og:title"/>
-<meta content="This site helps you decide whether a repository can be picked up, understood, run and changed. It does not answer “which is strongest”, and cannot." property="og:description"/>
+<meta content="This site helps you judge whether a repository can be picked up, understood, run and modified. It does not answer — and cannot answer — “which one is…" property="og:description"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="zh_CN" property="og:locale:alternate"/>
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
-<link href="/oss.css" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"How to choose a repository here | OSS","description":"This site helps you decide whether a repository can be picked up, understood, run and changed. It does not answer “which is strongest”, and cannot.","url":"https://oss.specul.com/en/about.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<meta content="How to choose a repository here | OSS" name="twitter:title"/><meta content="This site helps you decide whether a repository can be picked up, understood, run and changed. It does not answer “which is strongest”, and cannot." name="twitter:description"/><meta content="index,follow" name="robots"/><link href="https://oss.specul.com/en/about.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/about.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/about.html" hreflang="x-default" rel="alternate"/></head>
+<link href="/oss.css?v=07e5c0fa" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"How to choose a repository here | OSS","description":"This site helps you judge whether a repository can be picked up, understood, run and modified. It does not answer — and cannot answer — “which one is…","url":"https://oss.specul.com/en/about.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<meta content="How to choose a repository here | OSS" name="twitter:title"/><meta content="This site helps you judge whether a repository can be picked up, understood, run and modified. It does not answer — and cannot answer — “which one is…" name="twitter:description"/><link href="https://oss.specul.com/about.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/about.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/about.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -60,7 +59,7 @@
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
 <button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
-<a aria-label="Switch to Chinese" class="icon-btn" href="/about.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">中文</a>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/about.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
@@ -95,10 +94,28 @@
 <nav><a href="https://specul.com/en/legal.html">Legal terms</a></nav>
 </div>
 </aside>
-<main id="main"><div class="container"><header class="page-head"><p class="eyebrow">English edition</p><h1>How to choose a repository here</h1><p class="lede">This site helps you decide whether a repository can be picked up, understood, run and changed. It does not answer “which is strongest”, and cannot.</p></header><div class="sec-body"><h2>What gets included</h2><p>Public GitHub repositories related to AI, with a clear use, that can be cloned, read, changed and deployed. We prefer complete documentation, a clear licence and maintenance within the last year. Repositories with only a landing page, an unclear licence, model weights only, or a commercial SaaS product are out of scope.</p>
-<h2>How to read the card fields</h2><p>Stars, forks, language, licence and last push come from GitHub. Stars are a snapshot of attention, not a quality score. The licence is governed by the repository LICENSE. “Good for / not for” is an editorial judgment, not GitHub metadata.</p>
-<h2>Open source is not free-for-all</h2><p>GPL and AGPL have copyleft obligations; model weights and code can use different licences. Read the original licence before commercial use or redistribution. Code, scripts and weights also carry security risk; this site indexes and flags, but does not audit code.</p>
-<h2>How it differs from the tools site</h2><p>The tools site covers services someone else runs for you: price, permissions, capabilities and limits. OSS covers what you run yourself: licence, activity, dependencies, onboarding cost and whether you can change it. The same project can have a card on both sites; the bodies are not copied.</p></div><div class="sec-sources">English edition. Licence and repository facts are snapshots; verify the source before use.</div></div></main>
+<main id="main">
+<div class="container">
+<header class="page-head">
+<p class="eyebrow">OSS · About</p>
+<h1>How to choose a repository here</h1>
+<p class="lede">This site helps you judge whether a repository can be picked up, understood, run and modified. It does not answer — and cannot answer — “which one is strongest”.</p>
+</header>
+<div class="detail-body">
+<h2>What repositories are listed here</h2>
+<p>Public GitHub projects, AI-related, with a clear purpose, that you can pick up, read, modify and deploy. Preference goes to well-documented, clearly licensed projects maintained within the last year. Landing pages with no code, unclear licences, weights-only releases and commercial SaaS are not included.</p>
+<h2>How to read the fields on a card</h2>
+<p>Stars, forks, language, licence and last push come from GitHub. Stars are a snapshot: they show attention, not quality. The licence follows the repository LICENSE; “fit / not fit” are editorial judgements, not GitHub metadata.</p>
+<h2>Open source does not mean use it however you like</h2>
+<p>GPL / AGPL are copyleft, and model weights and code may use different licences; read the licence text yourself before commercial use or redistribution. Code, scripts and weights also carry security risks; this site only indexes and flags them, it does not audit code.</p>
+<h2>How this differs from the tools site</h2>
+<p>The tools site covers how to use a service someone else runs for you: pricing, permissions, capabilities, limits. OSS covers what you take down and run yourself: licence, activity, dependencies, onboarding cost and whether you can change it. The same project can have a card on both sites, but body text is not copied; they link to each other once.</p>
+<h2>Found an error</h2>
+<p>Tell us which repository, which field and the evidence link via the <a href="https://specul.com/en/correct.html">corrections page</a>.</p>
+</div>
+<div class="note"><b>English index:</b> see <a href="/llms.en.txt">llms.en.txt</a> for a short English map of this site.</div>
+</div>
+</main>
 <footer class="site-footer foot-single">
 <div class="container foot-line">
 <div class="foot-brand">

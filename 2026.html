@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>2026 开源库增补 | 开源 AI 工具库</title>
+<meta content="2026 开源库增补：DeepSeek deepseek-recipe 与 Sakana AI Sakana Code，含许可、依赖、为什么值得看与不适合谁。" name="description"/>
+<link href="https://oss.specul.com/2026.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="2026 开源库增补 | 开源 AI 工具库" property="og:site_name"/>
+<meta content="https://oss.specul.com/2026.html" property="og:url"/>
+<meta content="2026 开源库增补 | 开源 AI 工具库" property="og:title"/>
+<meta content="2026 开源库增补：DeepSeek deepseek-recipe 与 Sakana AI Sakana Code，含许可、依赖、为什么值得看与不适合谁。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script src="brand.js?v=56ca1930681b"></script>
+<link href="brand.css?v=56ca1930681b" rel="stylesheet"/>
+<link href="site.css" rel="stylesheet"/>
+<link href="/u26.css?v=d60e521e91f6" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"2026 开源库增补 | 开源 AI 工具库","description":"2026 开源库增补：DeepSeek deepseek-recipe 与 Sakana AI Sakana Code，含许可、依赖、为什么值得看与不适合谁。","url":"https://oss.specul.com/2026.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<link href="https://oss.specul.com/2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/2026.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/2026.html" hreflang="x-default" rel="alternate"/></head>
+<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
+     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
+     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
+     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
+     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
+     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
+     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav aria-label="站点导航" class="nav-links">
+<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
+<a aria-current="page" href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
+<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
+<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/2026.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
+<section class="u26-hero"><div class="container">
+<p class="u26-kicker"><span data-zh="">开源库 · 2026 增补 · 2026-12-17</span><span data-en="">Open source · 2026 additions · 2026-12-17</span></p>
+<h1 class="u26-h1"><span data-zh="">年末两条开源新库：<br/>一条管 API，一条管 Agent</span><span data-en="">Two late-2026 open-source releases:<br/>one for APIs, one for agents</span></h1>
+<p class="u26-lede"><span data-zh="">这一页补两条 2026 年 12 月新建、且值得拆开源码读的开源仓库：DeepSeek 的 deepseek-recipe 把三类 API 请求统一成 Conversation 并负责 V4.1 提示词编码；Sakana AI 的 Sakana Code 把编程智能体的循环、工具、中间件与 UI 全部做成插件。两条都已收进开源库的完整条目页，规格、许可与边界以条目页为准。</span><span data-en="">This page adds two repositories opened in December 2026 that reward reading the source: DeepSeek's deepseek-recipe unifies three API request formats into Conversation and handles V4.1 prompt encoding; Sakana AI's Sakana Code turns the coding agent's loop, tools, middleware and UI into plugins. Both have full entries in the open-source library; specs, licences and limits follow those entries.</span></p>
+<p class="u26-note"><span data-zh="">每条都分开写「能解决什么」「为什么值得看」「不适合谁」；许可只抄仓库声明，不替读者判断商用合规。星标与活跃度是动态数据，不在增补页固化。</span><span data-en="">Each entry separates what it solves, why it matters and who it is not for; licences repeat the repository declaration and do not settle commercial compliance for you. Stars and activity are dynamic and are not frozen into this page.</span></p>
+<div class="u26-chips"><span class="u26-chip"><span data-zh="">新增条目</span><span data-en="">New entries</span> <b>2</b></span><span class="u26-chip"><span data-zh="">核验日期</span><span data-en="">Verified</span> <b>2026-12-15</b></span></div>
+</div></section>
+<section class="u26-section"><div class="container">
+<figure class="u26-figure"><svg aria-label="时间线" class="vz-svg" data-ui-aria-label-en="Timeline" data-ui-aria-label-zh="时间线" role="img" viewbox="0 0 760 114" xmlns="http://www.w3.org/2000/svg">
+<text class="vz-t-dim" text-anchor="end" x="104" y="27">2026-12-15</text>
+<line class="vz-axis" x1="120" x2="120" y1="10" y2="54"></line>
+<circle cx="120" cy="22" r="6" style="fill:var(--cat-violet)"></circle>
+<text class="vz-t-strong" x="140" y="27">Sakana Code</text>
+<text class="vz-t-dim" x="140" y="47">开源库 / 编程智能体</text>
+<text class="vz-t-dim" text-anchor="end" x="104" y="75">2026-12-14</text>
+<line class="vz-axis" x1="120" x2="120" y1="58" y2="102"></line>
+<circle cx="120" cy="70" r="6" style="fill:var(--cat-violet)"></circle>
+<text class="vz-t-strong" x="140" y="75">deepseek-recipe</text>
+<text class="vz-t-dim" x="140" y="95">开源库 / API 基础设施</text></svg><figcaption><span data-zh="">按收录日期，最新在上；两条均为 2026 年 12 月开源。</span><span data-en="">By inclusion date, newest first; both were open-sourced in December 2026.</span></figcaption></figure>
+<div class="u26-grid"><article class="u26-card" id="sakana-code">
+<div class="u26-meta"><span class="u26-badge">2026-12-15</span><span class="u26-tag"><span data-zh="">开源库 / 编程智能体</span><span data-en="">Open source / coding agent</span></span></div>
+<h2><span data-zh="">Sakana Code：Rust 核心 + 插件 SDK 的编程智能体</span><span data-en="">Sakana Code: a coding agent with a Rust core and plugin SDK</span></h2>
+<p class="u26-p"><span data-zh="">Sakana AI 开源内部编程智能体 Sakana Code（Apache-2.0）：Rust 核心 sakanacode-core、CLI 与插件 SDK 同仓发布，循环 / 工具 / 中间件 / UI 均可插件化；默认编排模型为同日发布的 Fugu Max v2。</span><span data-en="">Sakana AI open-sourced its in-house coding agent Sakana Code under Apache-2.0: a Rust core (sakanacode-core), CLI and plugin SDKs ship from one repository with pluggable loop, tools, middleware and UI; the default orchestration model is Fugu Max v2, released the same day.</span></p>
+<dl class="u26-dl"><dt><span data-zh="">仓库</span><span data-en="">Repository</span></dt><dd>github.com/SakanaAI/SakanaCode</dd><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">Apache-2.0；第三方代码与素材保留各自许可</span><span data-en="">Apache-2.0; third-party code and assets keep their own licences</span></dd><dt><span data-zh="">语言 / 发布</span><span data-en="">Language / packages</span></dt><dd><span data-zh="">Rust 核心 + CLI；crates.io：sakanacode / sakanacode-core / sakanacode-sdk</span><span data-en="">Rust core + CLI; crates.io: sakanacode / sakanacode-core / sakanacode-sdk</span></dd><dt><span data-zh="">默认模型</span><span data-en="">Default model</span></dt><dd><span data-zh="">编排模型 Fugu Max v2（$1 / $4.5 / $0.1 每百万 token）</span><span data-en="">Orchestration model Fugu Max v2 ($1 / $4.5 / $0.1 per million tokens)</span></dd><dt><span data-zh="">建仓日期</span><span data-en="">Repository opened</span></dt><dd>2026-12-10</dd><dt><span data-zh="">核验日期</span><span data-en="">Verified</span></dt><dd>2026-12-15</dd></dl>
+<div class="u26-block"><b><span data-zh="">为什么值得看</span><span data-en="">Why it matters</span></b><p><span data-zh="">一切皆插件：循环、工具、中间件与 UI 都能拆换，适合想在可读源码上二次开发 coding agent 的团队。模型与引擎解耦，可换其他模型；协议层单独成目录，便于看清工具调用边界。</span><span data-en="">Everything is a plugin: loop, tools, middleware and UI can all be swapped, which suits teams that want to build a coding agent on readable source. Model and engine are decoupled, so other models can be substituted, and the protocol layer sits in its own directory so tool-call boundaries are visible.</span></p></div>
+<div class="u26-block u26-boundary"><b><span data-zh="">边界 / 它没主张什么</span><span data-en="">Boundary / what it does not claim</span></b><p><span data-zh="">它不是零配置聊天编程助手：需要读 docs/ 与 SDK，是工程底座而非开箱即用工具。项目 2026-12-10 才建仓，插件与文档仍在早期；README 声明第三方代码与素材保留各自许可，assets 图与依赖商用前需逐项核对。</span><span data-en="">It is not a zero-config chat coding assistant: expect to read docs/ and the SDK — an engineering base rather than an out-of-the-box tool. The repository was opened on 10 December 2026 and plugins and docs are still early; the README says third-party code and assets keep their own licences, so check assets and dependencies before commercial use.</span></p></div>
+<p class="u26-src"><span data-zh="">来源</span><span data-en="">Sources</span>：<a href="https://github.com/SakanaAI/SakanaCode" rel="noopener" target="_blank"><span data-zh="">SakanaAI/SakanaCode（官方仓库）</span><span data-en="">SakanaAI/SakanaCode (official repo)</span></a> · <a href="https://sakana.ai/code" rel="noopener" target="_blank"><span data-zh="">Sakana Code 官方页</span><span data-en="">Sakana Code official page</span></a></p>
+</article><article class="u26-card" id="deepseek-recipe">
+<div class="u26-meta"><span class="u26-badge">2026-12-14</span><span class="u26-tag"><span data-zh="">开源库 / API 基础设施</span><span data-en="">Open source / API infrastructure</span></span></div>
+<h2><span data-zh="">deepseek-recipe：把三种 API 请求统一为 Conversation 的 Rust + Python 库</span><span data-en="">deepseek-recipe: a Rust + Python library that unifies three API request formats into Conversation</span></h2>
+<p class="u26-p"><span data-zh="">DeepSeek 开源 deepseek-recipe（MIT）：把 Messages / Chat Completions / Responses 三类 API 请求统一为 Conversation 格式，渲染 V4 / V4.1 提示词、编码 token 并解析输出，便于自建推理后端接入多格式 API。</span><span data-en="">DeepSeek open-sourced deepseek-recipe under MIT: it converts Messages, Chat Completions and Responses requests into one Conversation format, renders V4 / V4.1 prompts, encodes tokens and parses outputs so self-hosted inference backends can accept multiple API formats.</span></p>
+<dl class="u26-dl"><dt><span data-zh="">仓库</span><span data-en="">Repository</span></dt><dd>github.com/deepseek-ai/deepseek-recipe</dd><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">MIT（代码）；分词器资源与模型权重按 DeepSeek 各自条款</span><span data-en="">MIT (code); tokenizer assets and model weights follow DeepSeek's own terms</span></dd><dt><span data-zh="">语言</span><span data-en="">Language</span></dt><dd><span data-zh="">Rust；提供 Python 绑定</span><span data-en="">Rust; Python bindings provided</span></dd><dt><span data-zh="">模块</span><span data-en="">Crates</span></dt><dd>core / encoding / image / python / server-rs / server-py</dd><dt><span data-zh="">覆盖模型</span><span data-en="">Models covered</span></dt><dd><span data-zh="">提示词渲染仅覆盖 DeepSeek V4 / V4.1</span><span data-en="">Prompt rendering covers DeepSeek V4 / V4.1 only</span></dd><dt><span data-zh="">核验日期</span><span data-en="">Verified</span></dt><dd>2026-12-15</dd></dl>
+<div class="u26-block"><b><span data-zh="">为什么值得看</span><span data-en="">Why it matters</span></b><p><span data-zh="">三种请求格式收束成一个 Conversation：自建推理后端不用为每个 API 格式各写一套适配。提示词渲染、token 编码与输出解析拆成独立 crate，可单用也可组合，流式与分词器另有专文说明。</span><span data-en="">Three request formats collapse into one Conversation, so a self-hosted backend does not need a separate adapter per API format. Prompt rendering, token encoding and output parsing are separate crates that work alone or together, with dedicated notes on streaming and the tokenizer.</span></p></div>
+<div class="u26-block u26-boundary"><b><span data-zh="">边界 / 它没主张什么</span><span data-en="">Boundary / what it does not claim</span></b><p><span data-zh="">它面向自建推理后端：调用方仍要自己提供推理、工具执行与 HTTP 传输。提示词渲染只覆盖 DeepSeek V4 / V4.1，换别的模型要自己换模板。代码为 MIT，但分词器资源与模型权重各有条款，商用前需逐项核对。</span><span data-en="">It targets self-hosted inference backends: callers still supply inference, tool execution and HTTP transport. Prompt rendering covers only DeepSeek V4 / V4.1; other models need a different template. The code is MIT, but tokenizer assets and model weights carry their own terms — check each before commercial use.</span></p></div>
+<p class="u26-src"><span data-zh="">来源</span><span data-en="">Sources</span>：<a href="https://github.com/deepseek-ai/deepseek-recipe" rel="noopener" target="_blank"><span data-zh="">deepseek-ai/deepseek-recipe（官方仓库）</span><span data-en="">deepseek-ai/deepseek-recipe (official repo)</span></a> · <a href="https://github.com/deepseek-ai/deepseek-recipe/blob/main/README.md" rel="noopener" target="_blank"><span data-zh="">README（官方）</span><span data-en="">README (official)</span></a></p>
+</article></div>
+<p class="u26-note"><b><span data-zh="">下一步</span><span data-en="">Next</span>：</b><a href="https://oss.specul.com/"><span data-zh="">回到开源库看全部 152 个仓库</span><span data-en="">Back to all 152 repositories</span> →</a></p>
+</div></section>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span>
+<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
+</nav>
+<nav aria-label="Legal and corrections" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
+</nav>
+</div>
+</footer>
+<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
+<a aria-current="page" href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
+<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
+<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
+</nav>
+</body>
+</html>
