@@ -1,27 +1,27 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="../brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>LightEval · 开源 AI 工具库</title>
-<meta content="Hugging Face 的一站式 LLM 评测工具：多种后端、数百个任务与自定义指标，单进程即可跑完整评测。 许可 MIT，Python，2.6k stars（2026-12-06 快照）。" name="description"/>
+<meta content="LightEval：Hugging Face 的一站式 LLM 评测工具：多种后端、数百个任务与自定义指标，单进程即可跑完整评测。 许可 MIT，Python，2.6k stars（2026-11-20 快照）。" name="description"/>
 <link href="https://oss.specul.com/repos/lighteval.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
-<meta content="开源 AI 工具库" property="og:site_name"/>
+<meta content="LightEval · 开源 AI 工具库" property="og:site_name"/>
 <meta content="https://oss.specul.com/repos/lighteval.html" property="og:url"/>
 <meta content="LightEval · 开源 AI 工具库" property="og:title"/>
-<meta content="Hugging Face 的一站式 LLM 评测工具：多种后端、数百个任务与自定义指标，单进程即可跑完整评测。 许可 MIT，Python，2.6k stars（2026-12-06 快照）。" property="og:description"/>
+<meta content="LightEval：Hugging Face 的一站式 LLM 评测工具：多种后端、数百个任务与自定义指标，单进程即可跑完整评测。 许可 MIT，Python，2.6k stars（2026-11-20 快照）。" property="og:description"/>
 <meta content="zh_CN" property="og:locale"/>
 <meta content="en_US" property="og:locale:alternate"/>
 <meta content="#16121f" name="theme-color"/>
 <link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="../brand.css?v=37d1072be69b" rel="stylesheet"/>
+<script src="../brand.js?v=56ca1930681b"></script>
+<link href="../brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="../site.css" rel="stylesheet"/>
-<link href="../oss.css?v=c93c2fbc" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"LightEval · 开源 AI 工具库","description":"Hugging Face 的一站式 LLM 评测工具：多种后端、数百个任务与自定义指标，单进程即可跑完整评测。 许可 MIT，Python，2.6k stars（2026-12-06 快照）。","url":"https://oss.specul.com/repos/lighteval.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link href="https://oss.specul.com/repos/lighteval.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/repos/lighteval.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/repos/loopforge.html" hreflang="x-default" rel="alternate"/></head>
+<link href="../oss.css?v=07e5c0fa" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"LightEval · 开源 AI 工具库","description":"LightEval：Hugging Face 的一站式 LLM 评测工具：多种后端、数百个任务与自定义指标，单进程即可跑完整评测。 许可 MIT，Python，2.6k stars（2026-11-20 快照）。","url":"https://oss.specul.com/repos/lighteval.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<link href="https://oss.specul.com/repos/lighteval.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/repos/lighteval.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/repos/lighteval.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -117,15 +117,21 @@
 <h2><span data-zh="">最小上手</span><span data-en="">Minimum setup</span></h2>
 <ol><li><span data-zh="">读文档，选定后端（本地/API）。</span><span data-en="">Pick a backend from the docs.</span></li><li><span data-zh="">跑一个小任务集验证环境与指标输出。</span><span data-en="">Run a small task set to verify the environment and metrics.</span></li><li><span data-zh="">接入自己关心的基准，固定参数做对比。</span><span data-en="">Add your benchmarks and freeze parameters for comparison.</span></li></ol>
 <h2><span data-zh="">依赖与成本</span><span data-en="">Dependencies and cost</span></h2>
-<p><span data-zh="">Python；被测模型（本地权重或 API 凭据）；GPU 视模型规模。</span><span data-en="">Python；被测模型（本地权重或 API 凭据）；GPU 视模型规模。</span></p>
+<p><span data-zh="">Python；被测模型（本地权重或 API 凭据）；GPU 视模型规模。</span><span data-en="">Check runtime, model weights and external service dependencies in the README.</span></p>
 <h2><span data-zh="">许可与使用边界</span><span data-en="">License and usage boundaries</span></h2>
-<p><span data-zh="">MIT；各评测任务与数据集有独立许可。</span><span data-en="">MIT；各评测任务与数据集有独立许可。</span></p>
+<p><span data-zh="">MIT；各评测任务与数据集有独立许可。</span><span data-en="">Code is MIT; model weights, training data and generated content may have separate terms — check each before commercial use.</span></p>
 <p><span data-zh="">开源不等于可商用：GPL / AGPL 有传染性；代码许可、模型许可、生成内容许可要分开看。上线前读仓库 LICENSE 与模型卡，必要时让法务确认。</span><span data-en="">Open source is not automatically commercial-use friendly: GPL / AGPL are copyleft; code, model and output licenses are separate. Read the LICENSE and model card before launch, and involve legal when needed.</span></p>
+<h2><span data-zh="">替代与相邻</span><span data-en="">Alternatives and neighbors</span></h2>
+<ul><li><a href="../repos/lm-evaluation-harness.html">LM Evaluation Harness</a> — <span data-zh="">生产可用</span><span data-en="">Production</span>，<span data-zh="">标准 LLM 评测框架，覆盖数百任务、few-shot、loglikelihood 与生成式指标，支持 HF、vLLM 和 API 后端。</span><span data-en="">A standard LLM evaluation harness covering hundreds of tasks, few-shot settings, log-likelihood and generative metrics, with HF, vLLM and API backends.</span></li><li><a href="../repos/inspect-ai.html">Inspect AI</a> — <span data-zh="">特定场景</span><span data-en="">Niche</span>，<span data-zh="">英国 AI 安全研究院的评测框架，适合做严谨、可复现的任务评测。</span><span data-en="">An evaluation framework from the UK AI Safety Institute for rigorous, reproducible task evaluation.</span></li><li><a href="../repos/deepeval.html">DeepEval</a> — <span data-zh="">先试这个</span><span data-en="">Start here</span>，<span data-zh="">像写单元测试一样测 LLM：断言、指标、数据集与 CI 集成。</span><span data-en="">Test LLMs like unit tests: assertions, metrics, datasets and CI integration.</span></li></ul>
 <h2><span data-zh="">下一步</span><span data-en="">Next steps</span></h2>
-<ul><li><span data-zh="">打开 GitHub，先读 README、LICENSE、最近 release 与 issue。</span><span data-en="">Open GitHub and read the README, LICENSE, latest release and issues first.</span></li><li><span data-zh="">按“部署依赖 / 显存 / 数据 / 网络 / 权限”列一张上手清单。</span><span data-en="">Make an onboarding checklist for deployment dependencies, VRAM, data, network and permissions.</span></li><li><span data-zh="">用一个小样本跑通，再决定是否进生产；不要直接上生产数据。</span><span data-en="">Run a small sample first, then decide on production; never start with production data.</span></li></ul>
+<ul>
+<li><span data-zh="">打开 GitHub，先读 README、LICENSE、最近 release 与 issue。</span><span data-en="">Open GitHub and read the README, LICENSE, latest release and issues first.</span></li>
+<li><span data-zh="">按“部署依赖 / 显存 / 数据 / 网络 / 权限”列一张上手清单。</span><span data-en="">Make an onboarding checklist for deployment dependencies, VRAM, data, network and permissions.</span></li>
+<li><span data-zh="">用一个小样本跑通，再决定是否进生产；不要直接上生产数据。</span><span data-en="">Run a small sample first, then decide on production; never start with production data.</span></li>
+</ul>
 <p><a class="btn" href="https://github.com/huggingface/lighteval" rel="noopener" target="_blank"><span data-zh="">GitHub 仓库 ↗</span><span data-en="">GitHub repository ↗</span></a> <a class="btn" href="https://huggingface.co/docs/lighteval/index" rel="noopener" target="_blank"><span data-zh="">文档 ↗</span><span data-en="">Docs ↗</span></a> <a class="btn" href="../compare.html?ids=lighteval"><span data-zh="">加入对比</span><span data-en="">Add to compare</span></a></p>
 </div>
-<div class="note"><span data-zh="">快照口径：stars / forks / language / license / pushed_at 来自 GitHub API 2026-12-06 快照；之后的变化没有回写。标签与“适合 / 不适合”是编辑判断，不是 GitHub 元数据。</span><span data-en="">Snapshot: stars / forks / language / license / pushed_at come from the GitHub API snapshot on 2026-12-06; later changes are not written back. Tags and “fit / not fit” are editorial judgments, not GitHub metadata.</span></div>
+<div class="note"><span data-zh="">快照口径：stars / forks / language / license / pushed_at 来自 GitHub API 2026-11-20 快照；之后的变化没有回写。标签与“适合 / 不适合”是编辑判断，不是 GitHub 元数据。</span><span data-en="">Snapshot: stars / forks / language / license / pushed_at come from the GitHub API snapshot on 2026-11-20; later changes are not written back. Tags and “fit / not fit” are editorial judgments, not GitHub metadata.</span></div>
 <div class="note"><span data-zh="">不背书：本站只做索引与风险提示，不审计代码、不保证安全、不替你做许可判断。仓库脚本与模型权重请自行审查。</span><span data-en="">No endorsement: this site only indexes and flags risks; it does not audit code, guarantee security or make license decisions for you. Review repository scripts and model weights yourself.</span></div>
 </div>
 </main>
