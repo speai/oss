@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>Two late-2026 open-source releases: one for APIs, one for agents</title>
-<meta content="Two late-2026 open-source releases: DeepSeek's deepseek-recipe for API request formats and V4.1 prompt encoding, and Sakana Code for pluggable coding agents." name="description"/>
+<title>Four late-2026 open-source releases: WebGPU to agent infra</title>
+<meta content="Four late-2026 open-source releases: DeepSeek deepseek-recipe, Sakana Code, Diffusers.js and EvoInf, with licences, limits and fit." name="description"/>
 <link href="https://oss.specul.com/en/2026.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="OSS" property="og:site_name"/>
 <meta content="https://oss.specul.com/en/2026.html" property="og:url"/>
-<meta content="Two late-2026 open-source releases: one for APIs, one for agents" property="og:title"/>
-<meta content="Two late-2026 open-source releases: DeepSeek's deepseek-recipe for API request formats and V4.1 prompt encoding, and Sakana Code for pluggable coding agents." property="og:description"/>
+<meta content="Four late-2026 open-source releases: WebGPU to agent infra" property="og:title"/>
+<meta content="Four late-2026 open-source releases: DeepSeek deepseek-recipe, Sakana Code, Diffusers.js and EvoInf, with licences, limits and fit." property="og:description"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="zh_CN" property="og:locale:alternate"/>
 <meta content="#16121f" name="theme-color"/>
@@ -20,8 +20,8 @@
 <link href="/brand.css?v=ddc9b84ca3c0" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/u26.css?v=d60e521e91f6" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Two late-2026 open-source releases: one for APIs, one for agents","description":"Two late-2026 open-source releases: DeepSeek's deepseek-recipe for API request formats and V4.1 prompt encoding, and Sakana Code for pluggable coding agents.","url":"https://oss.specul.com/en/2026.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<meta content="Two late-2026 open-source releases: one for APIs, one for agents" name="twitter:title"/><meta content="Two late-2026 open-source releases: DeepSeek's deepseek-recipe for API request formats and V4.1 prompt encoding, and Sakana Code for pluggable coding agents." name="twitter:description"/><link href="https://oss.specul.com/2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/2026.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/2026.html" hreflang="x-default" rel="alternate"/></head>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Four late-2026 open-source releases: WebGPU to agent infra","description":"Four late-2026 open-source releases: DeepSeek deepseek-recipe, Sakana Code, Diffusers.js and EvoInf, with licences, limits and fit.","url":"https://oss.specul.com/en/2026.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<meta content="Four late-2026 open-source releases: WebGPU to agent infra" name="twitter:title"/><meta content="Four late-2026 open-source releases: DeepSeek deepseek-recipe, Sakana Code, Diffusers.js and EvoInf, with licences, limits and fit." name="twitter:description"/><link href="https://oss.specul.com/2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/2026.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/2026.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -97,24 +97,52 @@
 <main id="main">
 <section class="u26-hero"><div class="container">
 <p class="u26-kicker">Open source · 2026 additions · 2026-12-17</p>
-<h1 class="u26-h1">Two late-2026 open-source releases:<br/>one for APIs, one for agents</h1>
-<p class="u26-lede">This page adds two repositories opened in December 2026 that reward reading the source: DeepSeek's deepseek-recipe unifies three API request formats into Conversation and handles V4.1 prompt encoding; Sakana AI's Sakana Code turns the coding agent's loop, tools, middleware and UI into plugins. Both have full entries in the open-source library; specs, licences and limits follow those entries.</p>
+<h1 class="u26-h1">Four late-2026 open-source releases:<br/>from browser WebGPU to agent research stacks</h1>
+<p class="u26-lede">This page adds four repositories opened in December 2026 that reward reading the source: Sakana Code turns the coding agent loop, tools, middleware and UI into plugins; DeepSeek's deepseek-recipe unifies three API request formats into Conversation; Hugging Face's Diffusers.js runs diffusion models locally in the browser via WebGPU; and Infinigence's EvoInf uses agents to optimise operators and inference pipelines across four domestic chips. All four have full entries in the open-source library; specs, licences and limits follow those entries.</p>
 <p class="u26-note">Each entry separates what it solves, why it matters and who it is not for; licences repeat the repository declaration and do not settle commercial compliance for you. Stars and activity are dynamic and are not frozen into this page.</p>
-<div class="u26-chips"><span class="u26-chip">New entries <b>2</b></span><span class="u26-chip">Verified <b>2026-12-15</b></span></div>
+<div class="u26-chips"><span class="u26-chip">New entries <b>4</b></span><span class="u26-chip">Verified <b>2026-12-15</b></span></div>
 </div></section>
 <section class="u26-section"><div class="container">
-<figure class="u26-figure"><svg aria-label="Timeline" class="vz-svg" role="img" viewbox="0 0 760 114" xmlns="http://www.w3.org/2000/svg">
-<text class="vz-t-dim" text-anchor="end" x="104" y="27">2026-12-15</text>
+<figure class="u26-figure"><svg aria-label="Timeline" class="vz-svg" role="img" viewbox="0 0 760 234" xmlns="http://www.w3.org/2000/svg">
+<text class="vz-t-dim" text-anchor="end" x="104" y="27">2026-12-17</text>
 <line class="vz-axis" x1="120" x2="120" y1="10" y2="54"></line>
 <circle cx="120" cy="22" r="6" style="fill:var(--cat-violet)"></circle>
-<text class="vz-t-strong" x="140" y="27">Sakana Code</text>
-<text class="vz-t-dim" x="140" y="47">Open source / coding agent</text>
-<text class="vz-t-dim" text-anchor="end" x="104" y="75">2026-12-14</text>
+<text class="vz-t-strong" x="140" y="27">EvoInf</text>
+<text class="vz-t-dim" x="140" y="47">Open source / infra agents</text>
+<text class="vz-t-dim" text-anchor="end" x="104" y="75">2026-12-16</text>
 <line class="vz-axis" x1="120" x2="120" y1="58" y2="102"></line>
 <circle cx="120" cy="70" r="6" style="fill:var(--cat-violet)"></circle>
-<text class="vz-t-strong" x="140" y="75">deepseek-recipe</text>
-<text class="vz-t-dim" x="140" y="95">Open source / API infrastructure</text></svg><figcaption>By inclusion date, newest first; both were open-sourced in December 2026.</figcaption></figure>
-<div class="u26-grid"><article class="u26-card" id="sakana-code">
+<text class="vz-t-strong" x="140" y="75">Diffusers.js</text>
+<text class="vz-t-dim" x="140" y="95">Open source / in-browser inference</text>
+<text class="vz-t-dim" text-anchor="end" x="104" y="123">2026-12-15</text>
+<line class="vz-axis" x1="120" x2="120" y1="106" y2="150"></line>
+<circle cx="120" cy="118" r="6" style="fill:var(--cat-violet)"></circle>
+<text class="vz-t-strong" x="140" y="123">Sakana Code</text>
+<text class="vz-t-dim" x="140" y="143">Open source / coding agent</text>
+<text class="vz-t-dim" text-anchor="end" x="104" y="171">2026-12-14</text>
+<line class="vz-axis" x1="120" x2="120" y1="154" y2="198"></line>
+<circle cx="120" cy="166" r="6" style="fill:var(--cat-violet)"></circle>
+<text class="vz-t-strong" x="140" y="171">deepseek-recipe</text>
+<text class="vz-t-dim" x="140" y="191">Open source / API infrastructure</text></svg><figcaption>By inclusion date, newest first; all four were open-sourced in December 2026.</figcaption></figure>
+<div class="u26-grid"><article class="u26-card" id="evoinf">
+<div class="u26-meta"><span class="u26-badge">2026-12-17</span><span class="u26-tag">Open source / infra agents</span></div>
+<h2>Wuwen Xinqiong open-sources EvoInf: three infra agent projects, Day0 support on four domestic chips</h2>
+<p class="u26-p">Wuwen Xinqiong (Infinigence) open-sourced the EvoInf community on 17 December, billed as China's first open community for domain-knowledge-driven continuous agent evolution. Its first batch is three RSI-for-Infra agent projects: EvoKernel (low-level operator optimisation), EvoInfer (full inference-pipeline optimisation) and EvoEngine (model/hardware-specific edge inference engine); all four domestic chip platforms — Ascend, MetaX, Hygon and Moore Threads — were supported on Day 0. Vendor figures: 2.2–4.2× end-to-end single-concurrency speed-up on GLM-5.3-Flash (4.2× on Ascend via EvoInfer); EvoKernel optimises DeepSeek V4-Flash at under 50% of the comparison model's cost, tops four tracks of NVIDIA SOL-ExecBench with 88 first places across 235 problems and a 27.1× geometric mean on nine inference operators; EvoInfer is 1.83× over SGLang on single-concurrency GLM-5.3 with 100k-token context and lifts multi-request Decode throughput by 38%/59% on GLM-5.3/Kimi-K3 as a vLLM/SGLang plugin without source changes; EvoEngine delivers 1.75–2.17× on embodied/vision workloads and up to 50.9% lower single-step decision latency.</p>
+<dl class="u26-dl"><dt>Projects</dt><dd>EvoKernel (operators), EvoInfer (serving), EvoEngine (edge)</dd><dt>Chips</dt><dd>Ascend, MetaX, Hygon, Moore Threads (Day0)</dd><dt>Speed-up</dt><dd>GLM-5.3-Flash single-concurrency 2.2–4.2× (vendor)</dd><dt>EvoKernel</dt><dd>Tops 4 SOL-ExecBench tracks; 88 firsts in 235 tasks; 27.1× operator geomean</dd><dt>EvoInfer</dt><dd>1.83× vs SGLang at 100k context; multi-request Decode +38%/+59%</dd><dt>EvoEngine</dt><dd>Embodied/vision 1.75–2.17×; up to 50.9% lower decision latency</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>It turns agent-driven optimisation of operators and inference engines into an open community and supports four domestic chip platforms at once. Teams constrained by specific hardware and serving stacks get three separately testable entry points: kernel, serving and edge.</p></div>
+<div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>All speed-ups and leaderboard results are vendor claims, not independently reproduced here; baselines (SGLang, comparison models, hardware configurations) need the official technical reports; Day0 support does not mean production stability; check repository licences and code completeness item by item.</p></div>
+<p class="u26-src">Sources：<a href="http://tech.cnr.cn/techgd/20261217/t20261217_527907579.shtml" rel="noopener" target="_blank">CNR Tech</a> · <a href="https://www.ithome.com/1/043/623.htm" rel="noopener" target="_blank">IT Home</a> · <a href="https://www.iyiou.com/news/202612171149536" rel="noopener" target="_blank">EqualOcean</a></p>
+</article>
+<article class="u26-card" id="diffusers-js">
+<div class="u26-meta"><span class="u26-badge">2026-12-16</span><span class="u26-tag">Open source / in-browser inference</span></div>
+<h2>Hugging Face Diffusers.js preview: running diffusion models locally in the browser via WebGPU</h2>
+<p class="u26-p">Hugging Face released Diffusers.js in preview on 15 December (npm @huggingface/diffusers@preview, 0.0.1-preview.1): a JavaScript library that runs diffusion models locally through browser WebGPU for image generation, editing and upscaling, short video and music. It covers eight model families (Qwen-Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite, Bonsai Image, Kandinsky ImageSR 2.0, Wan 2.1, ACE-Step 1.5) with 257 optimised WebGPU kernels (@huggingface/kernels); it loads safetensors, GGUF, MLX and bitsandbytes NF4 directly from the Hub without conversion. The API mirrors Python Diffusers (from_pretrained, LoRA, scheduler, CPU offload, seeded generator matching PyTorch). No server or API key: prompts and outputs stay on the device. The library is Apache-2.0, model licences vary, the first download is 3.6–13.1GB and WebGPU is required (Chrome/Edge recommended).</p>
+<dl class="u26-dl"><dt>Repo</dt><dd>github.com/huggingface/diffusers.js; npm @huggingface/diffusers@preview (0.0.1-preview.1)</dd><dt>Licence</dt><dd>Apache-2.0 (library); model licences vary (non-commercial/research/Apache)</dd><dt>Families</dt><dd>8: Qwen-Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite, Bonsai Image, Kandinsky ImageSR 2.0, Wan 2.1, ACE-Step 1.5</dd><dt>Kernels</dt><dd>257 WebGPU kernels (@huggingface/kernels)</dd><dt>Formats</dt><dd>safetensors / GGUF / MLX / bitsandbytes NF4 directly from Hub</dd><dt>Runtime</dt><dd>WebGPU (Chrome/Edge recommended); 3.6–13.1GB first download; no server/API key</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>Moving diffusion inference into the browser means prompts and assets need not be uploaded and no GPU server is required. The Python Diffusers-aligned API lowers migration cost for existing workflows.</p></div>
+<div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>Preview release (0.0.1-preview.1); API and performance may change. Model licences differ (Qwen research, FLUX Kommunity, Ideogram non-commercial gated, DreamLite CC BY-NC 4.0, Bonsai/Wan Apache-2.0, Kandinsky/ACE-Step MIT), so check each before commercial use. First download is 3.6–13.1GB; low-VRAM devices or old browsers may fail; WebGPU and kernel coverage vary by GPU and driver.</p></div>
+<p class="u26-src">Sources：<a href="https://github.com/huggingface/diffusers.js" rel="noopener" target="_blank">GitHub (official repo)</a> · <a href="https://techwhoknows.com/ai/hugging-face-diffusers-js-webgpu" rel="noopener" target="_blank">TechWhoKnows overview</a> · <a href="https://www.npmjs.com/package/@huggingface/diffusers" rel="noopener" target="_blank">npm package</a></p>
+</article>
+<article class="u26-card" id="sakana-code">
 <div class="u26-meta"><span class="u26-badge">2026-12-15</span><span class="u26-tag">Open source / coding agent</span></div>
 <h2>Sakana Code: a coding agent with a Rust core and plugin SDK</h2>
 <p class="u26-p">Sakana AI open-sourced its in-house coding agent Sakana Code under Apache-2.0: a Rust core (sakanacode-core), CLI and plugin SDKs ship from one repository with pluggable loop, tools, middleware and UI; the default orchestration model is Fugu Max v2, released the same day.</p>
