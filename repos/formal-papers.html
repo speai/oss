@@ -1,27 +1,27 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="../brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>Formal Papers · 开源仓库 | Specul</title>
-<meta content="Hugging Face 对 DeepSeek-R1 的完全开源复现：公开数据、训练脚本与评测，推动推理模型可复现研究。 许可 Apache-2.0，Python，26.5k stars（2026-12-06 快照）。" name="description"/>
+<title>Formal Papers · 开源 AI 工具库</title>
+<meta content="Formal Papers：DeepMind 开源的 Lean 4 形式化集合，覆盖数学与计算机科学论文，规模约 2.8 万篇的机器可检查形式化。 许可 Apache-2.0，—，952 stars（2026-11-20 快照）。" name="description"/>
 <link href="https://oss.specul.com/repos/formal-papers.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
-<meta content="开源 AI 工具库" property="og:site_name"/>
+<meta content="Formal Papers · 开源 AI 工具库" property="og:site_name"/>
 <meta content="https://oss.specul.com/repos/formal-papers.html" property="og:url"/>
-<meta content="Open-R1 · 开源 AI 工具库" property="og:title"/>
-<meta content="Hugging Face 对 DeepSeek-R1 的完全开源复现：公开数据、训练脚本与评测，推动推理模型可复现研究。 许可 Apache-2.0，Python，26.5k stars（2026-12-06 快照）。" property="og:description"/>
+<meta content="Formal Papers · 开源 AI 工具库" property="og:title"/>
+<meta content="Formal Papers：DeepMind 开源的 Lean 4 形式化集合，覆盖数学与计算机科学论文，规模约 2.8 万篇的机器可检查形式化。 许可 Apache-2.0，—，952 stars（2026-11-20 快照）。" property="og:description"/>
 <meta content="zh_CN" property="og:locale"/>
 <meta content="en_US" property="og:locale:alternate"/>
 <meta content="#16121f" name="theme-color"/>
 <link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="../brand.css?v=37d1072be69b" rel="stylesheet"/>
+<script src="../brand.js?v=56ca1930681b"></script>
+<link href="../brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="../site.css" rel="stylesheet"/>
-<link href="../oss.css?v=c93c2fbc" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Open-R1 · 开源 AI 工具库","description":"Hugging Face 对 DeepSeek-R1 的完全开源复现：公开数据、训练脚本与评测，推动推理模型可复现研究。 许可 Apache-2.0，Python，26.5k stars（2026-12-06 快照）。","url":"https://oss.specul.com/repos/formal-papers.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link href="https://oss.specul.com/repos/formal-papers.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/repos/open-r1.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/repos/loopforge.html" hreflang="x-default" rel="alternate"/></head>
+<link href="../oss.css?v=07e5c0fa" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Formal Papers · 开源 AI 工具库","description":"Formal Papers：DeepMind 开源的 Lean 4 形式化集合，覆盖数学与计算机科学论文，规模约 2.8 万篇的机器可检查形式化。 许可 Apache-2.0，—，952 stars（2026-11-20 快照）。","url":"https://oss.specul.com/repos/formal-papers.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<link href="https://oss.specul.com/repos/formal-papers.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/repos/formal-papers.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/repos/formal-papers.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -59,7 +59,7 @@
 <span class="nav-tools">
 <a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
 <button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="Switch to English" class="icon-btn" href="/en/repos/open-r1.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+<a aria-label="Switch to English" class="icon-btn" href="/en/repos/formal-papers.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
@@ -111,21 +111,30 @@
 </div>
 <div class="detail-body">
 <h2><span data-zh="">为什么选</span><span data-en="">Why choose it</span></h2>
-<ul><li><span data-zh="">官方仓库描述是「machine-checked mathematical and computer science formalizations in Lean 4」，Apache-2.0 许可。</span><span data-en="">The official repo describes &quot;machine-checked mathematical and computer science formalizations in Lean 4&quot;, under Apache-2.0.</span></li><li><span data-zh="">把论文结论变成可机器检查的形式化产物，是验证型 agent 与证明助手的重要语料。</span><span data-en="">Turning paper results into machine-checkable artefacts makes it useful corpus work for verification agents and proof assistants.</span></li><li><span data-zh="">官方明确写「预计有错」（expect errors），把它当起点而不是金标准。</span><span data-en="">The maintainers explicitly expect errors — treat it as a starting point, not a gold standard.</span></li></ul>
+<ul><li><span data-zh="">官方仓库描述是「machine-checked mathematical and computer science formalizations in Lean 4」，Apache-2.0 许可。</span><span data-en="">The official repo describes "machine-checked mathematical and computer science formalizations in Lean 4", under Apache-2.0.</span></li><li><span data-zh="">把论文结论变成可机器检查的形式化产物，是验证型 agent 与证明助手的重要语料。</span><span data-en="">Turning paper results into machine-checkable artefacts makes it useful corpus work for verification agents and proof assistants.</span></li><li><span data-zh="">官方明确写「预计有错」（expect errors），把它当起点而不是金标准。</span><span data-en="">The maintainers explicitly expect errors — treat it as a starting point, not a gold standard.</span></li></ul>
 <h2><span data-zh="">不适合</span><span data-en="">Not for</span></h2>
 <p class="warn"><span data-zh="">想直接拿论文结论当可靠事实来源的场景；官方自己就说预计有错。</span><span data-en="">Anyone treating paper conclusions as reliable facts directly; the maintainers expect errors.</span><br/><span data-zh="">没有 Lean 4 工具链、也不打算做机器检查的读者。</span><span data-en="">Readers without a Lean 4 toolchain or any plan to run machine checks.</span></p>
 <h2><span data-zh="">最小上手</span><span data-en="">Minimum setup</span></h2>
-<ol><li><span data-zh="">读 README 与 LICENSE，确认数据集的范围与「预计有错」声明。</span><span data-en="">Read the README and LICENSE for scope and the &quot;expect errors&quot; note.</span></li><li><span data-zh="">准备 Lean 4 工具链，先检查一个小子集而不是全量。</span><span data-en="">Set up a Lean 4 toolchain and check a small subset first rather than the full collection.</span></li><li><span data-zh="">把形式化产物与原始论文对照，确认引用关系再用于评测。</span><span data-en="">Cross-check formalisations against the original papers before using them for evaluation.</span></li></ol>
+<ol><li><span data-zh="">读 README 与 LICENSE，确认数据集的范围与「预计有错」声明。</span><span data-en="">Read the README and LICENSE for scope and the "expect errors" note.</span></li><li><span data-zh="">准备 Lean 4 工具链，先检查一个小子集而不是全量。</span><span data-en="">Set up a Lean 4 toolchain and check a small subset first rather than the full collection.</span></li><li><span data-zh="">把形式化产物与原始论文对照，确认引用关系再用于评测。</span><span data-en="">Cross-check formalisations against the original papers before using them for evaluation.</span></li></ol>
 <h2><span data-zh="">依赖与成本</span><span data-en="">Dependencies and cost</span></h2>
-<p><span data-zh="">Lean 4 工具链；仓库数据量较大，按 README 指引分批获取。</span><span data-en="">Lean 4 toolchain; the collection is large — follow the README for incremental retrieval.</span></p>
+<p><span data-zh="">Lean 4 工具链；仓库数据量较大，按 README 指引分批获取。</span><span data-en="">Check runtime, model weights and external service dependencies in the README.</span></p>
 <h2><span data-zh="">许可与使用边界</span><span data-en="">License and usage boundaries</span></h2>
-<p><span data-zh="">Apache-2.0 代码许可；形式化内容对应原始论文，引用与再使用仍需核对论文自身的许可与归属。规模与「预计有错」均来自官方仓库描述，本站未逐条校验。</span><span data-en="">Apache-2.0 for code; the formalisations correspond to original papers, whose own licence and attribution must still be checked. Scale and the &quot;expect errors&quot; note come from the official repo description and were not verified item by item here.</span></p>
+<p><span data-zh="">Apache-2.0 代码许可；形式化内容对应原始论文，引用与再使用仍需核对论文自身的许可与归属。规模与「预计有错」均来自官方仓库描述，本站未逐条校验。</span><span data-en="">Apache-2.0 for code; the formalisations correspond to original papers, whose own licence and attribution must still be checked. Scale and the "expect errors" note come from the official repository description and were not verified item by item here.</span></p>
 <p><span data-zh="">开源不等于可商用：GPL / AGPL 有传染性；代码许可、模型许可、生成内容许可要分开看。上线前读仓库 LICENSE 与模型卡，必要时让法务确认。</span><span data-en="">Open source is not automatically commercial-use friendly: GPL / AGPL are copyleft; code, model and output licenses are separate. Read the LICENSE and model card before launch, and involve legal when needed.</span></p>
+<h2><span data-zh="">替代与相邻</span><span data-en="">Alternatives and neighbors</span></h2>
+<p><span data-zh="">暂无同场景替代卡。</span><span data-en="">No alternative cards in this scene yet.</span></p>
 <h2><span data-zh="">下一步</span><span data-en="">Next steps</span></h2>
-<ul><li><span data-zh="">打开 GitHub，先读 README、LICENSE、最近 release 与 issue。</span><span data-en="">Open GitHub and read the README, LICENSE, latest release and issues first.</span></li><li><span data-zh="">按「部署依赖 / 显存 / 数据 / 网络 / 权限」列一张上手清单。</span><span data-en="">Make an onboarding checklist for deployment dependencies, VRAM, data, network and permissions.</span></li><li><span data-zh="">用一个小样本跑通，再决定是否进生产；不要直接上生产数据。</span><span data-en="">Run a small sample first, then decide on production; never start with production data.</span></li></ul>
+<ul>
+<li><span data-zh="">打开 GitHub，先读 README、LICENSE、最近 release 与 issue。</span><span data-en="">Open GitHub and read the README, LICENSE, latest release and issues first.</span></li>
+<li><span data-zh="">按“部署依赖 / 显存 / 数据 / 网络 / 权限”列一张上手清单。</span><span data-en="">Make an onboarding checklist for deployment dependencies, VRAM, data, network and permissions.</span></li>
+<li><span data-zh="">用一个小样本跑通，再决定是否进生产；不要直接上生产数据。</span><span data-en="">Run a small sample first, then decide on production; never start with production data.</span></li>
+</ul>
 <p><a class="btn" href="https://github.com/google-deepmind/formal-papers" rel="noopener" target="_blank"><span data-zh="">GitHub 仓库 ↗</span><span data-en="">GitHub repository ↗</span></a> <a class="btn" href="https://github.com/google-deepmind/formal-papers#readme" rel="noopener" target="_blank"><span data-zh="">文档 ↗</span><span data-en="">Docs ↗</span></a> <a class="btn" href="../compare.html?ids=formal-papers"><span data-zh="">加入对比</span><span data-en="">Add to compare</span></a></p>
 </div>
-<p class="detail-note"><span data-zh="">快照口径：stars / language / license / pushed_at 来自 GitHub API 2026-12-07 核实；之后的变化没有回写。标签与「适合 / 不适合」是编辑判断，不是 GitHub 元数据。</span><span data-en="">Snapshot: stars / language / license / pushed_at verified via the GitHub API on 2026-12-07; later changes are not written back. Tags and "fit / not fit" are editorial judgments, not GitHub metadata.</span></p><p class="detail-note"><span data-zh="">不背书：本站只做索引与风险提示，不审计代码、不保证安全、不替你做许可判断。仓库脚本与模型权重请自行审查。</span><span data-en="">No endorsement: this site only indexes and flags risks; it does not audit code, guarantee security or make license decisions for you. Review repository scripts and model weights yourself.</span></p>
+<div class="note"><span data-zh="">快照口径：stars / forks / language / license / pushed_at 来自 GitHub API 2026-11-20 快照；之后的变化没有回写。标签与“适合 / 不适合”是编辑判断，不是 GitHub 元数据。</span><span data-en="">Snapshot: stars / forks / language / license / pushed_at come from the GitHub API snapshot on 2026-11-20; later changes are not written back. Tags and “fit / not fit” are editorial judgments, not GitHub metadata.</span></div>
+<div class="note"><span data-zh="">不背书：本站只做索引与风险提示，不审计代码、不保证安全、不替你做许可判断。仓库脚本与模型权重请自行审查。</span><span data-en="">No endorsement: this site only indexes and flags risks; it does not audit code, guarantee security or make license decisions for you. Review repository scripts and model weights yourself.</span></div>
+</div>
+</main>
 <footer class="site-footer foot-single">
 <div class="container foot-line">
 <div class="foot-brand">
