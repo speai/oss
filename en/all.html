@@ -16,8 +16,9 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<script src="/brand.js?v=ddc9b84ca3c0"></script>
-<link href="/brand.css?v=ddc9b84ca3c0" rel="stylesheet"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer src="/brand.js?v=0f5068992789"></script>
+<link href="/brand.css?v=0f5068992789" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/oss.css?v=07e5c0fa" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"All open-source repositories","description":"Every repository profile in one index, filterable by scene, language and licence.","url":"https://oss.specul.com/en/all.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
@@ -109,6 +110,7 @@
 <select aria-label="Onboarding level" id="tier"><option value="">All onboarding levels</option><option value="start">Start here</option><option value="prod">Production</option><option value="local">Local-first</option><option value="scale">Scale / performance</option><option value="niche">Niche</option><option value="light">Lightweight</option></select>
 <span class="count" id="count">152 repos</span>
 </div>
+<h2 class="u-sr-only">Repositories</h2>
 <div class="repo-grid" id="grid"><article class="repo-card" data-id="loopforge" data-lang="—" data-license="permissive" data-scene="agent-frameworks" data-search="loopforge 腾讯轻量云开源的云端自进化研发平台：把 coding agent 的交付流程写成可复用的 sop，带云端工作区、多角色共享会话、人工审批门与定时 / issue 自动化。 go mit coding agent sop 自托管" data-tier="start">
 <div class="repo-top"><span class="badge">Agent Frameworks &amp; Orchestration</span><span class="badge tier-start">Start here</span></div>
 <h3 class="repo-name"><a href="/en/repos/loopforge.html">LoopForge</a></h3>
