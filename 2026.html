@@ -4,13 +4,13 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>2026 开源库增补 | 开源 AI 工具库</title>
-<meta content="2026 开源库增补：DeepSeek deepseek-recipe、Sakana Code、Diffusers.js 与 EvoInf，含许可、依赖、为什么值得看与不适合谁。" name="description"/>
+<meta content="2026 开源库增补：12-17 新增 CopilotKit OpenBot，连同 EvoInf、Diffusers.js、Sakana Code 等 5 条开源库，含许可、边界与适用性。" name="description"/>
 <link href="https://oss.specul.com/2026.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="2026 开源库增补 | 开源 AI 工具库" property="og:site_name"/>
 <meta content="https://oss.specul.com/2026.html" property="og:url"/>
 <meta content="2026 开源库增补 | 开源 AI 工具库" property="og:title"/>
-<meta content="2026 开源库增补：DeepSeek deepseek-recipe、Sakana Code、Diffusers.js 与 EvoInf，含许可、依赖、为什么值得看与不适合谁。" property="og:description"/>
+<meta content="2026 开源库增补：12-17 新增 CopilotKit OpenBot，连同 EvoInf、Diffusers.js、Sakana Code 等 5 条开源库，含许可、边界与适用性。" property="og:description"/>
 <meta content="zh_CN" property="og:locale"/>
 <meta content="en_US" property="og:locale:alternate"/>
 <meta content="#16121f" name="theme-color"/>
@@ -20,7 +20,7 @@
 <script defer src="brand.js?v=0f5068992789"></script>
 <link href="brand.css?v=0f5068992789" rel="stylesheet"/>
 <link href="site.css" rel="stylesheet"/>
-<link href="/u26.css?v=d60e521e91f6" rel="stylesheet"/>
+<link href="/u26.css?v=d94e4666938e" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"2026 开源库增补 | 开源 AI 工具库","description":"2026 开源库增补：DeepSeek deepseek-recipe、Sakana Code、Diffusers.js 与 EvoInf，含许可、依赖、为什么值得看与不适合谁。","url":"https://oss.specul.com/2026.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
 <link href="https://oss.specul.com/2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/2026.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/2026.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
@@ -97,35 +97,44 @@
 </aside>
 <main id="main">
 <section class="u26-hero"><div class="container">
-<p class="u26-kicker"><span data-zh="">开源库 · 2026 增补 · 2026-12-17</span><span data-en="">Open source · 2026 additions · 2026-12-17</span></p>
-<h1 class="u26-h1"><span data-zh="">年末四条开源新库：<br/>从浏览器 WebGPU 到 Agent 研究栈</span><span data-en="">Four late-2026 open-source releases:<br/>from browser WebGPU to agent research stacks</span></h1>
-<p class="u26-lede"><span data-zh="">这一页补四条 2026 年 12 月新建、且值得拆开源码读的开源仓库：Sakana Code 把编程智能体的循环、工具、中间件与 UI 全部做成插件；DeepSeek 的 deepseek-recipe 把三类 API 请求统一成 Conversation；Hugging Face 的 Diffusers.js 让扩散模型在浏览器 WebGPU 本地跑；无问芯穹的 EvoInf 用 Agent 自动优化算子与推理链路并适配四大国产芯片。四条都已收进开源库的完整条目页，规格、许可与边界以条目页为准。</span><span data-en="">This page adds four repositories opened in December 2026 that reward reading the source: Sakana Code turns the coding agent loop, tools, middleware and UI into plugins; DeepSeek's deepseek-recipe unifies three API request formats into Conversation; Hugging Face's Diffusers.js runs diffusion models locally in the browser via WebGPU; and Infinigence's EvoInf uses agents to optimise operators and inference pipelines across four domestic chips. All four have full entries in the open-source library; specs, licences and limits follow those entries.</span></p>
+<p class="u26-kicker"><span data-zh="">开源库 · 2026 增补 · 2026-12-18</span><span data-en="">Open source · 2026 additions · 2026-12-17</span></p>
+<h1 class="u26-h1"><span data-zh="">年末五条开源新库：<br/>从浏览器 WebGPU 到 Agent 工作空间</span><span data-en="">Five late-2026 open-source releases:<br/>from browser WebGPU to agent workspaces</span></h1>
+<p class="u26-lede"><span data-zh="">12-17 新增 1 条：CopilotKit 开源 OpenBot（MIT），每个 Bot 拥有独立 gVisor 沙箱电脑、MCP 应用、routine 与记忆。这一页补五条 2026 年 12 月新建、且值得拆开源码读的开源仓库：Sakana Code 把编程智能体的循环、工具、中间件与 UI 全部做成插件；DeepSeek 的 deepseek-recipe 把三类 API 请求统一成 Conversation；Hugging Face 的 Diffusers.js 让扩散模型在浏览器 WebGPU 本地跑；无问芯穹的 EvoInf 用 Agent 自动优化算子与推理链路并适配四大国产芯片。前四条已收进开源库的完整条目页，OpenBot 以本页卡片为准，规格、许可与边界以条目页为准。</span><span data-en="">This page adds four repositories opened in December 2026 that reward reading the source: Sakana Code turns the coding agent loop, tools, middleware and UI into plugins; DeepSeek's deepseek-recipe unifies three API request formats into Conversation; Hugging Face's Diffusers.js runs diffusion models locally in the browser via WebGPU; and Infinigence's EvoInf uses agents to optimise operators and inference pipelines across four domestic chips. All four have full entries in the open-source library; specs, licences and limits follow those entries.</span></p>
 <p class="u26-note"><span data-zh="">每条都分开写「能解决什么」「为什么值得看」「不适合谁」；许可只抄仓库声明，不替读者判断商用合规。星标与活跃度是动态数据，不在增补页固化。</span><span data-en="">Each entry separates what it solves, why it matters and who it is not for; licences repeat the repository declaration and do not settle commercial compliance for you. Stars and activity are dynamic and are not frozen into this page.</span></p>
 <div class="u26-chips"><span class="u26-chip"><span data-zh="">新增条目</span><span data-en="">New entries</span> <b>4</b></span><span class="u26-chip"><span data-zh="">核验日期</span><span data-en="">Verified</span> <b>2026-12-15</b></span></div>
 </div></section>
 <section class="u26-section"><div class="container">
-<figure class="u26-figure"><svg aria-label="时间线" class="vz-svg" data-ui-aria-label-en="Timeline" data-ui-aria-label-zh="时间线" role="img" viewbox="0 0 760 234" xmlns="http://www.w3.org/2000/svg">
-<text class="vz-t-dim" text-anchor="end" x="104" y="27">2026-12-17</text>
-<line class="vz-axis" x1="120" x2="120" y1="10" y2="54"></line>
-<circle cx="120" cy="22" r="6" style="fill:var(--cat-violet)"></circle>
-<text class="vz-t-strong" x="140" y="27">EvoInf</text>
-<text class="vz-t-dim" x="140" y="47"><tspan data-zh="">开源库 / 基础设施 Agent</tspan><tspan data-en="">Open source / infra agents</tspan></text>
-<text class="vz-t-dim" text-anchor="end" x="104" y="75">2026-12-16</text>
+<figure class="u26-figure"><svg aria-label="时间线" class="vz-svg" data-ui-aria-label-en="Timeline" data-ui-aria-label-zh="时间线" role="img" viewbox="0 0 760 282" xmlns="http://www.w3.org/2000/svg">
+<text class="vz-t-dim" text-anchor="end" x="104" y="75">2026-12-17</text>
 <line class="vz-axis" x1="120" x2="120" y1="58" y2="102"></line>
-<circle cx="120" cy="70" r="6" style="fill:var(--cat-violet)"></circle>
-<text class="vz-t-strong" x="140" y="75">Diffusers.js</text>
-<text class="vz-t-dim" x="140" y="95"><tspan data-zh="">开源库 / 浏览器推理</tspan><tspan data-en="">Open source / in-browser inference</tspan></text>
-<text class="vz-t-dim" text-anchor="end" x="104" y="123">2026-12-15</text>
+<circle cx="120" cy="22" r="6" style="fill:var(--cat-violet)"></circle>
+<text class="vz-t-strong" x="140" y="75">EvoInf</text>
+<text class="vz-t-dim" x="140" y="95"><tspan data-zh="">开源库 / 基础设施 Agent</tspan><tspan data-en="">Open source / infra agents</tspan></text>
+<text class="vz-t-dim" text-anchor="end" x="104" y="123">2026-12-16</text>
 <line class="vz-axis" x1="120" x2="120" y1="106" y2="150"></line>
-<circle cx="120" cy="118" r="6" style="fill:var(--cat-violet)"></circle>
-<text class="vz-t-strong" x="140" y="123">Sakana Code</text>
-<text class="vz-t-dim" x="140" y="143"><tspan data-zh="">开源库 / 编程智能体</tspan><tspan data-en="">Open source / coding agent</tspan></text>
-<text class="vz-t-dim" text-anchor="end" x="104" y="171">2026-12-14</text>
+<circle cx="120" cy="70" r="6" style="fill:var(--cat-violet)"></circle>
+<text class="vz-t-strong" x="140" y="123">Diffusers.js</text>
+<text class="vz-t-dim" x="140" y="143"><tspan data-zh="">开源库 / 浏览器推理</tspan><tspan data-en="">Open source / in-browser inference</tspan></text>
+<text class="vz-t-dim" text-anchor="end" x="104" y="171">2026-12-15</text>
 <line class="vz-axis" x1="120" x2="120" y1="154" y2="198"></line>
+<circle cx="120" cy="118" r="6" style="fill:var(--cat-violet)"></circle>
+<text class="vz-t-strong" x="140" y="171">Sakana Code</text>
+<text class="vz-t-dim" x="140" y="191"><tspan data-zh="">开源库 / 编程智能体</tspan><tspan data-en="">Open source / coding agent</tspan></text>
+<text class="vz-t-dim" text-anchor="end" x="104" y="219">2026-12-14</text>
+<line class="vz-axis" x1="120" x2="120" y1="202" y2="246"></line>
 <circle cx="120" cy="166" r="6" style="fill:var(--cat-violet)"></circle>
-<text class="vz-t-strong" x="140" y="171">deepseek-recipe</text>
-<text class="vz-t-dim" x="140" y="191"><tspan data-zh="">开源库 / API 基础设施</tspan><tspan data-en="">Open source / API infrastructure</tspan></text></svg><figcaption><span data-zh="">按收录日期，最新在上；四条均为 2026 年 12 月开源。</span><span data-en="">By inclusion date, newest first; all four were open-sourced in December 2026.</span></figcaption></figure>
-<div class="u26-grid"><article class="u26-card" id="evoinf">
+<text class="vz-t-strong" x="140" y="219">deepseek-recipe</text>
+<text class="vz-t-dim" x="140" y="239"><tspan data-zh="">开源库 / API 基础设施</tspan><tspan data-en="">Open source / API infrastructure</tspan></text></svg><figcaption><span data-zh="">按收录日期，最新在上；四条均为 2026 年 12 月开源。</span><span data-en="">By inclusion date, newest first; all five were open-sourced in December 2026.</span></figcaption></figure>
+<div class="u26-grid"><article class="u26-card u26-card--media" id="copilotkit-openbot">
+<div class="u26-meta"><span class="u26-badge">2026-12-17</span><span class="u26-tag"><span data-zh="">开源 / Agent 工作空间</span><span data-en="">Open source / agent workspace</span></span></div>
+<figure class="u26-card-fig"><img alt="服务器机柜示意；OpenBot 为每个 Bot 提供独立的沙箱电脑、浏览器、shell 与文件。" decoding="async" height="450" loading="lazy" src="assets/updates/copilotkit-openbot.webp" width="800"/><figcaption><span class="u26-fig-cap">服务器机柜示意；OpenBot 为每个 Bot 提供独立的沙箱电脑、浏览器、shell 与文件。</span><span class="u26-credit"><a href="https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg" rel="noopener" target="_blank">NOIRLab/NSF/AURA/T. Slovinský</a> · CC BY 4.0 · Wikimedia Commons</span></figcaption></figure>
+<h2><span data-zh="">CopilotKit 开源 OpenBot：MIT 许可的 Agent 工作空间，每个 Bot 一台沙箱电脑</span><span data-en="">CopilotKit open-sources OpenBot: an MIT-licensed agent workspace with a sandboxed computer for every Bot</span></h2>
+<p class="u26-p"><span data-zh="">CopilotKit 12-17 开源 OpenBot（MIT），对标 Grok Bot、OpenAI dots 与 Claude Cowork 的 agent 工作空间：每个 Bot 拥有独立的 gVisor 沙箱电脑（浏览器、shell、文件），通过 MCP 接入应用，支持定时 routine、记忆与 Bot 间 handoff。它可以跑在笔记本、CopilotKit Cloud 或 Kubernetes 上，企业版带 SSO、SCIM、Cedar 策略、按 Bot/角色/团队的成本上限及 SIEM 审计导出，兼容 LangChain、Google ADK、Mastra、Claude Agent SDK 等 AG-UI agent。发布时 GitHub 16K+ stars；本地免费，Team 前 5 人每活跃用户每月 5 美元。</span><span data-en="">CopilotKit open-sourced OpenBot (MIT) on 17 December as an agent workspace in the Grok Bot / OpenAI dots / Claude Cowork category: every Bot gets its own gVisor-sandboxed computer with a browser, shell and files, connects to apps over MCP, and supports scheduled routines, memory and hand-offs between Bots. It runs on a laptop, CopilotKit Cloud or Kubernetes, with enterprise SSO, SCIM, Cedar policies, cost limits per Bot/role/team and SIEM audit export, and works with AG-UI agents built on LangChain, Google ADK, Mastra, Claude Agent SDK and more. At launch it had 16K+ GitHub stars; local use is free, and Team is $5 per active user per month for the first five users.</span></p>
+<dl class="u26-dl"><dt><span data-zh="">许可 / licence</span><span data-en="">Licence</span></dt><dd><span data-zh="">MIT；发布时 GitHub 16K+ stars</span><span data-en="">MIT; 16K+ GitHub stars at launch</span></dd><dt><span data-zh="">沙箱 / sandbox</span><span data-en="">Sandbox</span></dt><dd><span data-zh="">每个 Bot 独立 gVisor 电脑：浏览器、shell、文件</span><span data-en="">Per-Bot gVisor computer: browser, shell, files</span></dd><dt><span data-zh="">能力 / abilities</span><span data-en="">Abilities</span></dt><dd><span data-zh="">MCP 应用、routines、记忆、Bot 间 handoff；AG-UI 兼容</span><span data-en="">MCP apps, routines, memory, Bot hand-off; AG-UI compatible</span></dd><dt><span data-zh="">兼容 / compatibility</span><span data-en="">Compatibility</span></dt><dd><span data-zh="">LangChain、Google ADK、Mastra、Claude Agent SDK 等</span><span data-en="">LangChain, Google ADK, Mastra, Claude Agent SDK and more</span></dd><dt><span data-zh="">部署 / deployment</span><span data-en="">Deployment</span></dt><dd><span data-zh="">笔记本 / CopilotKit Cloud / Kubernetes</span><span data-en="">Laptop / CopilotKit Cloud / Kubernetes</span></dd><dt><span data-zh="">企业版 / enterprise</span><span data-en="">Enterprise</span></dt><dd><span data-zh="">SSO、SCIM、Cedar 策略、成本上限、SIEM 审计；本地免费 / Team $5 每活跃用户/月起</span><span data-en="">SSO, SCIM, Cedar policies, cost caps, SIEM audit; free local / Team from $5 per active user/month</span></dd></dl>
+<div class="u26-block"><b><span data-zh="">为什么值得看</span><span data-en="">Why it matters</span></b><p><span data-zh="">把“每个 agent 有自己的电脑”从闭源演示变成可自托管的 MIT 基础设施，给团队一个可审计、可限成本的开放替代。</span><span data-en="">It turns “every agent gets its own computer” from a closed demo into self-hostable MIT infrastructure, giving teams an open alternative that can be audited and cost-capped.</span></p></div>
+<div class="u26-block u26-boundary"><b><span data-zh="">边界 / 它没主张什么</span><span data-en="">Boundary / what it does not claim</span></b><p><span data-zh="">企业治理功能在托管/企业版而非全部 MIT 仓库；gVisor 沙箱并非零风险隔离；5 美元定价为发布期口径。</span><span data-en="">Enterprise governance features live in the hosted/enterprise edition, not the whole MIT repository; gVisor sandboxes are not zero-risk isolation; the $5 price is launch-period pricing.</span></p></div>
+</article>
+<article class="u26-card" id="evoinf">
 <div class="u26-meta"><span class="u26-badge">2026-12-17</span><span class="u26-tag"><span data-zh="">开源社区 / 基础设施 Agent</span><span data-en="">Open source / infra agents</span></span></div>
 <h2><span data-zh="">无问芯穹开源 EvoInf：三大 Infra Agent 项目，四大国产芯片 Day0 适配</span><span data-en="">Wuwen Xinqiong open-sources EvoInf: three infra agent projects, Day0 support on four domestic chips</span></h2>
 <p class="u26-p"><span data-zh="">无问芯穹 12-17 开源 EvoInf 社区（国内首个领域知识驱动 Agent 持续进化社区），首批开源 RSI for Infra 三大 Agent 项目：EvoKernel（底层算子优化）、EvoInfer（完整推理链路优化）、EvoEngine（端侧模型/硬件专属推理引擎）；开源首日完成昇腾、沐曦、海光、摩尔线程四大国产芯片平台 Day0 适配。官方口径：GLM-5.3-Flash 单并发端到端推理加速 2.2–4.2×（昇腾由 EvoInfer 4.2×）；EvoKernel 在同水平下优化 DeepSeek V4-Flash 成本 &lt; 对照模型 50%，NVIDIA SOL-ExecBench 四个方向登顶、235 题中 88 项第一、9 组推理算子几何平均 27.1×；EvoInfer 在 10 万 token 长上下文 GLM-5.3 单并发较 SGLang 1.83×，GLM-5.3/Kimi-K3 多请求 Decode 吞吐 +38%/+59%，以插件接入 vLLM/SGLang 不改源码；EvoEngine 具身/视觉 1.75–2.17×，单步决策耗时最高 -50.9%。</span><span data-en="">Wuwen Xinqiong (Infinigence) open-sourced the EvoInf community on 17 December, billed as China's first open community for domain-knowledge-driven continuous agent evolution. Its first batch is three RSI-for-Infra agent projects: EvoKernel (low-level operator optimisation), EvoInfer (full inference-pipeline optimisation) and EvoEngine (model/hardware-specific edge inference engine); all four domestic chip platforms — Ascend, MetaX, Hygon and Moore Threads — were supported on Day 0. Vendor figures: 2.2–4.2× end-to-end single-concurrency speed-up on GLM-5.3-Flash (4.2× on Ascend via EvoInfer); EvoKernel optimises DeepSeek V4-Flash at under 50% of the comparison model's cost, tops four tracks of NVIDIA SOL-ExecBench with 88 first places across 235 problems and a 27.1× geometric mean on nine inference operators; EvoInfer is 1.83× over SGLang on single-concurrency GLM-5.3 with 100k-token context and lifts multi-request Decode throughput by 38%/59% on GLM-5.3/Kimi-K3 as a vLLM/SGLang plugin without source changes; EvoEngine delivers 1.75–2.17× on embodied/vision workloads and up to 50.9% lower single-step decision latency.</span></p>
