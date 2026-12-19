@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>开源 AI 工具库 — 自己拿下来跑 · Specul</title>
-<meta content="152 个 AI 开源仓库，按 Agent、RAG、本地推理、多模态、语音、评测、训练与微调 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。" name="description"/>
+<meta content="182 个 AI 开源仓库，按 Agent、RAG、本地推理、多模态、语音、评测、训练与微调 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。" name="description"/>
 <link href="https://oss.specul.com/" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="开源 AI 工具库" property="og:site_name"/>
 <meta content="https://oss.specul.com/" property="og:url"/>
 <meta content="开源 AI 工具库 — 自己拿下来跑 · Specul" property="og:title"/>
-<meta content="152 个 AI 开源仓库，按 Agent、RAG、本地推理、多模态、语音、评测、训练与微调 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。" property="og:description"/>
+<meta content="182 个 AI 开源仓库，按 Agent、RAG、本地推理、多模态、语音、评测、训练与微调 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。" property="og:description"/>
 <meta content="zh_CN" property="og:locale"/>
 <meta content="en_US" property="og:locale:alternate"/>
 <meta content="#16121f" name="theme-color"/>
@@ -21,7 +21,7 @@
 <link href="brand.css?v=0f5068992789" rel="stylesheet"/>
 <link href="site.css?v=376d37211798" rel="stylesheet"/>
 <link href="oss.css?v=4a2825736208" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"开源 AI 工具库 — 自己拿下来跑 · Specul","description":"152 个 AI 开源仓库，按 Agent、RAG、本地推理、多模态、语音、评测、训练与微调 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。","url":"https://oss.specul.com/","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"开源 AI 工具库 — 自己拿下来跑 · Specul","description":"182 个 AI 开源仓库，按 Agent、RAG、本地推理、多模态、语音、评测、训练与微调 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。","url":"https://oss.specul.com/","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
 <link href="https://oss.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
@@ -99,7 +99,7 @@
 <div class="container">
 <header class="site-hero">
 <h1><span data-zh="">开源 AI</span><span data-en="">Open-source AI</span></h1>
-<p class="site-hero-deck"><span data-zh="">152 个仓库，按场景、许可和能不能自己跑筛。</span><span data-en="">152 repositories, filtered by scene, licence and whether you can run it yourself.</span></p>
+<p class="site-hero-deck"><span data-zh="">182 个仓库，按场景、许可和能不能自己跑筛。</span><span data-en="">182 repositories, filtered by scene, licence and whether you can run it yourself.</span></p>
 </header>
 <form action="all.html" class="oss-search" method="get">
 <input aria-label="搜索开源仓库" data-ui-aria-label-en="Search open-source repositories" data-ui-aria-label-zh="搜索开源仓库" data-ui-placeholder-en="Search repos: RAG, video, speech, evals…" data-ui-placeholder-zh="搜仓库：RAG、视频、语音、评测……" name="q" placeholder="搜仓库：RAG、视频、语音、评测……" type="search"/>
@@ -145,6 +145,21 @@
 <span class="no">07 · 23 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
 <h3><span data-zh="">训练与微调</span><span data-en="">Training &amp; Fine-tuning</span></h3>
 <p><span data-zh="">把现成模型改成你自己的：从单卡 QLoRA 到多机 RLHF，先看显存、并行方式与可复现性。</span><span data-en="">Turn a base model into your own: from single-GPU QLoRA to multi-node RLHF, start with VRAM, parallelism and reproducibility.</span></p>
+<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+</a><a class="scene-card scene-8" href="scenes/data-curation.html">
+<span class="no">08 · 10 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
+<h3><span data-zh="">数据清洗、标注与合成</span><span data-en="">Data Curation, Labelling &amp; Synthetic Data</span></h3>
+<p><span data-zh="">训练与评测的上限往往由数据决定：清洗、去重、标注、合成、版本化，每一环都要能追溯来源与许可。</span><span data-en="">Cleaning, deduplication, labelling, synthetic data and versioning decide the ceiling of training and eval; keep provenance and licensing traceable.</span></p>
+<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+</a><a class="scene-card scene-9" href="scenes/safety-governance.html">
+<span class="no">09 · 10 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
+<h3><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></h3>
+<p><span data-zh="">把“不要输出什么”从提示词里拿出来，做成可测试的输入过滤、输出过滤、红队评测与来源凭证。</span><span data-en="">Turn safety from prompt wording into testable input/output filters, red-teaming and provenance evidence.</span></p>
+<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+</a><a class="scene-card scene-10" href="scenes/embodied.html">
+<span class="no">010 · 10 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
+<h3><span data-zh="">机器人、具身与仿真</span><span data-en="">Embodied AI, Robotics &amp; Simulation</span></h3>
+<p><span data-zh="">从机器人基础模型（VLA）到仿真器与真机中间件，先想清楚策略在哪跑、数据从哪来、安全边界谁兜底。</span><span data-en="">From VLA foundation models to simulators and robot SDKs: decide where the policy runs, where data comes from and who owns safety.</span></p>
 <span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
 </a></div>
 <div class="section-head"><h2>先试这几个</h2><a href="all.html">看全部 →</a></div>

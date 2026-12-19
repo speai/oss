@@ -1,6 +1,6 @@
 # 开源 AI 工具库
 
-> 152 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
+> 182 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
 
 - [首页](https://oss.specul.com/)
 - [全部仓库](https://oss.specul.com/all.html)
@@ -16,6 +16,9 @@
 - [语音与音频](https://oss.specul.com/scenes/speech-audio.html) — 语音分识别（ASR）与合成（TTS）两条链。先看语言、实时性、说话人分离和授权，再选模型。
 - [评测与可观测](https://oss.specul.com/scenes/eval-observability.html) — 上线前要能测，上线后要能看。评测管“答得对不对”，可观测管“为什么慢、为什么贵、哪一步失败”。
 - [训练与微调](https://oss.specul.com/scenes/training-finetune.html) — 把现成模型改成你自己的：从单卡 QLoRA 到多机 RLHF，先看显存、并行方式与可复现性。
+- [数据清洗、标注与合成](https://oss.specul.com/scenes/data-curation.html) — 训练与评测的上限往往由数据决定：清洗、去重、标注、合成、版本化，每一环都要能追溯来源与许可。
+- [安全护栏、红队与合规](https://oss.specul.com/scenes/safety-governance.html) — 把“不要输出什么”从提示词里拿出来，做成可测试的输入过滤、输出过滤、红队评测与来源凭证。
+- [机器人、具身与仿真](https://oss.specul.com/scenes/embodied.html) — 从机器人基础模型（VLA）到仿真器与真机中间件，先想清楚策略在哪跑、数据从哪来、安全边界谁兜底。
 
 ## 仓库
 - [LoopForge](https://oss.specul.com/repos/loopforge.html) — 腾讯轻量云开源的云端自进化研发平台：把 coding agent 的交付流程写成可复用的 SOP，带云端工作区、多角色共享会话、人工审批门与定时 / Issue 自动化。 许可 MIT。
@@ -170,3 +173,33 @@
 - [deepseek-recipe](https://oss.specul.com/repos/deepseek-recipe.html) — DeepSeek 开源的 API 转换与提示词编码库（Rust + Python 绑定）：把 Messages / Chat Completions / Responses 统一成 Conversation 格式，渲染 V4/V4.1 提示词、编码 token、解析输出，便于自建推理后端接入多格式 API。 许可 MIT。
 - [Forma](https://oss.specul.com/repos/forma.html) — 给 AI agent 用的纯 Rust headless 3D 建模引擎：提供命令行与 MCP 接口，替代 agent 用 Python bpy 驱动 953MB 的 headless Blender。 许可 GPL-3.0。
 - [Formal Papers](https://oss.specul.com/repos/formal-papers.html) — DeepMind 开源的 Lean 4 形式化集合，覆盖数学与计算机科学论文，规模约 2.8 万篇的机器可检查形式化。 许可 Apache-2.0。
+- [cleanlab](https://oss.specul.com/repos/cleanlab.html) — 检测数据集标签错误与异常样本的 Python 库，可用于训练前体检与大模型数据筛选。（官方仓库描述：Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning with messy, real-world data and labels.） 许可 Apache-2.0。
+- [great_expectations](https://oss.specul.com/repos/great-expectations.html) — 数据质量断言框架，把表结构、分布与业务规则写成可运行的检查。（官方仓库描述：Always know what to expect from your data.） 许可 Apache-2.0。
+- [dvc](https://oss.specul.com/repos/dvc.html) — 数据与模型版本控制工具，把大数据文件、实验参数和 Git 历史关联起来。（官方仓库描述：🦉 Data Versioning and ML Experiments） 许可 Apache-2.0。
+- [dolma](https://oss.specul.com/repos/dolma.html) — AI2 开源的数据处理工具与公开语料套件，强调数据溯源与可复现配方。（官方仓库描述：Data and tools for generating and inspecting OLMo pre-training data. ） 许可 Apache-2.0。
+- [Curator](https://oss.specul.com/repos/nemo-curator.html) — NVIDIA 开源的 GPU 加速数据清洗、去重与合成数据工具包。（官方仓库描述：Scalable data pre processing and curation toolkit for LLMs） 许可 Apache-2.0。
+- [distilabel](https://oss.specul.com/repos/distilabel.html) — 用可配置流水线生成合成数据与评测集，支持多种模型与人工复核节点。（官方仓库描述：Distilabel is a framework for synthetic data and AI feedback for engineers who need fast, reliable and scalable pipelines based on verified research papers.） 许可 Apache-2.0。
+- [fiftyone](https://oss.specul.com/repos/fiftyone.html) — 视觉与多模态数据集的检查、筛选与可视化工具，常与标注和模型评测配合。（官方仓库描述：Refine high-quality datasets and visual AI models） 许可 Apache-2.0。
+- [guardrails](https://oss.specul.com/repos/guardrails.html) — 给 LLM 输入输出加结构化校验与护栏（PII、越权、格式、范围）的 Python 框架。（官方仓库描述：Adding guardrails to large language models.） 许可 Apache-2.0。
+- [Guardrails](https://oss.specul.com/repos/nemo-guardrails.html) — 用可读的对话规则与 rails 约束 LLM 应用行为，支持输入、输出、检索与对话护栏。（官方仓库描述：NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.） 许可 见仓库。
+- [presidio](https://oss.specul.com/repos/presidio.html) — 微软开源的 PII 识别与脱敏工具，覆盖文本与图像的隐私数据检测。（官方仓库描述：An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern） 许可 MIT。
+- [garak](https://oss.specul.com/repos/garak.html) — LLM 红队与漏洞扫描框架，把探针、攻击与检测器组织成可复现评测。（官方仓库描述：the LLM vulnerability scanner） 许可 Apache-2.0。
+- [PurpleLlama](https://oss.specul.com/repos/purplellama.html) — Meta 开源的一组 LLM 安全项目（输入输出防护、越狱评测、代码与网络风险等）。（官方仓库描述：Set of tools to assess and improve LLM security.） 许可 见仓库。
+- [c2pa-python](https://oss.specul.com/repos/c2pa-python.html) — C2PA 内容凭证的 Python 工具，用于读取与写入来源声明（与主站内容溯源主题配套）。（官方仓库描述：Python binding for c2pa-rs library） 许可 Apache-2.0。
+- [www-project-top-10-for-large-language-model-applications](https://oss.specul.com/repos/www-project-top-10-for-large-language-model-applications.html) — OWASP LLM 应用风险清单官方仓库，用于上线前对照常见风险与治理措施。（官方仓库描述：OWASP Top 10 for Large Language Model Apps (Part of the GenAI Security Project)） 许可 见仓库。
+- [mujoco](https://oss.specul.com/repos/mujoco.html) — DeepMind 维护的物理仿真引擎，常用于机器人控制、强化学习与接触动力学研究。（官方仓库描述：Multi-Joint dynamics with Contact. A general purpose physics simulator.） 许可 Apache-2.0。
+- [genesis-world](https://oss.specul.com/repos/genesis.html) — 面向具身智能的生成式物理仿真引擎，强调大批量仿真速度与多物理场支持。（官方仓库描述：Simulation platform for general-purpose robotics & embodied AI learning.） 许可 Apache-2.0。
+- [openvla](https://oss.specul.com/repos/openvla.html) — 开源视觉-语言-动作（VLA）基础模型与代码，用于机器人操作策略研究与微调。（官方仓库描述：OpenVLA: An open-source vision-language-action model for robotic manipulation.） 许可 MIT。
+- [octo](https://oss.specul.com/repos/octo.html) — 通用机器人策略模型与训练代码，支持多本体观测与指令条件化。（官方仓库描述：Octo is a transformer-based robot policy trained on a diverse mix of 800k robot trajectories.） 许可 MIT。
+- [openpi](https://oss.specul.com/repos/openpi.html) — Physical Intelligence 开源的 VLA 模型与训练/推理工具（π 系列），用于通用机器人控制研究。（官方仓库描述：无） 许可 Apache-2.0。
+- [habitat-lab](https://oss.specul.com/repos/habitat-lab.html) — 具身智能任务与仿真平台，覆盖导航、重排与交互任务的训练和评测。（官方仓库描述：A modular high-level library to train embodied AI agents across a variety of tasks and environments.） 许可 MIT。
+- [ManiSkill](https://oss.specul.com/repos/maniskill.html) — 基于 SAPIEN 的机器人操作基准与仿真环境，强调 GPU 并行与视觉操作任务。（官方仓库描述：Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark） 许可 Apache-2.0。
+- [robosuite](https://oss.specul.com/repos/robosuite.html) — 模块化机器人操作仿真框架，提供标准环境、控制器与演示数据接口。（官方仓库描述：robosuite: A Modular Simulation Framework and Benchmark for Robot Learning） 许可 见仓库。
+- [IsaacLab](https://oss.specul.com/repos/isaaclab.html) — 基于 Isaac Sim 的机器人学习框架，提供 GPU 并行环境、传感器仿真与策略训练管线。（官方仓库描述：Unified framework for robot learning with multi-physics/renderer support） 许可 见仓库。
+- [LIBERO](https://oss.specul.com/repos/libero.html) — 面向终身学习与泛化的机器人操作基准，提供多任务演示与评测协议。（官方仓库描述：Benchmarking Knowledge Transfer in Lifelong Robot Learning） 许可 MIT。
+- [lakeFS](https://oss.specul.com/repos/lakefs.html) — 把对象存储变成可分支、可回滚的数据版本层（Git for data），适合数据湖上的可复现实验与审计。（官方仓库描述：lakeFS - Data version control for your data lake | Git for data） 许可 见仓库。
+- [snorkel](https://oss.specul.com/repos/snorkel.html) — 弱监督与数据编程框架，用规则和启发式标注自动生成训练标签并估计质量。（官方仓库描述：A system for quickly generating training data with weak supervision） 许可 Apache-2.0。
+- [datachain](https://oss.specul.com/repos/datachain.html) — 面向非结构化数据（图像、文本、视频）的版本化数据集层，可在对象存储上做筛选、嵌入与溯源。（官方仓库描述：The Context Layer for unstructured data: typed, versioned datasets over S3, GCS, Azure） 许可 Apache-2.0。
+- [PyRIT](https://oss.specul.com/repos/pyrit.html) — 微软开源的风险识别与红队工具，用于自动化红队流程、攻击策略与风险评估。（官方仓库描述：Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.） 许可 MIT。
+- [evals](https://oss.specul.com/repos/evals.html) — 开源评测框架与评测登记库，可用于对比模型行为、回归与安全相关评测集。（官方仓库描述：Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.） 许可 见仓库。
+- [helm](https://oss.specul.com/repos/helm.html) — 斯坦福 CRFM 的 Holistic Evaluation of Language Models 框架，按多维度（准确性、鲁棒性、公平性、偏见等）系统评测模型。（官方仓库描述：Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford.） 许可 Apache-2.0。

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html data-lang="en" lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Data Curation, Labelling &amp; Synthetic Data | OSS</title>
+<meta content="Cleaning, deduplication, labelling, synthetic data and versioning decide the ceiling of training and eval; keep provenance and licensing traceable." name="description"/>
+<link href="https://oss.specul.com/en/scenes/data-curation.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="OSS" property="og:site_name"/>
+<meta content="https://oss.specul.com/en/scenes/data-curation.html" property="og:url"/>
+<meta content="Data Curation, Labelling &amp; Synthetic Data | OSS" property="og:title"/>
+<meta content="Cleaning, deduplication, labelling, synthetic data and versioning decide the ceiling of training and eval; keep provenance and licensing traceable." property="og:description"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="zh_CN" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="/brand.js?v=0f5068992789"></script>
+<link href="/brand.css?v=0f5068992789" rel="stylesheet"/>
+<link href="/site.css?v=376d37211798" rel="stylesheet"/>
+<link href="/oss.css?v=4a2825736208" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Data Curation, Labelling & Synthetic Data | OSS","description":"Cleaning, deduplication, labelling, synthetic data and versioning decide the ceiling of training and eval; keep provenance and licensing traceable.","url":"https://oss.specul.com/en/scenes/data-curation.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<meta content="Data Curation, Labelling &amp; Synthetic Data | OSS" name="twitter:title"/><meta content="Cleaning, deduplication, labelling, synthetic data and versioning decide the ceiling of training and eval; keep provenance and licensing traceable." name="twitter:description"/><link href="https://oss.specul.com/scenes/data-curation.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/scenes/data-curation.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/data-curation.html" hreflang="x-default" rel="alternate"/></head>
+<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
+     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
+     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
+     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
+     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
+     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
+     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/en/" title="Specul">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
+<span class="brand-sub" id="markSub"></span>
+</span>
+</a>
+<nav aria-label="Site navigation" class="nav-links">
+<a href="https://specul.com/en/">Home</a>
+<a href="https://learn.specul.com/en/">Learn</a>
+<a href="https://tools.specul.com/en/">Tools</a>
+<a href="https://models.specul.com/en/">Models</a>
+<a href="https://demos.specul.com/en/">Playground</a>
+<a aria-current="page" href="https://oss.specul.com/en/">OSS</a>
+<a href="https://hardware.specul.com/en/">Compute</a>
+<a href="https://papers.specul.com/en/">AI Papers</a>
+<a href="https://chain.specul.com/en/">Chain</a>
+<a href="https://nav.specul.com/en/">AI Directory</a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/scenes/data-curation.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name">Speculative Speculation</span>
+<span class="brand-sub"></span>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/en/"><span>Learn</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/en/"><span>Tools</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://models.specul.com/en/"><span>Models</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://demos.specul.com/en/"><span>Playground</span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://oss.specul.com/en/"><span>OSS</span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/en/"><span>Compute</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/en/"><span>AI Papers</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/en/"><span>Chain</span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/en/"><span>AI Directory</span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</p>
+<nav><a href="https://specul.com/en/legal.html">Legal terms</a></nav>
+</div>
+</aside>
+<main id="main">
+<div class="container">
+<header class="page-head">
+<p class="eyebrow">OSS · Scene 08</p>
+<h1>Data Curation, Labelling &amp; Synthetic Data</h1>
+<p class="lede">Cleaning, deduplication, labelling, synthetic data and versioning decide the ceiling of training and eval; keep provenance and licensing traceable.</p>
+</header>
+<div class="hero-actions">
+<a class="btn primary" href="/en/all.html?scene=data-curation">See all in this scene →</a>
+<a class="btn" href="/en/compare.html?ids=cleanlab,great-expectations,dvc">Compare first 3</a>
+<a class="btn" href="../index.html">Home</a>
+</div>
+<div class="stats"><div><b>10</b><span>selected repos</span></div><div><b>For teams building their own corpora, eval sets or annotation pipelines; not needed if you only call hosted APIs.</b><span>Who it is for</span></div></div>
+<div class="section-head"><h2>How to choose</h2></div>
+<div class="note">• Versioning and lineage first: DVC, lakeFS or Hugging Face Datasets.<br/>• Labelling and synthetic data: Label Studio, Argilla, Distilabel.<br/>• Large-scale cleaning: datatrove, Dolma, NeMo Curator.<br/><b>Not for: </b>Data tooling does not replace licence or privacy review; do not train on corpora with unclear provenance.</div>
+<div class="section-head"><h2>10 repos</h2><span class="sub">Ordered by onboarding, not stars</span></div>
+<div class="repo-grid"><article class="repo-card" data-id="cleanlab" data-lang="—" data-license="permissive" data-scene="data-curation" data-search="cleanlab 检测数据集标签错误与异常样本的 python 库，可用于训练前体检与大模型数据筛选。（官方仓库描述：cleanlab's open-source library is the standard data-centric ai package for data quality and machine learning with messy, real-world data and labels.） python apache-2.0 数据清洗、标注与合成" data-tier="light">
+<div class="repo-top"><span class="badge">Data Curation, Labelling &amp; Synthetic Data</span><span class="badge tier-light">Lightweight</span></div>
+<h3 class="repo-name"><a href="/en/repos/cleanlab.html">cleanlab</a></h3>
+<p class="repo-owner">cleanlab / cleanlab</p>
+<p>Python library for label-error and outlier detection, useful for dataset QA and LLM data selection. (Official repo description: Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning with messy, real-world data and labels.)</p>
+<dl class="repo-facts">
+<div><dt>Language</dt><dd>—</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
+<div><dt>Stars</dt><dd>—</dd></div>
+<div><dt>Latest updates</dt><dd>—</dd></div>
+</dl>
+<a class="repo-link" href="/en/repos/cleanlab.html">View repo card →</a>
+</article><article class="repo-card" data-id="great-expectations" data-lang="—" data-license="permissive" data-scene="data-curation" data-search="great_expectations 数据质量断言框架，把表结构、分布与业务规则写成可运行的检查。（官方仓库描述：always know what to expect from your data.） python apache-2.0 数据清洗、标注与合成" data-tier="prod">
+<div class="repo-top"><span class="badge">Data Curation, Labelling &amp; Synthetic Data</span><span class="badge tier-prod">Production</span></div>
+<h3 class="repo-name"><a href="/en/repos/great-expectations.html">great_expectations</a></h3>
+<p class="repo-owner">fivetran / great_expectations</p>
+<p>Data quality assertion framework that turns schema, distribution and business rules into runnable checks. (Official repo description: Always know what to expect from your data.)</p>
+<dl class="repo-facts">
+<div><dt>Language</dt><dd>—</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
+<div><dt>Stars</dt><dd>—</dd></div>
+<div><dt>Latest updates</dt><dd>—</dd></div>
+</dl>
+<a class="repo-link" href="/en/repos/great-expectations.html">View repo card →</a>
+</article><article class="repo-card" data-id="dvc" data-lang="—" data-license="permissive" data-scene="data-curation" data-search="dvc 数据与模型版本控制工具，把大数据文件、实验参数和 git 历史关联起来。（官方仓库描述：🦉 data versioning and ml experiments） python apache-2.0 数据清洗、标注与合成" data-tier="prod">
+<div class="repo-top"><span class="badge">Data Curation, Labelling &amp; Synthetic Data</span><span class="badge tier-prod">Production</span></div>
+<h3 class="repo-name"><a href="/en/repos/dvc.html">dvc</a></h3>
+<p class="repo-owner">treeverse / dvc</p>
+<p>Data and model version control that links large datasets, experiment params and Git history. (Official repo description: 🦉 Data Versioning and ML Experiments)</p>
+<dl class="repo-facts">
+<div><dt>Language</dt><dd>—</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
+<div><dt>Stars</dt><dd>—</dd></div>
+<div><dt>Latest updates</dt><dd>—</dd></div>
+</dl>
+<a class="repo-link" href="/en/repos/dvc.html">View repo card →</a>
+</article><article class="repo-card" data-id="dolma" data-lang="—" data-license="permissive" data-scene="data-curation" data-search="dolma ai2 开源的数据处理工具与公开语料套件，强调数据溯源与可复现配方。（官方仓库描述：data and tools for generating and inspecting olmo pre-training data. ） python apache-2.0 数据清洗、标注与合成" data-tier="scale">
+<div class="repo-top"><span class="badge">Data Curation, Labelling &amp; Synthetic Data</span><span class="badge tier-scale">Scale / performance</span></div>
+<h3 class="repo-name"><a href="/en/repos/dolma.html">dolma</a></h3>
+<p class="repo-owner">allenai / dolma</p>
+<p>AI2 open data toolkit and corpus suite emphasising provenance and reproducible recipes. (Official repo description: Data and tools for generating and inspecting OLMo pre-training data. )</p>
+<dl class="repo-facts">
+<div><dt>Language</dt><dd>—</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
+<div><dt>Stars</dt><dd>—</dd></div>
+<div><dt>Latest updates</dt><dd>—</dd></div>
+</dl>
+<a class="repo-link" href="/en/repos/dolma.html">View repo card →</a>
+</article><article class="repo-card" data-id="nemo-curator" data-lang="—" data-license="permissive" data-scene="data-curation" data-search="curator nvidia 开源的 gpu 加速数据清洗、去重与合成数据工具包。（官方仓库描述：scalable data pre processing and curation toolkit for llms） python apache-2.0 数据清洗、标注与合成" data-tier="scale">
+<div class="repo-top"><span class="badge">Data Curation, Labelling &amp; Synthetic Data</span><span class="badge tier-scale">Scale / performance</span></div>
+<h3 class="repo-name"><a href="/en/repos/nemo-curator.html">Curator</a></h3>
+<p class="repo-owner">NVIDIA-NeMo / Curator</p>
+<p>NVIDIA open toolkit for GPU-accelerated data cleaning, deduplication and synthetic data generation. (Official repo description: Scalable data pre processing and curation toolkit for LLMs)</p>
+<dl class="repo-facts">
+<div><dt>Language</dt><dd>—</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
+<div><dt>Stars</dt><dd>—</dd></div>
+<div><dt>Latest updates</dt><dd>—</dd></div>
+</dl>
+<a class="repo-link" href="/en/repos/nemo-curator.html">View repo card →</a>
+</article><article class="repo-card" data-id="distilabel" data-lang="—" data-license="permissive" data-scene="data-curation" data-search="distilabel 用可配置流水线生成合成数据与评测集，支持多种模型与人工复核节点。（官方仓库描述：distilabel is a framework for synthetic data and ai feedback for engineers who need fast, reliable and scalable pipelines based on verified research papers.） python apache-2.0 数据清洗、标注与合成" data-tier="light">
+<div class="repo-top"><span class="badge">Data Curation, Labelling &amp; Synthetic Data</span><span class="badge tier-light">Lightweight</span></div>
+<h3 class="repo-name"><a href="/en/repos/distilabel.html">distilabel</a></h3>
+<p class="repo-owner">argilla-io / distilabel</p>
+<p>Configurable pipelines for synthetic data and eval-set generation with multiple models and human review steps. (Official repo description: Distilabel is a framework for synthetic data and AI feedback for engineers who need fast, reliable and scalable pipelines based on verified research papers.)</p>
+<dl class="repo-facts">
+<div><dt>Language</dt><dd>—</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
+<div><dt>Stars</dt><dd>—</dd></div>
+<div><dt>Latest updates</dt><dd>—</dd></div>
+</dl>
+<a class="repo-link" href="/en/repos/distilabel.html">View repo card →</a>
+</article><article class="repo-card" data-id="fiftyone" data-lang="—" data-license="permissive" data-scene="data-curation" data-search="fiftyone 视觉与多模态数据集的检查、筛选与可视化工具，常与标注和模型评测配合。（官方仓库描述：refine high-quality datasets and visual ai models） typescript apache-2.0 数据清洗、标注与合成" data-tier="light">
+<div class="repo-top"><span class="badge">Data Curation, Labelling &amp; Synthetic Data</span><span class="badge tier-light">Lightweight</span></div>
+<h3 class="repo-name"><a href="/en/repos/fiftyone.html">fiftyone</a></h3>
+<p class="repo-owner">voxel51 / fiftyone</p>
+<p>Dataset inspection, filtering and visualisation for vision and multimodal data, often paired with labelling and evals. (Official repo description: Refine high-quality datasets and visual AI models)</p>
+<dl class="repo-facts">
+<div><dt>Language</dt><dd>—</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
+<div><dt>Stars</dt><dd>—</dd></div>
+<div><dt>Latest updates</dt><dd>—</dd></div>
+</dl>
+<a class="repo-link" href="/en/repos/fiftyone.html">View repo card →</a>
+</article><article class="repo-card" data-id="lakefs" data-lang="—" data-license="other" data-scene="data-curation" data-search="lakefs 把对象存储变成可分支、可回滚的数据版本层（git for data），适合数据湖上的可复现实验与审计。（官方仓库描述：lakefs - data version control for your data lake | git for data） go other" data-tier="light">
+<div class="repo-top"><span class="badge">Data Curation, Labelling &amp; Synthetic Data</span><span class="badge tier-light">Lightweight</span></div>
+<h3 class="repo-name"><a href="/en/repos/lakefs.html">lakeFS</a></h3>
+<p class="repo-owner">treeverse / lakeFS</p>
+<p>Git-like branching and rollback layer over object storage for reproducible data lakes and audit trails. (Official repo description: lakeFS - Data version control for your data lake | Git for data)</p>
+<dl class="repo-facts">
+<div><dt>Language</dt><dd>—</dd></div>
+<div><dt>License</dt><dd>见仓库</dd></div>
+<div><dt>Stars</dt><dd>—</dd></div>
+<div><dt>Latest updates</dt><dd>—</dd></div>
+</dl>
+<a class="repo-link" href="/en/repos/lakefs.html">View repo card →</a>
+</article><article class="repo-card" data-id="snorkel" data-lang="—" data-license="permissive" data-scene="data-curation" data-search="snorkel 弱监督与数据编程框架，用规则和启发式标注自动生成训练标签并估计质量。（官方仓库描述：a system for quickly generating training data with weak supervision） python apache-2.0" data-tier="niche">
+<div class="repo-top"><span class="badge">Data Curation, Labelling &amp; Synthetic Data</span><span class="badge tier-niche">Niche</span></div>
+<h3 class="repo-name"><a href="/en/repos/snorkel.html">snorkel</a></h3>
+<p class="repo-owner">snorkel-team / snorkel</p>
+<p>Weak supervision and data programming framework that turns labelling functions into probabilistic training labels. (Official repo description: A system for quickly generating training data with weak supervision)</p>
+<dl class="repo-facts">
+<div><dt>Language</dt><dd>—</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
+<div><dt>Stars</dt><dd>—</dd></div>
+<div><dt>Latest updates</dt><dd>—</dd></div>
+</dl>
+<a class="repo-link" href="/en/repos/snorkel.html">View repo card →</a>
+</article><article class="repo-card" data-id="datachain" data-lang="—" data-license="permissive" data-scene="data-curation" data-search="datachain 面向非结构化数据（图像、文本、视频）的版本化数据集层，可在对象存储上做筛选、嵌入与溯源。（官方仓库描述：the context layer for unstructured data: typed, versioned datasets over s3, gcs, azure） python apache-2.0" data-tier="light">
+<div class="repo-top"><span class="badge">Data Curation, Labelling &amp; Synthetic Data</span><span class="badge tier-light">Lightweight</span></div>
+<h3 class="repo-name"><a href="/en/repos/datachain.html">datachain</a></h3>
+<p class="repo-owner">datachain-ai / datachain</p>
+<p>Versioned dataset layer for unstructured data (images, text, video) with filtering, embeddings and lineage over object storage. (Official repo description: The Context Layer for unstructured data: typed, versioned datasets over S3, GCS, Azure)</p>
+<dl class="repo-facts">
+<div><dt>Language</dt><dd>—</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
+<div><dt>Stars</dt><dd>—</dd></div>
+<div><dt>Latest updates</dt><dd>—</dd></div>
+</dl>
+<a class="repo-link" href="/en/repos/datachain.html">View repo card →</a>
+</article></div>
+<div class="section-head"><h2>Side by side</h2><span class="sub">Licence, language, activity, fit / not fit</span></div>
+<div class="compare-wrap"><table class="compare-table"><thead><tr><th>Field</th><th><a href="/en/repos/cleanlab.html">cleanlab</a></th><th><a href="/en/repos/great-expectations.html">great_expectations</a></th><th><a href="/en/repos/dvc.html">dvc</a></th><th><a href="/en/repos/dolma.html">dolma</a></th><th><a href="/en/repos/nemo-curator.html">Curator</a></th><th><a href="/en/repos/distilabel.html">distilabel</a></th><th><a href="/en/repos/fiftyone.html">fiftyone</a></th><th><a href="/en/repos/lakefs.html">lakeFS</a></th><th><a href="/en/repos/snorkel.html">snorkel</a></th><th><a href="/en/repos/datachain.html">datachain</a></th></tr></thead><tbody>
+<tr><td>Starting tier</td><td>Lightweight</td><td>Production</td><td>Production</td><td>Scale / performance</td><td>Scale / performance</td><td>Lightweight</td><td>Lightweight</td><td>Lightweight</td><td>Niche</td><td>Lightweight</td></tr>
+<tr><td>Language</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Licence</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>见仓库</td><td>Apache-2.0</td><td>Apache-2.0</td></tr>
+<tr><td>Stars</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Last push</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Fit</td><td>Python library for label-error and outlier detection, useful for dataset QA and LLM data selection.</td><td>Data quality assertion framework that turns schema, distribution and business rules into runnable checks.</td><td>Data and model version control that links large datasets, experiment params and Git history.</td><td>AI2 open data toolkit and corpus suite emphasising provenance and reproducible recipes.</td><td>NVIDIA open toolkit for GPU-accelerated data cleaning, deduplication and synthetic data generation.</td><td>Configurable pipelines for synthetic data and eval-set generation with multiple models and human review steps.</td><td>Dataset inspection, filtering and visualisation for vision and multimodal data, often paired with labelling and evals.</td><td>Git-like branching and rollback layer over object storage for reproducible data lakes and audit trails.</td><td>Weak supervision and data programming framework that turns labelling functions into probabilistic training labels.</td><td>Versioned dataset layer for unstructured data (images, text, video) with filtering, embeddings and lineage over object storage.</td></tr>
+<tr><td>Not for</td><td>Unlabelled data with no reference signal at all.</td><td>One-off scripts without a recurring data pipeline.</td><td>Repositories that commit code only and keep no reproducible datasets.</td><td>Teams that want a corpus without reading its licence and provenance note.</td><td>Projects without GPUs or large data volumes.</td><td>Projects that feed synthetic data straight into training without review.</td><td>Text-only projects without image or video data.</td><td>Small single-machine datasets that folders can manage.</td><td>Datasets that already have clean human labels.</td><td>Small tabular projects without multi-cloud object storage.</td></tr>
+</tbody></table></div>
+</div>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy">Specul · specul.com</span>
+</span>
+<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt">Content CC BY 4.0</a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt">Code MIT</a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank">Source</a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/en/">Home</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/en/">Learn</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/en/">Tools</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/en/">Models</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/en/">Demos</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/en/">OSS</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/en/">Compute</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/en/">Papers</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/en/">Chain</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/en/">Directory</a>
+</nav>
+<nav aria-label="Legal and corrections" class="foot-legal">
+<a href="https://specul.com/en/legal.html">Legal</a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/en/legal.html#s8">Privacy</a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/en/correct.html">Corrections</a>
+</nav>
+</div>
+</footer>
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
+<a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
+<a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
+<a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>
+<a href="https://models.specul.com/en/"><span aria-hidden="true" class="ti">▦</span>Models</a>
+<a href="https://demos.specul.com/en/"><span aria-hidden="true" class="ti">▷</span>Demos</a>
+<a aria-current="page" href="https://oss.specul.com/en/"><span aria-hidden="true" class="ti">▧</span>OSS</a>
+<a href="https://hardware.specul.com/en/"><span aria-hidden="true" class="ti">▣</span>Chips</a>
+<a href="https://papers.specul.com/en/"><span aria-hidden="true" class="ti">▥</span>Papers</a>
+<a href="https://chain.specul.com/en/"><span aria-hidden="true" class="ti">◇</span>Chain</a>
+<a data-nav-group="external" href="https://nav.specul.com/en/"><span aria-hidden="true" class="ti">↗</span>Nav</a>
+</nav>
+</body>
+</html>
