@@ -12,6 +12,9 @@
   <url><loc>https://oss.specul.com/scenes/speech-audio.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/scenes/eval-observability.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/scenes/training-finetune.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/scenes/data-curation.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/scenes/safety-governance.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/scenes/embodied.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/repos/loopforge.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/repos/langgraph.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/repos/crewai.html</loc><lastmod>2026-11-20</lastmod></url>
@@ -164,6 +167,36 @@
   <url><loc>https://oss.specul.com/repos/deepseek-recipe.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/repos/forma.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/repos/formal-papers.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/cleanlab.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/great-expectations.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/dvc.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/dolma.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/nemo-curator.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/distilabel.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/fiftyone.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/guardrails.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/nemo-guardrails.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/presidio.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/garak.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/purplellama.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/c2pa-python.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/www-project-top-10-for-large-language-model-applications.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/mujoco.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/genesis.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/openvla.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/octo.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/openpi.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/habitat-lab.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/maniskill.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/robosuite.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/isaaclab.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/libero.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/lakefs.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/snorkel.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/datachain.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/pyrit.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/evals.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/helm.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/en/about.html</loc></url>
   <url><loc>https://oss.specul.com/en/all.html</loc></url>
   <url><loc>https://oss.specul.com/en/compare.html</loc></url>
@@ -177,9 +210,11 @@
   <url><loc>https://oss.specul.com/en/repos/autogpt.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/axolotl.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/browser-use.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/c2pa-python.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/candle.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/chattts.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/chroma.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/cleanlab.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/cline.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/codex-cli.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/cogvideo.html</loc></url>
@@ -190,6 +225,7 @@
   <url><loc>https://oss.specul.com/en/repos/crawl4ai.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/crewai.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/cvat.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/datachain.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/datasets.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/datatrove.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/deepeval.html</loc></url>
@@ -198,12 +234,17 @@
   <url><loc>https://oss.specul.com/en/repos/deepspeed.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/diffusers.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/dify.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/distilabel.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/docling.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/dolma.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/dspy.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/dvc.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/evals.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/evidently.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/f5-tts.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/faster-whisper.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/fastmcp.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/fiftyone.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/firecrawl.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/fish-speech.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/flux1.html</loc></url>
@@ -212,13 +253,19 @@
   <url><loc>https://oss.specul.com/en/repos/formal-papers.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/framepack.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/funasr.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/garak.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/genesis.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/giskard.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/google-adk.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/goose.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/gpt-sovits.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/graphify.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/graphrag.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/great-expectations.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/guardrails.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/habitat-lab.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/haystack.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/helm.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/hermes-agent.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/hunyuan3d-2.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/hunyuanvideo.html</loc></url>
@@ -226,16 +273,19 @@
   <url><loc>https://oss.specul.com/en/repos/inspect-ai.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/instructor.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/invokeai.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/isaaclab.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/kohya-ss.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/kokoro.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/ktransformers.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/label-studio.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/lakefs.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/lancedb.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/langchain.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/langfuse.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/langgraph.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/lerobot.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/letta.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/libero.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/lighteval.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/lightrag.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/litellm.html</loc></url>
@@ -250,6 +300,7 @@
   <url><loc>https://oss.specul.com/en/repos/localai.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/loopforge.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/ltx-video.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/maniskill.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/marker.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/markitdown.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/mcp-toolbox.html</loc></url>
@@ -259,7 +310,11 @@
   <url><loc>https://oss.specul.com/en/repos/mlc-llm.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/mlflow.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/ms-swift.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/mujoco.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/nanotron.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/nemo-curator.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/nemo-guardrails.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/octo.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/ollama.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/open-interpreter.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/open-r1.html</loc></url>
@@ -269,7 +324,9 @@
   <url><loc>https://oss.specul.com/en/repos/openclaw.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/opencode.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/openhands.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/openpi.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/openrlhf.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/openvla.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/opik.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/orca.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/outlines.html</loc></url>
@@ -277,9 +334,12 @@
   <url><loc>https://oss.specul.com/en/repos/pgvector.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/phoenix.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/pipecat.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/presidio.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/promptfoo.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/purplellama.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/pyannote-audio.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/pydantic-ai.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/pyrit.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/qdrant.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/qwen-image.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/r2r.html</loc></url>
@@ -287,6 +347,7 @@
   <url><loc>https://oss.specul.com/en/repos/ragflow.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/ray.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/real-esrgan.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/robosuite.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/sakana-code.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/sd-webui.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/sdnext.html</loc></url>
@@ -294,6 +355,7 @@
   <url><loc>https://oss.specul.com/en/repos/sensevoice.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/sglang.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/smolagents.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/snorkel.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/speech-to-speech.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/stagehand.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/steel-browser.html</loc></url>
@@ -319,12 +381,16 @@
   <url><loc>https://oss.specul.com/en/repos/weaviate.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/whisper.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/whisperx.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/www-project-top-10-for-large-language-model-applications.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/zep.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/agent-frameworks.html</loc></url>
+  <url><loc>https://oss.specul.com/en/scenes/data-curation.html</loc></url>
+  <url><loc>https://oss.specul.com/en/scenes/embodied.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/eval-observability.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/local-inference.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/multimodal-visual.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/rag-knowledge.html</loc></url>
+  <url><loc>https://oss.specul.com/en/scenes/safety-governance.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/speech-audio.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/training-finetune.html</loc></url>
   <url><loc>https://oss.specul.com/deep-reads/eval-harness-design.html</loc><lastmod>2026-12-19</lastmod><priority>0.4</priority></url>
