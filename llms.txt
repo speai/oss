@@ -1,6 +1,6 @@
 # 开源 AI 工具库
 
-> 182 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
+> 186 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
 
 - [首页](https://oss.specul.com/)
 - [全部仓库](https://oss.specul.com/all.html)
@@ -203,3 +203,7 @@
 - [PyRIT](https://oss.specul.com/repos/pyrit.html) — 微软开源的风险识别与红队工具，用于自动化红队流程、攻击策略与风险评估。（官方仓库描述：Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.） 许可 MIT。
 - [evals](https://oss.specul.com/repos/evals.html) — 开源评测框架与评测登记库，可用于对比模型行为、回归与安全相关评测集。（官方仓库描述：Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.） 许可 见仓库。
 - [helm](https://oss.specul.com/repos/helm.html) — 斯坦福 CRFM 的 Holistic Evaluation of Language Models 框架，按多维度（准确性、鲁棒性、公平性、偏见等）系统评测模型。（官方仓库描述：Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford.） 许可 Apache-2.0。
+- [Pi](https://oss.specul.com/repos/earendil-pi.html) — Earendil 开源的 Pi agent 工具包（统一 LLM API、agent loop、TUI 与 coding agent CLI）；12-21 起以 Pi Roam 把同一套可改造性带进桌面与浏览器：多人在线、可自托管的 agent 应用操作系统（public alpha）。 许可 MIT。
+- [NOCA](https://oss.specul.com/repos/nvidia-noca.html) — NVIDIA Research 开源的计算机操作 Agent 框架：CLI + 运行时 + 桌面/浏览器/终端三类 target controller；Agent 跑在 OpenShell 沙箱，凭据留在 host，任务完成必须引用执行中记录到的观察证据。 许可 Apache-2.0。
+- [cross-app-local-ai](https://oss.specul.com/repos/cross-app-local-ai.html) — AWS Labs 开源的 macOS 原生跨应用本地 AI 工具：Option+Space 改写选中文本、Cmd+Shift+Z 听写、Cmd+Shift+X 朗读；文本、STT 与 TTS 默认全部在设备端，并带按应用记忆的写作偏好。 许可 MIT。
+- [SkillEvaluator](https://oss.specul.com/repos/nvidia-skillevaluator.html) — NVIDIA 开源的多层 AI agent skill / plugin 评测框架：质量门禁、安全扫描、harness 兼容性检查、语义重叠检测、合成评测集生成与真实 agent 行为评测，并附可复用的 CI 模板。 许可 Apache-2.0。
