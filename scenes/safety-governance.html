@@ -1,282 +1,282 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>安全护栏、红队与合规 · 开源 AI 工具库</title>
-<meta content="安全护栏、红队与合规：把“不要输出什么”从提示词里拿出来，做成可测试的输入过滤、输出过滤、红队评测与来源凭证。 收录 10 个开源仓库，写清许可、活跃度、适合与不适合。" name="description"/>
-<link href="https://oss.specul.com/scenes/safety-governance.html" rel="canonical"/>
-<meta content="website" property="og:type"/>
-<meta content="安全护栏、红队与合规 · 开源 AI 工具库" property="og:site_name"/>
-<meta content="https://oss.specul.com/scenes/safety-governance.html" property="og:url"/>
-<meta content="安全护栏、红队与合规 · 开源 AI 工具库" property="og:title"/>
-<meta content="安全护栏、红队与合规：把“不要输出什么”从提示词里拿出来，做成可测试的输入过滤、输出过滤、红队评测与来源凭证。 收录 10 个开源仓库，写清许可、活跃度、适合与不适合。" property="og:description"/>
-<meta content="zh_CN" property="og:locale"/>
-<meta content="en_US" property="og:locale:alternate"/>
-<meta content="#16121f" name="theme-color"/>
-<link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
-<link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="../brand.js?v=b5b4ab3c7f9b"></script>
-<link href="../brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
-<link href="../site.css?v=376d37211798" rel="stylesheet"/>
-<link href="../oss.css?v=792ed834fad8" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"安全护栏、红队与合规 · 开源 AI 工具库","description":"安全护栏、红队与合规：把“不要输出什么”从提示词里拿出来，做成可测试的输入过滤、输出过滤、红队评测与来源凭证。 收录 10 个开源仓库，写清许可、活跃度、适合与不适合。","url":"https://oss.specul.com/scenes/safety-governance.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link href="https://oss.specul.com/scenes/safety-governance.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/scenes/safety-governance.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/safety-governance.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>安全护栏、红队与合规 · 开源 AI 工具库</title>
+  <meta name="description" content="安全护栏、红队与合规：把“不要输出什么”从提示词里拿出来，做成可测试的输入过滤、输出过滤、红队评测与来源凭证。 收录 10 个开源仓库，写清许可、活跃度、适合与不适合。" />
+  <link rel="canonical" href="https://oss.specul.com/scenes/safety-governance.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="安全护栏、红队与合规 · 开源 AI 工具库" />
+  <meta property="og:url" content="https://oss.specul.com/scenes/safety-governance.html" />
+  <meta property="og:title" content="安全护栏、红队与合规 · 开源 AI 工具库" />
+  <meta property="og:description" content="安全护栏、红队与合规：把“不要输出什么”从提示词里拿出来，做成可测试的输入过滤、输出过滤、红队评测与来源凭证。 收录 10 个开源仓库，写清许可、活跃度、适合与不适合。" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="theme-color" content="#16121f" />
+  <link rel="icon" type="image/png" href="../assets/brand/dandelion-favicon-site.png" />
+  <link rel="apple-touch-icon" href="../assets/brand/dandelion-apple-touch-site.png" />
+  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+  <script defer src="../brand.js?v=b5b4ab3c7f9b"></script>
+  <link rel="stylesheet" href="../brand.css?v=b5b4ab3c7f9b" />
+  <link rel="stylesheet" href="../site.css?v=376d37211798" />
+  <link rel="stylesheet" href="../oss.css?v=792ed834fad8" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"安全护栏、红队与合规 · 开源 AI 工具库","description":"安全护栏、红队与合规：把“不要输出什么”从提示词里拿出来，做成可测试的输入过滤、输出过滤、红队评测与来源凭证。 收录 10 个开源仓库，写清许可、活跃度、适合与不适合。","url":"https://oss.specul.com/scenes/safety-governance.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
-<header class="site-header">
-<div class="container site-bar">
-<a class="brand" href="https://specul.com/" title="投机取巧">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="brand-text">
-<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
-</span>
-</a>
-<nav aria-label="站点导航" class="nav-links">
-<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
-<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
-<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
-<a href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
-<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
-<a aria-current="page" href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
-<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
-<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
-<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
-<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
-</nav>
-<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
+  <header class="site-header">
+    <div class="container site-bar">
+      <a class="brand" href="https://specul.com/" title="投机取巧">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
+          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="站点导航">
+        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
+        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
+        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
+        <a href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a>
+        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
+        <a href="https://oss.specul.com/" aria-current="page"><span data-zh>开源库</span><span data-en>OSS</span></a>
+        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
+        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
+        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
+        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
+      </nav>
+      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-<span class="nav-tools">
-<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="Switch to English" class="icon-btn" href="/en/scenes/safety-governance.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
-</span>
-<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+      <span class="nav-tools">
+        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
+        <a aria-label="Switch to English" class="icon-btn" href="/en/scenes/safety-governance.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+      </span>
+      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
-<i></i><i></i><i></i>
-</button>
-</div>
-</header>
-<div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
-<div class="nav-drawer-h">
-<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
-</div>
-<nav class="nav-drawer-list">
-<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a aria-current="page" href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
-</nav>
-<div class="nav-drawer-foot">
-<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
-</div>
-</aside>
-<main id="main">
+      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </header>
+  <div class="nav-scrim"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
+    <div class="nav-drawer-h">
+      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
+      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
+    </div>
+    <nav class="nav-drawer-list">
+      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/" aria-current="page"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="nav-drawer-foot">
+      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
+    </div>
+  </aside>
+  <main id="main">
 <div class="container">
 <header class="page-head">
-<p class="eyebrow">OSS · Scene 09</p>
-<h1><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></h1>
-<p class="lede"><span data-zh="">把“不要输出什么”从提示词里拿出来，做成可测试的输入过滤、输出过滤、红队评测与来源凭证。</span><span data-en="">Turn safety from prompt wording into testable input/output filters, red-teaming and provenance evidence.</span></p>
+  <p class="eyebrow">OSS · Scene 09</p>
+  <h1><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span></h1>
+  <p class="lede"><span data-zh>把“不要输出什么”从提示词里拿出来，做成可测试的输入过滤、输出过滤、红队评测与来源凭证。</span><span data-en>Turn safety from prompt wording into testable input/output filters, red-teaming and provenance evidence.</span></p>
 </header>
 <div class="hero-actions">
-<a class="btn primary" href="../all.html?scene=safety-governance"><span data-zh="">看这个场景的全部 →</span><span data-en="">See all in this scene →</span></a>
-<a class="btn" href="../compare.html?ids=guardrails,nemo-guardrails,presidio"><span data-zh="">并排对比前 3 个</span><span data-en="">Compare first 3</span></a>
-<a class="btn" href="../index.html"><span data-zh="">回首页</span><span data-en="">Home</span></a>
+  <a class="btn primary" href="../all.html?scene=safety-governance"><span data-zh>看这个场景的全部 →</span><span data-en>See all in this scene →</span></a>
+  <a class="btn" href="../compare.html?ids=guardrails,nemo-guardrails,presidio"><span data-zh>并排对比前 3 个</span><span data-en>Compare first 3</span></a>
+  <a class="btn" href="../index.html"><span data-zh>回首页</span><span data-en>Home</span></a>
 </div>
-<div class="stats"><div><b>10</b><span><span data-zh="">个场景精选</span><span data-en="">selected repos</span></span></div><div><b><span data-zh="">适合要上线面向用户的 AI 功能、需要审计与合规证据的团队。</span><span data-en="">For teams shipping user-facing AI features that need auditability and compliance evidence.</span></b><span><span data-zh="">适合谁</span><span data-en="">Who it is for</span></span></div></div>
-<div class="section-head"><h2><span data-zh="">怎么选</span><span data-en="">How to choose</span></h2></div>
-<div class="note">• <span data-zh="">输入输出护栏：Guardrails AI、NeMo Guardrails、LLM Guard、Presidio。</span><span data-en="">Guardrails: Guardrails AI, NeMo Guardrails, LLM Guard, Presidio.</span><br/>• <span data-zh="">红队与评测：garak、PyRIT、promptfoo、DeepEval。</span><span data-en="">Red teaming and evals: garak, PyRIT, promptfoo, DeepEval.</span><br/>• <span data-zh="">来源与合规：C2PA、PurpleLlama。</span><span data-en="">Provenance and safety: C2PA, PurpleLlama.</span><br/><b><span data-zh="">不适合：</span><span data-en="">Not for: </span></b><span data-zh="">护栏不是安全证明；上线前仍要结合权限、审计与人工兜底。</span><span data-en="">Guardrails are not a safety proof; combine with permissions, audit logs and human fallback.</span></div>
-<div class="section-head"><h2>10 <span data-zh="">个仓库</span><span data-en="">repos</span></h2><span class="sub"><span data-zh="">按上手顺序，不是按 star</span><span data-en="">Ordered by onboarding, not stars</span></span></div>
-<div class="repo-grid"><article class="repo-card" data-id="guardrails" data-lang="—" data-license="permissive" data-scene="safety-governance" data-search="guardrails 给 llm 输入输出加结构化校验与护栏（pii、越权、格式、范围）的 python 框架。（官方仓库描述：adding guardrails to large language models.） python apache-2.0 安全护栏、红队与合规" data-tier="light">
-<div class="repo-top"><span class="badge"><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></span><span class="badge tier-light"><span data-zh="">轻量</span><span data-en="">Lightweight</span></span></div>
-<h3 class="repo-name"><a href="../repos/guardrails.html">guardrails</a></h3>
-<p class="repo-owner">guardrails-ai / guardrails</p>
-<p><span data-zh="">给 LLM 输入输出加结构化校验与护栏（PII、越权、格式、范围）的 Python 框架。（官方仓库描述：Adding guardrails to large language models.）</span><span data-en="">Python framework adding structured validators and guardrails (PII, scope, format) to LLM inputs and outputs. (Official repo description: Adding guardrails to large language models.)</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/guardrails.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="nemo-guardrails" data-lang="—" data-license="other" data-scene="safety-governance" data-search="guardrails 用可读的对话规则与 rails 约束 llm 应用行为，支持输入、输出、检索与对话护栏。（官方仓库描述：nemo guardrails is an open-source library for applying programmable safety and security controls to llm and agentic applications.） python other 安全护栏、红队与合规" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/nemo-guardrails.html">Guardrails</a></h3>
-<p class="repo-owner">NVIDIA-NeMo / Guardrails</p>
-<p><span data-zh="">用可读的对话规则与 rails 约束 LLM 应用行为，支持输入、输出、检索与对话护栏。（官方仓库描述：NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.）</span><span data-en="">Conversational rails that constrain LLM app behaviour across input, output, retrieval and dialogue. (Official repo description: NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.)</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>见仓库</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/nemo-guardrails.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="presidio" data-lang="—" data-license="permissive" data-scene="safety-governance" data-search="presidio 微软开源的 pii 识别与脱敏工具，覆盖文本与图像的隐私数据检测。（官方仓库描述：an open-source framework for detecting, redacting, masking, and anonymizing sensitive data (pii) across text, images, and structured data. supports nlp, pattern） python mit 安全护栏、红队与合规" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/presidio.html">presidio</a></h3>
-<p class="repo-owner">data-privacy-stack / presidio</p>
-<p><span data-zh="">微软开源的 PII 识别与脱敏工具，覆盖文本与图像的隐私数据检测。（官方仓库描述：An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern）</span><span data-en="">Microsoft open PII detection and de-identification for text and images. (Official repo description: An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern)</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/presidio.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="garak" data-lang="—" data-license="permissive" data-scene="safety-governance" data-search="garak llm 红队与漏洞扫描框架，把探针、攻击与检测器组织成可复现评测。（官方仓库描述：the llm vulnerability scanner） python apache-2.0 安全护栏、红队与合规" data-tier="light">
-<div class="repo-top"><span class="badge"><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></span><span class="badge tier-light"><span data-zh="">轻量</span><span data-en="">Lightweight</span></span></div>
-<h3 class="repo-name"><a href="../repos/garak.html">garak</a></h3>
-<p class="repo-owner">NVIDIA / garak</p>
-<p><span data-zh="">LLM 红队与漏洞扫描框架，把探针、攻击与检测器组织成可复现评测。（官方仓库描述：the LLM vulnerability scanner）</span><span data-en="">LLM red-teaming and vulnerability scanner organising probes, attacks and detectors into reproducible runs. (Official repo description: the LLM vulnerability scanner)</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/garak.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="purplellama" data-lang="—" data-license="other" data-scene="safety-governance" data-search="purplellama meta 开源的一组 llm 安全项目（输入输出防护、越狱评测、代码与网络风险等）。（官方仓库描述：set of tools to assess and improve llm security.） python other 安全护栏、红队与合规" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/purplellama.html">PurpleLlama</a></h3>
-<p class="repo-owner">meta-llama / PurpleLlama</p>
-<p><span data-zh="">Meta 开源的一组 LLM 安全项目（输入输出防护、越狱评测、代码与网络风险等）。（官方仓库描述：Set of tools to assess and improve LLM security.）</span><span data-en="">Meta open LLM safety projects covering input/output safeguards, jailbreak evals and code/cyber risks. (Official repo description: Set of tools to assess and improve LLM security.)</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>见仓库</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/purplellama.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="c2pa-python" data-lang="—" data-license="permissive" data-scene="safety-governance" data-search="c2pa-python c2pa 内容凭证的 python 工具，用于读取与写入来源声明（与主站内容溯源主题配套）。（官方仓库描述：python binding for c2pa-rs library） python apache-2.0 安全护栏、红队与合规" data-tier="light">
-<div class="repo-top"><span class="badge"><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></span><span class="badge tier-light"><span data-zh="">轻量</span><span data-en="">Lightweight</span></span></div>
-<h3 class="repo-name"><a href="../repos/c2pa-python.html">c2pa-python</a></h3>
-<p class="repo-owner">contentauth / c2pa-python</p>
-<p><span data-zh="">C2PA 内容凭证的 Python 工具，用于读取与写入来源声明（与主站内容溯源主题配套）。（官方仓库描述：Python binding for c2pa-rs library）</span><span data-en="">Python tooling for C2PA content credentials to read and write provenance manifests. (Official repo description: Python binding for c2pa-rs library)</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/c2pa-python.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="www-project-top-10-for-large-language-model-applications" data-lang="—" data-license="other" data-scene="safety-governance" data-search="www-project-top-10-for-large-language-model-applications owasp llm 应用风险清单官方仓库，用于上线前对照常见风险与治理措施。（官方仓库描述：owasp top 10 for large language model apps (part of the genai security project)） python other 安全护栏、红队与合规" data-tier="niche">
-<div class="repo-top"><span class="badge"><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></span><span class="badge tier-niche"><span data-zh="">特定场景</span><span data-en="">Niche</span></span></div>
-<h3 class="repo-name"><a href="../repos/www-project-top-10-for-large-language-model-applications.html">www-project-top-10-for-large-language-model-applications</a></h3>
-<p class="repo-owner">OWASP / www-project-top-10-for-large-language-model-applications</p>
-<p><span data-zh="">OWASP LLM 应用风险清单官方仓库，用于上线前对照常见风险与治理措施。（官方仓库描述：OWASP Top 10 for Large Language Model Apps (Part of the GenAI Security Project)）</span><span data-en="">Official OWASP Top 10 for LLM Applications repository for pre-launch risk checklists. (Official repo description: OWASP Top 10 for Large Language Model Apps (Part of the GenAI Security Project))</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>见仓库</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/www-project-top-10-for-large-language-model-applications.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="pyrit" data-lang="—" data-license="permissive" data-scene="safety-governance" data-search="pyrit 微软开源的风险识别与红队工具，用于自动化红队流程、攻击策略与风险评估。（官方仓库描述：open-source ai red teaming toolkit from microsoft. test generative ai systems with automated scans, adaptive multi-turn attacks, and a web ui.） python mit" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/pyrit.html">PyRIT</a></h3>
-<p class="repo-owner">microsoft / PyRIT</p>
-<p><span data-zh="">微软开源的风险识别与红队工具，用于自动化红队流程、攻击策略与风险评估。（官方仓库描述：Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.）</span><span data-en="">Microsoft open risk-identification and red-teaming toolkit for automated campaigns, attack strategies and risk assessment. (Official repo description: Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.)</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/pyrit.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="evals" data-lang="—" data-license="other" data-scene="safety-governance" data-search="evals 开源评测框架与评测登记库，可用于对比模型行为、回归与安全相关评测集。（官方仓库描述：evals is a framework for evaluating llms and llm systems, and an open-source registry of benchmarks.） python other" data-tier="light">
-<div class="repo-top"><span class="badge"><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></span><span class="badge tier-light"><span data-zh="">轻量</span><span data-en="">Lightweight</span></span></div>
-<h3 class="repo-name"><a href="../repos/evals.html">evals</a></h3>
-<p class="repo-owner">openai / evals</p>
-<p><span data-zh="">开源评测框架与评测登记库，可用于对比模型行为、回归与安全相关评测集。（官方仓库描述：Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.）</span><span data-en="">Open evaluation framework and registry for comparing model behaviour, regressions and safety-related eval sets. (Official repo description: Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.)</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>见仓库</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/evals.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="helm" data-lang="—" data-license="permissive" data-scene="safety-governance" data-search="helm 斯坦福 crfm 的 holistic evaluation of language models 框架，按多维度（准确性、鲁棒性、公平性、偏见等）系统评测模型。（官方仓库描述：holistic evaluation of language models (helm) is an open source python framework created by the center for research on foundation models (crfm) at stanford.） python apache-2.0" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/helm.html">helm</a></h3>
-<p class="repo-owner">stanford-crfm / helm</p>
-<p><span data-zh="">斯坦福 CRFM 的 Holistic Evaluation of Language Models 框架，按多维度（准确性、鲁棒性、公平性、偏见等）系统评测模型。（官方仓库描述：Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford.）</span><span data-en="">Stanford CRFM Holistic Evaluation of Language Models framework evaluating accuracy, robustness, fairness, bias and more. (Official repo description: Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford.)</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/helm.html">看仓库卡 →</a>
+<div class="stats"><div><b>10</b><span><span data-zh>个场景精选</span><span data-en>selected repos</span></span></div><div><b><span data-zh>适合要上线面向用户的 AI 功能、需要审计与合规证据的团队。</span><span data-en>For teams shipping user-facing AI features that need auditability and compliance evidence.</span></b><span><span data-zh>适合谁</span><span data-en>Who it is for</span></span></div></div>
+<div class="section-head"><h2><span data-zh>怎么选</span><span data-en>How to choose</span></h2></div>
+<div class="note">• <span data-zh>输入输出护栏：Guardrails AI、NeMo Guardrails、LLM Guard、Presidio。</span><span data-en>Guardrails: Guardrails AI, NeMo Guardrails, LLM Guard, Presidio.</span><br>• <span data-zh>红队与评测：garak、PyRIT、promptfoo、DeepEval。</span><span data-en>Red teaming and evals: garak, PyRIT, promptfoo, DeepEval.</span><br>• <span data-zh>来源与合规：C2PA、PurpleLlama。</span><span data-en>Provenance and safety: C2PA, PurpleLlama.</span><br><b><span data-zh>不适合：</span><span data-en>Not for: </span></b><span data-zh>护栏不是安全证明；上线前仍要结合权限、审计与人工兜底。</span><span data-en>Guardrails are not a safety proof; combine with permissions, audit logs and human fallback.</span></div>
+<div class="section-head"><h2>10 <span data-zh>个仓库</span><span data-en>repos</span></h2><span class="sub"><span data-zh>按上手顺序，不是按 star</span><span data-en>Ordered by onboarding, not stars</span></span></div>
+<div class="repo-grid"><article class="repo-card" data-id="guardrails" data-scene="safety-governance" data-lang="—" data-license="permissive" data-tier="light" data-search="guardrails 给 llm 输入输出加结构化校验与护栏（pii、越权、格式、范围）的 python 框架。（官方仓库描述：adding guardrails to large language models.） python apache-2.0 安全护栏、红队与合规">
+  <div class="repo-top"><span class="badge"><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span></span><span class="badge tier-light"><span data-zh>轻量</span><span data-en>Lightweight</span></span></div>
+  <h3 class="repo-name"><a href="../repos/guardrails.html">guardrails</a></h3>
+  <p class="repo-owner">guardrails-ai / guardrails</p>
+  <p><span data-zh>给 LLM 输入输出加结构化校验与护栏（PII、越权、格式、范围）的 Python 框架。（官方仓库描述：Adding guardrails to large language models.）</span><span data-en>Python framework adding structured validators and guardrails (PII, scope, format) to LLM inputs and outputs. (Official repo description: Adding guardrails to large language models.)</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/guardrails.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="nemo-guardrails" data-scene="safety-governance" data-lang="—" data-license="other" data-tier="prod" data-search="guardrails 用可读的对话规则与 rails 约束 llm 应用行为，支持输入、输出、检索与对话护栏。（官方仓库描述：nemo guardrails is an open-source library for applying programmable safety and security controls to llm and agentic applications.） python other 安全护栏、红队与合规">
+  <div class="repo-top"><span class="badge"><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/nemo-guardrails.html">Guardrails</a></h3>
+  <p class="repo-owner">NVIDIA-NeMo / Guardrails</p>
+  <p><span data-zh>用可读的对话规则与 rails 约束 LLM 应用行为，支持输入、输出、检索与对话护栏。（官方仓库描述：NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.）</span><span data-en>Conversational rails that constrain LLM app behaviour across input, output, retrieval and dialogue. (Official repo description: NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.)</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>见仓库</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/nemo-guardrails.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="presidio" data-scene="safety-governance" data-lang="—" data-license="permissive" data-tier="prod" data-search="presidio 微软开源的 pii 识别与脱敏工具，覆盖文本与图像的隐私数据检测。（官方仓库描述：an open-source framework for detecting, redacting, masking, and anonymizing sensitive data (pii) across text, images, and structured data. supports nlp, pattern） python mit 安全护栏、红队与合规">
+  <div class="repo-top"><span class="badge"><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/presidio.html">presidio</a></h3>
+  <p class="repo-owner">data-privacy-stack / presidio</p>
+  <p><span data-zh>微软开源的 PII 识别与脱敏工具，覆盖文本与图像的隐私数据检测。（官方仓库描述：An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern）</span><span data-en>Microsoft open PII detection and de-identification for text and images. (Official repo description: An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern)</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/presidio.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="garak" data-scene="safety-governance" data-lang="—" data-license="permissive" data-tier="light" data-search="garak llm 红队与漏洞扫描框架，把探针、攻击与检测器组织成可复现评测。（官方仓库描述：the llm vulnerability scanner） python apache-2.0 安全护栏、红队与合规">
+  <div class="repo-top"><span class="badge"><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span></span><span class="badge tier-light"><span data-zh>轻量</span><span data-en>Lightweight</span></span></div>
+  <h3 class="repo-name"><a href="../repos/garak.html">garak</a></h3>
+  <p class="repo-owner">NVIDIA / garak</p>
+  <p><span data-zh>LLM 红队与漏洞扫描框架，把探针、攻击与检测器组织成可复现评测。（官方仓库描述：the LLM vulnerability scanner）</span><span data-en>LLM red-teaming and vulnerability scanner organising probes, attacks and detectors into reproducible runs. (Official repo description: the LLM vulnerability scanner)</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/garak.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="purplellama" data-scene="safety-governance" data-lang="—" data-license="other" data-tier="prod" data-search="purplellama meta 开源的一组 llm 安全项目（输入输出防护、越狱评测、代码与网络风险等）。（官方仓库描述：set of tools to assess and improve llm security.） python other 安全护栏、红队与合规">
+  <div class="repo-top"><span class="badge"><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/purplellama.html">PurpleLlama</a></h3>
+  <p class="repo-owner">meta-llama / PurpleLlama</p>
+  <p><span data-zh>Meta 开源的一组 LLM 安全项目（输入输出防护、越狱评测、代码与网络风险等）。（官方仓库描述：Set of tools to assess and improve LLM security.）</span><span data-en>Meta open LLM safety projects covering input/output safeguards, jailbreak evals and code/cyber risks. (Official repo description: Set of tools to assess and improve LLM security.)</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>见仓库</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/purplellama.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="c2pa-python" data-scene="safety-governance" data-lang="—" data-license="permissive" data-tier="light" data-search="c2pa-python c2pa 内容凭证的 python 工具，用于读取与写入来源声明（与主站内容溯源主题配套）。（官方仓库描述：python binding for c2pa-rs library） python apache-2.0 安全护栏、红队与合规">
+  <div class="repo-top"><span class="badge"><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span></span><span class="badge tier-light"><span data-zh>轻量</span><span data-en>Lightweight</span></span></div>
+  <h3 class="repo-name"><a href="../repos/c2pa-python.html">c2pa-python</a></h3>
+  <p class="repo-owner">contentauth / c2pa-python</p>
+  <p><span data-zh>C2PA 内容凭证的 Python 工具，用于读取与写入来源声明（与主站内容溯源主题配套）。（官方仓库描述：Python binding for c2pa-rs library）</span><span data-en>Python tooling for C2PA content credentials to read and write provenance manifests. (Official repo description: Python binding for c2pa-rs library)</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/c2pa-python.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="www-project-top-10-for-large-language-model-applications" data-scene="safety-governance" data-lang="—" data-license="other" data-tier="niche" data-search="www-project-top-10-for-large-language-model-applications owasp llm 应用风险清单官方仓库，用于上线前对照常见风险与治理措施。（官方仓库描述：owasp top 10 for large language model apps (part of the genai security project)） python other 安全护栏、红队与合规">
+  <div class="repo-top"><span class="badge"><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span></span><span class="badge tier-niche"><span data-zh>特定场景</span><span data-en>Niche</span></span></div>
+  <h3 class="repo-name"><a href="../repos/www-project-top-10-for-large-language-model-applications.html">www-project-top-10-for-large-language-model-applications</a></h3>
+  <p class="repo-owner">OWASP / www-project-top-10-for-large-language-model-applications</p>
+  <p><span data-zh>OWASP LLM 应用风险清单官方仓库，用于上线前对照常见风险与治理措施。（官方仓库描述：OWASP Top 10 for Large Language Model Apps (Part of the GenAI Security Project)）</span><span data-en>Official OWASP Top 10 for LLM Applications repository for pre-launch risk checklists. (Official repo description: OWASP Top 10 for Large Language Model Apps (Part of the GenAI Security Project))</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>见仓库</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/www-project-top-10-for-large-language-model-applications.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="pyrit" data-scene="safety-governance" data-lang="—" data-license="permissive" data-tier="prod" data-search="pyrit 微软开源的风险识别与红队工具，用于自动化红队流程、攻击策略与风险评估。（官方仓库描述：open-source ai red teaming toolkit from microsoft. test generative ai systems with automated scans, adaptive multi-turn attacks, and a web ui.） python mit">
+  <div class="repo-top"><span class="badge"><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/pyrit.html">PyRIT</a></h3>
+  <p class="repo-owner">microsoft / PyRIT</p>
+  <p><span data-zh>微软开源的风险识别与红队工具，用于自动化红队流程、攻击策略与风险评估。（官方仓库描述：Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.）</span><span data-en>Microsoft open risk-identification and red-teaming toolkit for automated campaigns, attack strategies and risk assessment. (Official repo description: Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.)</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/pyrit.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="evals" data-scene="safety-governance" data-lang="—" data-license="other" data-tier="light" data-search="evals 开源评测框架与评测登记库，可用于对比模型行为、回归与安全相关评测集。（官方仓库描述：evals is a framework for evaluating llms and llm systems, and an open-source registry of benchmarks.） python other">
+  <div class="repo-top"><span class="badge"><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span></span><span class="badge tier-light"><span data-zh>轻量</span><span data-en>Lightweight</span></span></div>
+  <h3 class="repo-name"><a href="../repos/evals.html">evals</a></h3>
+  <p class="repo-owner">openai / evals</p>
+  <p><span data-zh>开源评测框架与评测登记库，可用于对比模型行为、回归与安全相关评测集。（官方仓库描述：Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.）</span><span data-en>Open evaluation framework and registry for comparing model behaviour, regressions and safety-related eval sets. (Official repo description: Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.)</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>见仓库</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/evals.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="helm" data-scene="safety-governance" data-lang="—" data-license="permissive" data-tier="prod" data-search="helm 斯坦福 crfm 的 holistic evaluation of language models 框架，按多维度（准确性、鲁棒性、公平性、偏见等）系统评测模型。（官方仓库描述：holistic evaluation of language models (helm) is an open source python framework created by the center for research on foundation models (crfm) at stanford.） python apache-2.0">
+  <div class="repo-top"><span class="badge"><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/helm.html">helm</a></h3>
+  <p class="repo-owner">stanford-crfm / helm</p>
+  <p><span data-zh>斯坦福 CRFM 的 Holistic Evaluation of Language Models 框架，按多维度（准确性、鲁棒性、公平性、偏见等）系统评测模型。（官方仓库描述：Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford.）</span><span data-en>Stanford CRFM Holistic Evaluation of Language Models framework evaluating accuracy, robustness, fairness, bias and more. (Official repo description: Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford.)</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/helm.html">看仓库卡 →</a>
 </article></div>
-<div class="section-head"><h2><span data-zh="">并排看</span><span data-en="">Side by side</span></h2><span class="sub"><span data-zh="">许可、语言、活跃度、适合 / 不适合</span><span data-en="">Licence, language, activity, fit / not fit</span></span></div>
-<div class="compare-wrap"><table class="compare-table"><thead><tr><th><span data-zh="">字段</span><span data-en="">Field</span></th><th><a href="../repos/guardrails.html">guardrails</a></th><th><a href="../repos/nemo-guardrails.html">Guardrails</a></th><th><a href="../repos/presidio.html">presidio</a></th><th><a href="../repos/garak.html">garak</a></th><th><a href="../repos/purplellama.html">PurpleLlama</a></th><th><a href="../repos/c2pa-python.html">c2pa-python</a></th><th><a href="../repos/www-project-top-10-for-large-language-model-applications.html">www-project-top-10-for-large-language-model-applications</a></th><th><a href="../repos/pyrit.html">PyRIT</a></th><th><a href="../repos/evals.html">evals</a></th><th><a href="../repos/helm.html">helm</a></th></tr></thead><tbody>
-<tr><td><span data-zh="">上手层</span><span data-en="">Starting tier</span></td><td><span data-zh="">轻量</span><span data-en="">Lightweight</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td><td><span data-zh="">轻量</span><span data-en="">Lightweight</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td><td><span data-zh="">轻量</span><span data-en="">Lightweight</span></td><td><span data-zh="">特定场景</span><span data-en="">Niche</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td><td><span data-zh="">轻量</span><span data-en="">Lightweight</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td></tr>
-<tr><td><span data-zh="">语言</span><span data-en="">Language</span></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td><span data-zh="">许可</span><span data-en="">Licence</span></td><td>Apache-2.0</td><td>见仓库</td><td>MIT</td><td>Apache-2.0</td><td>见仓库</td><td>Apache-2.0</td><td>见仓库</td><td>MIT</td><td>见仓库</td><td>Apache-2.0</td></tr>
+<div class="section-head"><h2><span data-zh>并排看</span><span data-en>Side by side</span></h2><span class="sub"><span data-zh>许可、语言、活跃度、适合 / 不适合</span><span data-en>Licence, language, activity, fit / not fit</span></span></div>
+<div class="compare-wrap"><table class="compare-table"><thead><tr><th><span data-zh>字段</span><span data-en>Field</span></th><th><a href="../repos/guardrails.html">guardrails</a></th><th><a href="../repos/nemo-guardrails.html">Guardrails</a></th><th><a href="../repos/presidio.html">presidio</a></th><th><a href="../repos/garak.html">garak</a></th><th><a href="../repos/purplellama.html">PurpleLlama</a></th><th><a href="../repos/c2pa-python.html">c2pa-python</a></th><th><a href="../repos/www-project-top-10-for-large-language-model-applications.html">www-project-top-10-for-large-language-model-applications</a></th><th><a href="../repos/pyrit.html">PyRIT</a></th><th><a href="../repos/evals.html">evals</a></th><th><a href="../repos/helm.html">helm</a></th></tr></thead><tbody>
+<tr><td><span data-zh>上手层</span><span data-en>Starting tier</span></td><td><span data-zh>轻量</span><span data-en>Lightweight</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td><td><span data-zh>轻量</span><span data-en>Lightweight</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td><td><span data-zh>轻量</span><span data-en>Lightweight</span></td><td><span data-zh>特定场景</span><span data-en>Niche</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td><td><span data-zh>轻量</span><span data-en>Lightweight</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td></tr>
+<tr><td><span data-zh>语言</span><span data-en>Language</span></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td><span data-zh>许可</span><span data-en>Licence</span></td><td>Apache-2.0</td><td>见仓库</td><td>MIT</td><td>Apache-2.0</td><td>见仓库</td><td>Apache-2.0</td><td>见仓库</td><td>MIT</td><td>见仓库</td><td>Apache-2.0</td></tr>
 <tr><td>Stars</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td><span data-zh="">最近推送</span><span data-en="">Last push</span></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td><span data-zh="">适合</span><span data-en="">Fit</span></td><td><span data-zh="">给 LLM 输入输出加结构化校验与护栏（PII、越权、格式、范围）的 Python 框架。</span><span data-en="">Python framework adding structured validators and guardrails (PII, scope, format) to LLM inputs and outputs.</span></td><td><span data-zh="">用可读的对话规则与 rails 约束 LLM 应用行为，支持输入、输出、检索与对话护栏。</span><span data-en="">Conversational rails that constrain LLM app behaviour across input, output, retrieval and dialogue.</span></td><td><span data-zh="">微软开源的 PII 识别与脱敏工具，覆盖文本与图像的隐私数据检测。</span><span data-en="">Microsoft open PII detection and de-identification for text and images.</span></td><td><span data-zh="">LLM 红队与漏洞扫描框架，把探针、攻击与检测器组织成可复现评测。</span><span data-en="">LLM red-teaming and vulnerability scanner organising probes, attacks and detectors into reproducible runs.</span></td><td><span data-zh="">Meta 开源的一组 LLM 安全项目（输入输出防护、越狱评测、代码与网络风险等）。</span><span data-en="">Meta open LLM safety projects covering input/output safeguards, jailbreak evals and code/cyber risks.</span></td><td><span data-zh="">C2PA 内容凭证的 Python 工具，用于读取与写入来源声明（与主站内容溯源主题配套）。</span><span data-en="">Python tooling for C2PA content credentials to read and write provenance manifests.</span></td><td><span data-zh="">OWASP LLM 应用风险清单官方仓库，用于上线前对照常见风险与治理措施。</span><span data-en="">Official OWASP Top 10 for LLM Applications repository for pre-launch risk checklists.</span></td><td><span data-zh="">微软开源的风险识别与红队工具，用于自动化红队流程、攻击策略与风险评估。</span><span data-en="">Microsoft open risk-identification and red-teaming toolkit for automated campaigns, attack strategies and risk assessment.</span></td><td><span data-zh="">开源评测框架与评测登记库，可用于对比模型行为、回归与安全相关评测集。</span><span data-en="">Open evaluation framework and registry for comparing model behaviour, regressions and safety-related eval sets.</span></td><td><span data-zh="">斯坦福 CRFM 的 Holistic Evaluation of Language Models 框架，按多维度（准确性、鲁棒性、公平性、偏见等）系统评测模型。</span><span data-en="">Stanford CRFM Holistic Evaluation of Language Models framework evaluating accuracy, robustness, fairness, bias and more.</span></td></tr>
-<tr><td><span data-zh="">不适合</span><span data-en="">Not for</span></td><td><span data-zh="">把护栏当成安全证明、不配合权限与审计的团队。</span><span data-en="">Teams treating guardrails as a safety proof without permissions or audit.</span></td><td><span data-zh="">需要极低延迟、连规则匹配都跑不起的嵌入式场景。</span><span data-en="">Latency-critical embedded use where even rule matching is too heavy.</span></td><td><span data-zh="">需要法律意义上匿名化认证、而不只是检测的合规场景需另行评估。</span><span data-en="">Formal anonymisation certification requires more than detection.</span></td><td><span data-zh="">把一次扫描结果当作“模型绝对安全”的结论。</span><span data-en="">Treating a single scan as proof that a model is safe.</span></td><td><span data-zh="">以为装上就万无一失，不读各子项目许可与范围的用户。</span><span data-en="">Users expecting a turnkey guarantee without reading each sub-project licence and scope.</span></td><td><span data-zh="">内容凭证只证明来源声明存在，不证明内容本身真实无误。</span><span data-en="">Provenance manifests prove declared origin, not that the content is true.</span></td><td><span data-zh="">把它当唯一合规依据；它是风险清单而不是法律标准。</span><span data-en="">Treating it as the only compliance basis; it is a risk list, not law.</span></td><td><span data-zh="">把红队自动化当合规替代品的团队。</span><span data-en="">Teams treating automated red-teaming as a compliance substitute.</span></td><td><span data-zh="">没有评测集设计、只看单一分数的团队。</span><span data-en="">Teams without eval design that only look at a single score.</span></td><td><span data-zh="">只想跑单任务小评测、不需要多维报告的项目。</span><span data-en="">Single-task micro-evals that do not need multi-axis reports.</span></td></tr>
+<tr><td><span data-zh>最近推送</span><span data-en>Last push</span></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td><span data-zh>适合</span><span data-en>Fit</span></td><td><span data-zh>给 LLM 输入输出加结构化校验与护栏（PII、越权、格式、范围）的 Python 框架。</span><span data-en>Python framework adding structured validators and guardrails (PII, scope, format) to LLM inputs and outputs.</span></td><td><span data-zh>用可读的对话规则与 rails 约束 LLM 应用行为，支持输入、输出、检索与对话护栏。</span><span data-en>Conversational rails that constrain LLM app behaviour across input, output, retrieval and dialogue.</span></td><td><span data-zh>微软开源的 PII 识别与脱敏工具，覆盖文本与图像的隐私数据检测。</span><span data-en>Microsoft open PII detection and de-identification for text and images.</span></td><td><span data-zh>LLM 红队与漏洞扫描框架，把探针、攻击与检测器组织成可复现评测。</span><span data-en>LLM red-teaming and vulnerability scanner organising probes, attacks and detectors into reproducible runs.</span></td><td><span data-zh>Meta 开源的一组 LLM 安全项目（输入输出防护、越狱评测、代码与网络风险等）。</span><span data-en>Meta open LLM safety projects covering input/output safeguards, jailbreak evals and code/cyber risks.</span></td><td><span data-zh>C2PA 内容凭证的 Python 工具，用于读取与写入来源声明（与主站内容溯源主题配套）。</span><span data-en>Python tooling for C2PA content credentials to read and write provenance manifests.</span></td><td><span data-zh>OWASP LLM 应用风险清单官方仓库，用于上线前对照常见风险与治理措施。</span><span data-en>Official OWASP Top 10 for LLM Applications repository for pre-launch risk checklists.</span></td><td><span data-zh>微软开源的风险识别与红队工具，用于自动化红队流程、攻击策略与风险评估。</span><span data-en>Microsoft open risk-identification and red-teaming toolkit for automated campaigns, attack strategies and risk assessment.</span></td><td><span data-zh>开源评测框架与评测登记库，可用于对比模型行为、回归与安全相关评测集。</span><span data-en>Open evaluation framework and registry for comparing model behaviour, regressions and safety-related eval sets.</span></td><td><span data-zh>斯坦福 CRFM 的 Holistic Evaluation of Language Models 框架，按多维度（准确性、鲁棒性、公平性、偏见等）系统评测模型。</span><span data-en>Stanford CRFM Holistic Evaluation of Language Models framework evaluating accuracy, robustness, fairness, bias and more.</span></td></tr>
+<tr><td><span data-zh>不适合</span><span data-en>Not for</span></td><td><span data-zh>把护栏当成安全证明、不配合权限与审计的团队。</span><span data-en>Teams treating guardrails as a safety proof without permissions or audit.</span></td><td><span data-zh>需要极低延迟、连规则匹配都跑不起的嵌入式场景。</span><span data-en>Latency-critical embedded use where even rule matching is too heavy.</span></td><td><span data-zh>需要法律意义上匿名化认证、而不只是检测的合规场景需另行评估。</span><span data-en>Formal anonymisation certification requires more than detection.</span></td><td><span data-zh>把一次扫描结果当作“模型绝对安全”的结论。</span><span data-en>Treating a single scan as proof that a model is safe.</span></td><td><span data-zh>以为装上就万无一失，不读各子项目许可与范围的用户。</span><span data-en>Users expecting a turnkey guarantee without reading each sub-project licence and scope.</span></td><td><span data-zh>内容凭证只证明来源声明存在，不证明内容本身真实无误。</span><span data-en>Provenance manifests prove declared origin, not that the content is true.</span></td><td><span data-zh>把它当唯一合规依据；它是风险清单而不是法律标准。</span><span data-en>Treating it as the only compliance basis; it is a risk list, not law.</span></td><td><span data-zh>把红队自动化当合规替代品的团队。</span><span data-en>Teams treating automated red-teaming as a compliance substitute.</span></td><td><span data-zh>没有评测集设计、只看单一分数的团队。</span><span data-en>Teams without eval design that only look at a single score.</span></td><td><span data-zh>只想跑单任务小评测、不需要多维报告的项目。</span><span data-en>Single-task micro-evals that do not need multi-axis reports.</span></td></tr>
 </tbody></table></div>
 </div>
-</main>
-<footer class="site-footer foot-single">
-<div class="container foot-line">
-<div class="foot-brand">
-<span class="foot-brand-main">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
-</span>
-<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
-</div>
-<nav aria-label="Footer site links" class="foot-sites">
-<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
-</nav>
-<nav aria-label="Legal and corrections" class="foot-legal">
-<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
-</nav>
-</div>
-</footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
-<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
-<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
-<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
-<a href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
-<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
-<a aria-current="page" href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
-<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
-<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
-<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
-<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
+  </main>
+  <footer class="site-footer foot-single">
+    <div class="container foot-line">
+      <div class="foot-brand">
+        <span class="foot-brand-main">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
+        </span>
+        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
+      </div>
+      <nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
+      </nav>
+      <nav class="foot-legal" aria-label="Legal and corrections">
+        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
+      </nav>
+    </div>
+  </footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
+    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
+    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
+    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
+    <a href="https://models.specul.com/"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
+    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
+    <a href="https://oss.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
+    <a href="https://hardware.specul.com/"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
+    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
+    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
+    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
 </nav>
 </body>
 </html>
