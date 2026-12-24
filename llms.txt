@@ -1,6 +1,6 @@
 # 开源 AI 工具库
 
-> 186 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
+> 188 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
 
 - [首页](https://oss.specul.com/)
 - [全部仓库](https://oss.specul.com/all.html)
@@ -207,3 +207,5 @@
 - [NOCA](https://oss.specul.com/repos/nvidia-noca.html) — NVIDIA Research 开源的计算机操作 Agent 框架：CLI + 运行时 + 桌面/浏览器/终端三类 target controller；Agent 跑在 OpenShell 沙箱，凭据留在 host，任务完成必须引用执行中记录到的观察证据。 许可 Apache-2.0。
 - [cross-app-local-ai](https://oss.specul.com/repos/cross-app-local-ai.html) — AWS Labs 开源的 macOS 原生跨应用本地 AI 工具：Option+Space 改写选中文本、Cmd+Shift+Z 听写、Cmd+Shift+X 朗读；文本、STT 与 TTS 默认全部在设备端，并带按应用记忆的写作偏好。 许可 MIT。
 - [SkillEvaluator](https://oss.specul.com/repos/nvidia-skillevaluator.html) — NVIDIA 开源的多层 AI agent skill / plugin 评测框架：质量门禁、安全扫描、harness 兼容性检查、语义重叠检测、合成评测集生成与真实 agent 行为评测，并附可复用的 CI 模板。 许可 Apache-2.0。
+- [SenseNova-Decision](https://oss.specul.com/repos/sensenova-decision.html) — 商汤开源的 4B 轻量全模态决策与定位模型：文本/图像/视频输入、256K 上下文、单步解码器侧架构；统一输出候选概率、True/False 概率、期望分数、边界框或视频事件起止时间，附 Python/C++ 推理与 Gradio/HTTP API。 许可 Apache-2.0。
+- [ZONOS3-Small](https://oss.specul.com/repos/zyphra-zonos3-small.html) — Zyphra 开源的 61B 总参 / 3.9B 激活 MoE 音频-语言模型：单一模型覆盖 TTS、ASR 与通用音频理解，支持 1–240 秒参考音频克隆、声音设计、多说话人、流式输出和 195 种语言翻译；仓库含推理引擎、OpenAI 兼容服务端、Python 库与 Web Studio。 许可 Apache-2.0。
