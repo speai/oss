@@ -1,153 +1,152 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>评测框架怎么选怎么用：指标、数据与可复现性 · 深读 — Specul</title>
-  <meta name="description" content="开源评测工具很多，但可信评测的关键在数据集、提示、追踪与环境固定，而不在工具名。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" />
-  <link rel="canonical" href="https://oss.specul.com/deep-reads/eval-harness-design.html" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="评测框架怎么选怎么用：指标、数据与可复现性 · 深读" />
-  <meta property="og:url" content="https://oss.specul.com/deep-reads/eval-harness-design.html" />
-  <meta property="og:title" content="评测框架怎么选怎么用：指标、数据与可复现性 · 深读 — Specul" />
-  <meta property="og:description" content="开源评测工具很多，但可信评测的关键在数据集、提示、追踪与环境固定，而不在工具名。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" />
-  <meta property="og:locale" content="zh_CN" />
-  <meta property="og:locale:alternate" content="en_US" />
-  <meta name="theme-color" content="#16121f" />
-  <link rel="icon" type="image/png" href="../assets/brand/dandelion-favicon-site.png" />
-  <link rel="apple-touch-icon" href="../assets/brand/dandelion-apple-touch-site.png" />
-  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-  <script defer src="../brand.js?v=b5b4ab3c7f9b"></script>
-  <link rel="stylesheet" href="../brand.css?v=b5b4ab3c7f9b" />
-  <link rel="stylesheet" href="../site.css?v=376d37211798" />
-  <link rel="alternate" hreflang="zh-CN" href="https://oss.specul.com/deep-reads/eval-harness-design.html" /><link rel="alternate" hreflang="en" href="https://oss.specul.com/en/deep-reads/eval-harness-design.html" /><link rel="alternate" hreflang="x-default" href="https://oss.specul.com/deep-reads/eval-harness-design.html" /><link rel="stylesheet" href="../hub.css?v=5d747705c301" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"评测框架怎么选怎么用：指标、数据与可复现性 · 深读 — Specul","description":"开源评测工具很多，但可信评测的关键在数据集、提示、追踪与环境固定，而不在工具名。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。","url":"https://oss.specul.com/deep-reads/eval-harness-design.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>评测框架怎么选怎么用：指标、数据与可复现性 · 深读 — Specul</title>
+<meta content="开源评测工具很多，但可信评测的关键在数据集、提示、追踪与环境固定，而不在工具名。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" name="description"/>
+<link href="https://oss.specul.com/deep-reads/eval-harness-design.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="评测框架怎么选怎么用：指标、数据与可复现性 · 深读" property="og:site_name"/>
+<meta content="https://oss.specul.com/deep-reads/eval-harness-design.html" property="og:url"/>
+<meta content="评测框架怎么选怎么用：指标、数据与可复现性 · 深读 — Specul" property="og:title"/>
+<meta content="开源评测工具很多，但可信评测的关键在数据集、提示、追踪与环境固定，而不在工具名。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="../brand.js?v=b5b4ab3c7f9b"></script>
+<link href="../brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
+<link href="../site.css?v=376d37211798" rel="stylesheet"/>
+<link href="../hub.css?v=5d747705c301" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"评测框架怎么选怎么用：指标、数据与可复现性 · 深读 — Specul","description":"开源评测工具很多，但可信评测的关键在数据集、提示、追踪与环境固定，而不在工具名。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。","url":"https://oss.specul.com/deep-reads/eval-harness-design.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<link href="../brand-compat.css?v=67b460933ebc" rel="stylesheet"/>
+<link href="https://oss.specul.com/deep-reads/eval-harness-design.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/deep-reads/eval-harness-design.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/deep-reads/eval-harness-design.html" hreflang="x-default" rel="alternate"/></head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
-  <header class="site-header">
-    <div class="container site-bar">
-      <a class="brand" href="https://specul.com/" title="投机取巧">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-text">
-          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
-          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-        </span>
-      </a>
-      <nav class="nav-links" aria-label="站点导航">
-        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
-        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
-        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
-        <a href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a>
-        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
-        <a href="https://oss.specul.com/" aria-current="page"><span data-zh>开源库</span><span data-en>OSS</span></a>
-        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
-        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
-        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
-        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
-      </nav>
-      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav aria-label="站点导航" class="nav-links">
+<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
+<a aria-current="page" href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
+<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
+<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-      <span class="nav-tools">
-        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
-        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
-        <a aria-label="Switch to English" class="icon-btn" href="/en/deep-reads/eval-harness-design.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
-      </span>
-      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/deep-reads/eval-harness-design.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
-        <i></i><i></i><i></i>
-      </button>
-    </div>
-  </header>
-  <div class="nav-scrim"></div>
-  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
-    <div class="nav-drawer-h">
-      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
-      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
-    </div>
-    <nav class="nav-drawer-list">
-      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://models.specul.com/"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://oss.specul.com/" aria-current="page"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
-    </nav>
-    <div class="nav-drawer-foot">
-      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
-    </div>
-  </aside>
-  <main id="main">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
 <div class="hub-page">
 <header class="hub-hero">
-  <p class="hub-eyebrow"><span data-zh>出版级深读 · 开源库 · 评测框架</span><span data-en>Deep read · OSS · evaluation harnesses</span></p>
-  <h1 class="hub-title"><span data-zh>评测框架怎么选怎么用：指标、数据与可复现性</span><span data-en>Choosing and using evaluation harnesses: metrics, data and reproducibility</span></h1>
-  <p class="hub-lede"><span data-zh>开源评测工具很多，但可信评测的关键在数据集、提示、追踪与环境固定，而不在工具名。</span><span data-en>Many open evaluation tools exist, but trustworthy evaluation depends on fixed data, prompts, tracing and environments—not tool names.</span></p>
-  <p class="hub-meta"><span data-zh>适合谁：需要评估 RAG、Agent 或模型输出的工程团队、想建立内部回归机制的负责人；读完能做：能搭一个最小可用的评测流水线，包含测试集、指标、追踪与人工复核入口。；预计 14 分钟。最后核验：2026-12-19。</span><span data-en>Best for: Teams evaluating RAG, agents or model outputs, Leads building internal regression; after reading you can: Build a minimal evaluation pipeline with test set, metrics, tracing and human review.; about 14 minutes. Last checked: 2026-12-19.</span></p>
+<p class="hub-eyebrow"><span data-zh="">出版级深读 · 开源库 · 评测框架</span><span data-en="">Deep read · OSS · evaluation harnesses</span></p>
+<h1 class="hub-title"><span data-zh="">评测框架怎么选怎么用：指标、数据与可复现性</span><span data-en="">Choosing and using evaluation harnesses: metrics, data and reproducibility</span></h1>
+<p class="hub-lede"><span data-zh="">开源评测工具很多，但可信评测的关键在数据集、提示、追踪与环境固定，而不在工具名。</span><span data-en="">Many open evaluation tools exist, but trustworthy evaluation depends on fixed data, prompts, tracing and environments—not tool names.</span></p>
+<p class="hub-meta"><span data-zh="">适合谁：需要评估 RAG、Agent 或模型输出的工程团队、想建立内部回归机制的负责人；读完能做：能搭一个最小可用的评测流水线，包含测试集、指标、追踪与人工复核入口。；预计 14 分钟。最后核验：2026-12-19。</span><span data-en="">Best for: Teams evaluating RAG, agents or model outputs, Leads building internal regression; after reading you can: Build a minimal evaluation pipeline with test set, metrics, tracing and human review.; about 14 minutes. Last checked: 2026-12-19.</span></p>
 </header>
-<nav class="hub-toc" aria-label="On this page"><a href="#answer"><span data-zh>五分钟结论</span><span data-en>Five-minute answer</span></a><a href="#s1"><span data-zh>先有评测集，再有评测工具</span><span data-en>Test set first, tooling second</span></a><a href="#s2"><span data-zh>常见评测框架的分工</span><span data-en>What common evaluation frameworks do</span></a><a href="#s3"><span data-zh>LLM 作为裁判：好用但要知道偏差</span><span data-en>LLM-as-judge: useful but biased</span></a><a href="#s4"><span data-zh>可复现性：让两次评测结果可以比较</span><span data-en>Reproducibility: making two runs comparable</span></a><a href="#s5"><span data-zh>一套最小可用的评测流水线</span><span data-en>A minimal viable evaluation pipeline</span></a><a href="#fail"><span data-zh>失败边界</span><span data-en>Failure boundaries</span></a><a href="#next"><span data-zh>下一步</span><span data-en>Next steps</span></a><a href="#sources"><span data-zh>来源</span><span data-en>Sources</span></a></nav>
-<section class="hub-answer" id="answer"><h2><span data-zh>五分钟结论</span><span data-en>Five-minute answer</span></h2><ul><li><span data-zh>评测的第一步是写测试集，而不是选工具。</span><span data-en>Step one is writing a test set, not choosing a tool.</span></li><li><span data-zh>LLM 作为裁判好用但会偏：要抽样人工复核并与规则指标混用。</span><span data-en>LLM-as-judge is convenient but biased; sample human review and mix rule metrics.</span></li><li><span data-zh>固定模型版本、提示、参数与数据集，才能做可比较的回归。</span><span data-en>Pin model versions, prompts, parameters and data for comparable regression.</span></li><li><span data-zh>评测集要含失败、边界、越权与“无答案”样例。</span><span data-en>Include failures, edges, privilege and unanswerable cases.</span></li></ul></section>
-<section class="hub-section" id="s1"><h2 class="hub-h2"><span data-zh>先有评测集，再有评测工具</span><span data-en>Test set first, tooling second</span></h2><p class="lede"><span data-zh>评测工具只负责跑数据、算指标、出报告；真正决定评测价值的是测试集是否代表你的真实任务。一个 30–50 条、覆盖常见/边界/失败/无答案的测试集，比一万条随机问题更有用。</span><span data-en>Tools run data, compute metrics and report; the test set’s representativeness decides value. Thirty to fifty cases covering common, edge, failure and unanswerable questions beat ten thousand random ones.</span></p><p class="lede"><span data-zh>测试集要标注期望结果或判定标准。开放答案难以完全自动判分，可结合要点清单、引用核对、格式校验与人工抽评。测试集本身也要版本管理，不能测完就改。</span><span data-en>Label expected outcomes or criteria. Open answers need rubric items, citation checks, format checks and human sampling. Version the test set and avoid editing it mid-run.</span></p></section><section class="hub-section" id="s2"><h2 class="hub-h2"><span data-zh>常见评测框架的分工</span><span data-en>What common evaluation frameworks do</span></h2><p class="lede"><span data-zh>开源生态里大致有几类工具：面向 RAG 的指标库（如 Ragas，提供检索命中、上下文相关、忠实度等指标）；面向 Agent 的轨迹与工具调用评估（如 τ-bench 类任务框架）；通用追踪平台（记录每次调用、提示与输出，如 Langfuse、Phoenix 等）；以及基准测试集本身（如 HELM、LMArena 的公开题）。它们解决不同问题，常需组合使用。</span><span data-en>Open tools fall into categories: RAG metric libraries (Ragas: hit rate, context relevance, faithfulness); agent trajectory evaluation (τ-bench-style tasks); tracing platforms (Langfuse, Phoenix) logging calls, prompts and outputs; and public benchmarks (HELM). They solve different problems and combine.</span></p><p class="lede"><span data-zh>选型时看三点：是否方便接入你自己的模型与数据、是否输出可读的失败明细、是否能融入 CI（命令行运行、结果可比较）。商业平台的追踪功能往往更完善，但也要核对数据出境与留存。</span><span data-en>Choose by easy integration with your models and data, readable failure details and CI friendliness (CLI, comparable results). Commercial tracing is richer but check data transfer and retention.</span></p></section><section class="hub-section" id="s3"><h2 class="hub-h2"><span data-zh>LLM 作为裁判：好用但要知道偏差</span><span data-en>LLM-as-judge: useful but biased</span></h2><p class="lede"><span data-zh>让强模型按评分标准给输出打分，能大幅降低评测成本，尤其适合开放性回答。但它有已知偏差：偏好长回答、偏好与自身风格相近的文本、对提示措辞敏感、同一输入多次评分可能不一致。</span><span data-en>Using a strong model to grade outputs cuts evaluation cost, especially for open answers. It has known biases: favouring longer answers, its own style, prompt wording, and inconsistent scores across runs.</span></p><p class="lede"><span data-zh>实践中应：写好明确评分标准与示例（rubric）；让裁判只看需要判断的内容；对同一批数据换一个裁判模型交叉检查；并定期抽样 20–30 条由人工盲评校准。把裁判分数当趋势参考，不要当绝对真理。</span><span data-en>Use explicit rubrics and examples, show judges only what matters, cross-check with a second judge model and calibrate with 20–30 blinded human reviews. Treat scores as trends, not truth.</span></p></section><section class="hub-section" id="s4"><h2 class="hub-h2"><span data-zh>可复现性：让两次评测结果可以比较</span><span data-en>Reproducibility: making two runs comparable</span></h2><p class="lede"><span data-zh>可复现要求固定：被测模型精确版本、系统提示与模板、解码参数、检索语料与索引版本、评测数据集版本、评测脚本版本、运行日期。任何一项变化，都应该作为新的实验记录，并与基线对比。</span><span data-en>Reproducibility requires pinned model version, system prompts, decoding parameters, retrieval corpus and index versions, dataset version, script version and date. Any change becomes a new run compared with baseline.</span></p><p class="lede"><span data-zh>生成随机性也要控制：低温度、固定种子（若支持）、对多次运行取均值与方差。对于 Agent 类多步任务，还应记录完整轨迹，便于分析是哪一步失败，而不是只看最终结果。</span><span data-en>Control randomness: low temperature, fixed seeds where supported, mean and variance across runs. For agents also record full traces to see which step failed.</span></p></section><section class="hub-section" id="s5"><h2 class="hub-h2"><span data-zh>一套最小可用的评测流水线</span><span data-en>A minimal viable evaluation pipeline</span></h2><p class="lede"><span data-zh>第一步，建测试集（JSONL 或表格），每条包含输入、期望、类型标签与风险等级。第二步，写运行脚本，调用被测系统并保存完整输出与轨迹。第三步，规则指标（格式、必含要点、引用是否存在）与裁判评分并行。第四步，生成对比报告：通过率、按类型切片、失败明细与与上版差异。第五步，将核心子集放进 CI，每次提示或模型变更都自动跑。</span><span data-en>First build a test set with input, expected outcome, type and risk level. Second script runs calling the system and saving outputs and traces. Third run rule metrics (format, required points, citation existence) alongside judge scores. Fourth produce a report: pass rate, slices by type, failure details, diffs from last run. Fifth put a core subset in CI on every prompt or model change.</span></p><p class="lede"><span data-zh>最后留人工复核入口：失败样例与随机通过样例都应定期由人看，既校准自动指标，也发现测试集没覆盖的新问题。评测不是一次性项目，而是随业务持续更新的资产。</span><span data-en>Keep human review for failures and sampled passes to calibrate metrics and discover uncovered issues. Evaluation is a continuously updated asset.</span></p></section>
-
-<section class="hub-section" id="fail"><h2 class="hub-h2"><span data-zh>失败边界与常见误读</span><span data-en>Failure boundaries and misreadings</span></h2><section class="hub-checklist"><h2><span data-zh>这些情况会失效</span><span data-en>Where this breaks</span></h2><ul><li><span data-zh>只看总平均分，没发现某类问题全挂。</span><span data-en>Watching overall averages while one category always fails.</span></li><li><span data-zh>裁判模型同时是被测模型，自己给自己打高分。</span><span data-en>Using the system under test as its own judge.</span></li><li><span data-zh>测试集和提示一起调优，过拟合后线上原形毕露。</span><span data-en>Tuning prompts on the test set and overfitting.</span></li><li><span data-zh>评测不记录模型与索引版本，结果无法复现。</span><span data-en>No version records, so results cannot be reproduced.</span></li></ul></section></section>
-<aside class="hub-boundary"><h2><span data-zh>边界与不适用</span><span data-en>Boundaries and non-goals</span></h2><p><span data-zh>本页不评价各评测平台优劣，也不提供任何模型分数；开源项目的指标定义与许可以官方文档为准。</span><span data-en>No platform ratings or model scores; metric definitions and licences follow official docs.</span></p></aside>
-<section class="hub-section" id="next"><h2 class="hub-h2"><span data-zh>下一步</span><span data-en>Next steps</span></h2><div class="hub-cards"><a class="hub-card" href="https://oss.specul.com/deep-reads/eval-harness-design.html"><b><span data-zh>评测框架怎么选怎么用：指标、数据与可复现性</span><span data-en>Choosing and using evaluation harnesses: metrics, data and reproducibility</span></b><span><span data-zh>开源库 · 评测工具只负责跑数据、算指标、出报告；真正决定评测价值的是测试集是否代表你的真实任务。一个 30–50 条、覆…</span><span data-en>OSS · Tools run data, compute metrics and report; the test set’s representa…</span></span></a><a class="hub-card" href="https://oss.specul.com/en/deep-reads/eval-harness-design.html"><b><span data-zh>评测框架怎么选怎么用：指标、数据与可复现性</span><span data-en>Choosing and using evaluation harnesses: metrics, data and reproducibility</span></b><span><span data-zh>开源库 · 评测工具只负责跑数据、算指标、出报告；真正决定评测价值的是测试集是否代表你的真实任务。一个 30–50 条、覆…</span><span data-en>OSS · Tools run data, compute metrics and report; the test set’s representa…</span></span></a><a class="hub-card" href="https://learn.specul.com/course/evaluation-and-regression/"><b><span data-zh>评测与回归：让效果可度量</span><span data-en>Evaluation and regression: making effectiveness measurable</span></b><span><span data-zh>学 AI · 让效果可度量。这一课讲评测与回归：固定题集（版本对比可量化）、回归测试（改动后跑基线、通过率下降拦下）、三种判…</span><span data-en>Learn · Making effectiveness measurable. This lesson covers evaluation and re…</span></span></a><a class="hub-card" href="https://oss.specul.com/scenes/eval-observability.html"><b><span data-zh>评测与可观测</span><span data-en>Evaluation &amp; Observability</span></b><span><span data-zh>开源库 · 上线前要能测，上线后要能看。评测管“答得对不对”，可观测管“为什么慢、为什么贵、哪一步失败”。</span><span data-en>OSS · Measure quality and trace failures: choose tools that record prompts,…</span></span></a><a class="hub-card" href="https://specul.com/domain-eval.html"><b><span data-zh>评测：这个分数到底能说明什么</span><span data-en>Evaluation: what does this score actually tell you?</span></b><span><span data-zh>主站 · 领域深度 · 评测</span><span data-en>Home · Field guide · Evaluation</span></span></a><a class="hub-card" href="https://specul.com/topic-eval.html"><b><span data-zh>评测模型与智能体，按顺序找资料</span><span data-en>Evaluate models and agents: resources in order</span></b><span><span data-zh>主站 · 主题路线</span><span data-en>Home · Topic route</span></span></a></div></section>
-<section class="hub-section hub-related"><h2 class="hub-h2"><span data-zh>同主题延伸</span><span data-en>Related reading</span></h2><div class="hub-cards"><a class="hub-card" href="https://oss.specul.com/deep-reads/eval-harness-design.html"><b><span data-zh>评测框架怎么选怎么用：指标、数据与可复现性</span><span data-en>Choosing and using evaluation harnesses: metrics, data and reproducibility</span></b><span><span data-zh>开源库 · 评测工具只负责跑数据、算指标、出报告；真正决定评测价值的是测试集是否代表你的真实任务。一个 30–50 条、覆…</span><span data-en>OSS · Tools run data, compute metrics and report; the test set’s representa…</span></span></a><a class="hub-card" href="https://oss.specul.com/en/deep-reads/eval-harness-design.html"><b><span data-zh>评测框架怎么选怎么用：指标、数据与可复现性</span><span data-en>Choosing and using evaluation harnesses: metrics, data and reproducibility</span></b><span><span data-zh>开源库 · 评测工具只负责跑数据、算指标、出报告；真正决定评测价值的是测试集是否代表你的真实任务。一个 30–50 条、覆…</span><span data-en>OSS · Tools run data, compute metrics and report; the test set’s representa…</span></span></a><a class="hub-card" href="https://learn.specul.com/course/evaluation-and-regression/"><b><span data-zh>评测与回归：让效果可度量</span><span data-en>Evaluation and regression: making effectiveness measurable</span></b><span><span data-zh>学 AI · 让效果可度量。这一课讲评测与回归：固定题集（版本对比可量化）、回归测试（改动后跑基线、通过率下降拦下）、三种判…</span><span data-en>Learn · Making effectiveness measurable. This lesson covers evaluation and re…</span></span></a><a class="hub-card" href="https://oss.specul.com/scenes/eval-observability.html"><b><span data-zh>评测与可观测</span><span data-en>Evaluation &amp; Observability</span></b><span><span data-zh>开源库 · 上线前要能测，上线后要能看。评测管“答得对不对”，可观测管“为什么慢、为什么贵、哪一步失败”。</span><span data-en>OSS · Measure quality and trace failures: choose tools that record prompts,…</span></span></a><a class="hub-card" href="https://specul.com/domain-eval.html"><b><span data-zh>评测：这个分数到底能说明什么</span><span data-en>Evaluation: what does this score actually tell you?</span></b><span><span data-zh>主站 · 领域深度 · 评测</span><span data-en>Home · Field guide · Evaluation</span></span></a><a class="hub-card" href="https://specul.com/topic-eval.html"><b><span data-zh>评测模型与智能体，按顺序找资料</span><span data-en>Evaluate models and agents: resources in order</span></b><span><span data-zh>主站 · 主题路线</span><span data-en>Home · Topic route</span></span></a></div></section>
-<section class="hub-section" id="more"><h2 class="hub-h2"><span data-zh>本站更多深读</span><span data-en>More deep reads on this site</span></h2><div class="hub-cards"><a class="hub-card" href="index.html"><b><span data-zh>本站全部出版级深读</span><span data-en>All deep reads on this site</span></b><span><span data-zh>按主题查看本站所有深读长文</span><span data-en>Browse every deep read on this site by topic</span></span></a><a class="hub-card" href="rag-stack-components.html"><b><span data-zh>开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼</span><span data-en>An open-source RAG stack map: options per layer and how to combine them</span></b><span><span data-zh>深读 · 约 14 分钟</span><span data-en>Deep read · about 14 minutes</span></span></a></div></section>
-<section class="hub-sources" id="sources" aria-label="Sources"><h2><span data-zh>来源与核验</span><span data-en>Sources and verification</span></h2><p class="hub-meta"><span data-zh>来源等级：A/B（官方/论文一手优先）；最后核验：2026-12-19。外部页面内容可能更新，关键结论请回原文核对。</span><span data-en>Source grade: A/B (official/primary first); last checked: 2026-12-19. External pages may change; verify key claims at the original source.</span></p><ul><li><a href="https://docs.ragas.io/" rel="noopener" target="_blank">Ragas 文档</a></li><li><a href="https://arxiv.org/abs/2211.09110" rel="noopener" target="_blank">HELM 论文</a></li><li><a href="https://arxiv.org/abs/2406.12045" rel="noopener" target="_blank">τ-bench 论文</a></li><li><a href="https://arxiv.org/abs/2306.05685" rel="noopener" target="_blank">Judging LLM-as-a-Judge（MT-Bench）论文</a></li></ul></section>
+<nav aria-label="On this page" class="hub-toc"><a href="#answer"><span data-zh="">五分钟结论</span><span data-en="">Five-minute answer</span></a><a href="#s1"><span data-zh="">先有评测集，再有评测工具</span><span data-en="">Test set first, tooling second</span></a><a href="#s2"><span data-zh="">常见评测框架的分工</span><span data-en="">What common evaluation frameworks do</span></a><a href="#s3"><span data-zh="">LLM 作为裁判：好用但要知道偏差</span><span data-en="">LLM-as-judge: useful but biased</span></a><a href="#s4"><span data-zh="">可复现性：让两次评测结果可以比较</span><span data-en="">Reproducibility: making two runs comparable</span></a><a href="#s5"><span data-zh="">一套最小可用的评测流水线</span><span data-en="">A minimal viable evaluation pipeline</span></a><a href="#fail"><span data-zh="">失败边界</span><span data-en="">Failure boundaries</span></a><a href="#next"><span data-zh="">下一步</span><span data-en="">Next steps</span></a><a href="#sources"><span data-zh="">来源</span><span data-en="">Sources</span></a></nav>
+<section class="hub-answer" id="answer"><h2><span data-zh="">五分钟结论</span><span data-en="">Five-minute answer</span></h2><ul><li><span data-zh="">评测的第一步是写测试集，而不是选工具。</span><span data-en="">Step one is writing a test set, not choosing a tool.</span></li><li><span data-zh="">LLM 作为裁判好用但会偏：要抽样人工复核并与规则指标混用。</span><span data-en="">LLM-as-judge is convenient but biased; sample human review and mix rule metrics.</span></li><li><span data-zh="">固定模型版本、提示、参数与数据集，才能做可比较的回归。</span><span data-en="">Pin model versions, prompts, parameters and data for comparable regression.</span></li><li><span data-zh="">评测集要含失败、边界、越权与“无答案”样例。</span><span data-en="">Include failures, edges, privilege and unanswerable cases.</span></li></ul></section>
+<section class="hub-section" id="s1"><h2 class="hub-h2"><span data-zh="">先有评测集，再有评测工具</span><span data-en="">Test set first, tooling second</span></h2><p class="lede"><span data-zh="">评测工具只负责跑数据、算指标、出报告；真正决定评测价值的是测试集是否代表你的真实任务。一个 30–50 条、覆盖常见/边界/失败/无答案的测试集，比一万条随机问题更有用。</span><span data-en="">Tools run data, compute metrics and report; the test set’s representativeness decides value. Thirty to fifty cases covering common, edge, failure and unanswerable questions beat ten thousand random ones.</span></p><p class="lede"><span data-zh="">测试集要标注期望结果或判定标准。开放答案难以完全自动判分，可结合要点清单、引用核对、格式校验与人工抽评。测试集本身也要版本管理，不能测完就改。</span><span data-en="">Label expected outcomes or criteria. Open answers need rubric items, citation checks, format checks and human sampling. Version the test set and avoid editing it mid-run.</span></p></section><section class="hub-section" id="s2"><h2 class="hub-h2"><span data-zh="">常见评测框架的分工</span><span data-en="">What common evaluation frameworks do</span></h2><p class="lede"><span data-zh="">开源生态里大致有几类工具：面向 RAG 的指标库（如 Ragas，提供检索命中、上下文相关、忠实度等指标）；面向 Agent 的轨迹与工具调用评估（如 τ-bench 类任务框架）；通用追踪平台（记录每次调用、提示与输出，如 Langfuse、Phoenix 等）；以及基准测试集本身（如 HELM、LMArena 的公开题）。它们解决不同问题，常需组合使用。</span><span data-en="">Open tools fall into categories: RAG metric libraries (Ragas: hit rate, context relevance, faithfulness); agent trajectory evaluation (τ-bench-style tasks); tracing platforms (Langfuse, Phoenix) logging calls, prompts and outputs; and public benchmarks (HELM). They solve different problems and combine.</span></p><p class="lede"><span data-zh="">选型时看三点：是否方便接入你自己的模型与数据、是否输出可读的失败明细、是否能融入 CI（命令行运行、结果可比较）。商业平台的追踪功能往往更完善，但也要核对数据出境与留存。</span><span data-en="">Choose by easy integration with your models and data, readable failure details and CI friendliness (CLI, comparable results). Commercial tracing is richer but check data transfer and retention.</span></p></section><section class="hub-section" id="s3"><h2 class="hub-h2"><span data-zh="">LLM 作为裁判：好用但要知道偏差</span><span data-en="">LLM-as-judge: useful but biased</span></h2><p class="lede"><span data-zh="">让强模型按评分标准给输出打分，能大幅降低评测成本，尤其适合开放性回答。但它有已知偏差：偏好长回答、偏好与自身风格相近的文本、对提示措辞敏感、同一输入多次评分可能不一致。</span><span data-en="">Using a strong model to grade outputs cuts evaluation cost, especially for open answers. It has known biases: favouring longer answers, its own style, prompt wording, and inconsistent scores across runs.</span></p><p class="lede"><span data-zh="">实践中应：写好明确评分标准与示例（rubric）；让裁判只看需要判断的内容；对同一批数据换一个裁判模型交叉检查；并定期抽样 20–30 条由人工盲评校准。把裁判分数当趋势参考，不要当绝对真理。</span><span data-en="">Use explicit rubrics and examples, show judges only what matters, cross-check with a second judge model and calibrate with 20–30 blinded human reviews. Treat scores as trends, not truth.</span></p></section><section class="hub-section" id="s4"><h2 class="hub-h2"><span data-zh="">可复现性：让两次评测结果可以比较</span><span data-en="">Reproducibility: making two runs comparable</span></h2><p class="lede"><span data-zh="">可复现要求固定：被测模型精确版本、系统提示与模板、解码参数、检索语料与索引版本、评测数据集版本、评测脚本版本、运行日期。任何一项变化，都应该作为新的实验记录，并与基线对比。</span><span data-en="">Reproducibility requires pinned model version, system prompts, decoding parameters, retrieval corpus and index versions, dataset version, script version and date. Any change becomes a new run compared with baseline.</span></p><p class="lede"><span data-zh="">生成随机性也要控制：低温度、固定种子（若支持）、对多次运行取均值与方差。对于 Agent 类多步任务，还应记录完整轨迹，便于分析是哪一步失败，而不是只看最终结果。</span><span data-en="">Control randomness: low temperature, fixed seeds where supported, mean and variance across runs. For agents also record full traces to see which step failed.</span></p></section><section class="hub-section" id="s5"><h2 class="hub-h2"><span data-zh="">一套最小可用的评测流水线</span><span data-en="">A minimal viable evaluation pipeline</span></h2><p class="lede"><span data-zh="">第一步，建测试集（JSONL 或表格），每条包含输入、期望、类型标签与风险等级。第二步，写运行脚本，调用被测系统并保存完整输出与轨迹。第三步，规则指标（格式、必含要点、引用是否存在）与裁判评分并行。第四步，生成对比报告：通过率、按类型切片、失败明细与与上版差异。第五步，将核心子集放进 CI，每次提示或模型变更都自动跑。</span><span data-en="">First build a test set with input, expected outcome, type and risk level. Second script runs calling the system and saving outputs and traces. Third run rule metrics (format, required points, citation existence) alongside judge scores. Fourth produce a report: pass rate, slices by type, failure details, diffs from last run. Fifth put a core subset in CI on every prompt or model change.</span></p><p class="lede"><span data-zh="">最后留人工复核入口：失败样例与随机通过样例都应定期由人看，既校准自动指标，也发现测试集没覆盖的新问题。评测不是一次性项目，而是随业务持续更新的资产。</span><span data-en="">Keep human review for failures and sampled passes to calibrate metrics and discover uncovered issues. Evaluation is a continuously updated asset.</span></p></section>
+<section class="hub-section" id="fail"><h2 class="hub-h2"><span data-zh="">失败边界与常见误读</span><span data-en="">Failure boundaries and misreadings</span></h2><section class="hub-checklist"><h2><span data-zh="">这些情况会失效</span><span data-en="">Where this breaks</span></h2><ul><li><span data-zh="">只看总平均分，没发现某类问题全挂。</span><span data-en="">Watching overall averages while one category always fails.</span></li><li><span data-zh="">裁判模型同时是被测模型，自己给自己打高分。</span><span data-en="">Using the system under test as its own judge.</span></li><li><span data-zh="">测试集和提示一起调优，过拟合后线上原形毕露。</span><span data-en="">Tuning prompts on the test set and overfitting.</span></li><li><span data-zh="">评测不记录模型与索引版本，结果无法复现。</span><span data-en="">No version records, so results cannot be reproduced.</span></li></ul></section></section>
+<aside class="hub-boundary"><h2><span data-zh="">边界与不适用</span><span data-en="">Boundaries and non-goals</span></h2><p><span data-zh="">本页不评价各评测平台优劣，也不提供任何模型分数；开源项目的指标定义与许可以官方文档为准。</span><span data-en="">No platform ratings or model scores; metric definitions and licences follow official docs.</span></p></aside>
+<section class="hub-section" id="next"><h2 class="hub-h2"><span data-zh="">下一步</span><span data-en="">Next steps</span></h2><div class="hub-cards"><a class="hub-card" href="https://oss.specul.com/deep-reads/eval-harness-design.html"><b><span data-zh="">评测框架怎么选怎么用：指标、数据与可复现性</span><span data-en="">Choosing and using evaluation harnesses: metrics, data and reproducibility</span></b><span><span data-zh="">开源库 · 评测工具只负责跑数据、算指标、出报告；真正决定评测价值的是测试集是否代表你的真实任务。一个 30–50 条、覆…</span><span data-en="">OSS · Tools run data, compute metrics and report; the test set’s representa…</span></span></a><a class="hub-card" href="https://oss.specul.com/en/deep-reads/eval-harness-design.html"><b><span data-zh="">评测框架怎么选怎么用：指标、数据与可复现性</span><span data-en="">Choosing and using evaluation harnesses: metrics, data and reproducibility</span></b><span><span data-zh="">开源库 · 评测工具只负责跑数据、算指标、出报告；真正决定评测价值的是测试集是否代表你的真实任务。一个 30–50 条、覆…</span><span data-en="">OSS · Tools run data, compute metrics and report; the test set’s representa…</span></span></a><a class="hub-card" href="https://learn.specul.com/course/evaluation-and-regression/"><b><span data-zh="">评测与回归：让效果可度量</span><span data-en="">Evaluation and regression: making effectiveness measurable</span></b><span><span data-zh="">学 AI · 让效果可度量。这一课讲评测与回归：固定题集（版本对比可量化）、回归测试（改动后跑基线、通过率下降拦下）、三种判…</span><span data-en="">Learn · Making effectiveness measurable. This lesson covers evaluation and re…</span></span></a><a class="hub-card" href="https://oss.specul.com/scenes/eval-observability.html"><b><span data-zh="">评测与可观测</span><span data-en="">Evaluation &amp; Observability</span></b><span><span data-zh="">开源库 · 上线前要能测，上线后要能看。评测管“答得对不对”，可观测管“为什么慢、为什么贵、哪一步失败”。</span><span data-en="">OSS · Measure quality and trace failures: choose tools that record prompts,…</span></span></a><a class="hub-card" href="https://specul.com/domain-eval.html"><b><span data-zh="">评测：这个分数到底能说明什么</span><span data-en="">Evaluation: what does this score actually tell you?</span></b><span><span data-zh="">主站 · 领域深度 · 评测</span><span data-en="">Home · Field guide · Evaluation</span></span></a><a class="hub-card" href="https://specul.com/topic-eval.html"><b><span data-zh="">评测模型与智能体，按顺序找资料</span><span data-en="">Evaluate models and agents: resources in order</span></b><span><span data-zh="">主站 · 主题路线</span><span data-en="">Home · Topic route</span></span></a></div></section>
+<section class="hub-section hub-related"><h2 class="hub-h2"><span data-zh="">同主题延伸</span><span data-en="">Related reading</span></h2><div class="hub-cards"><a class="hub-card" href="https://oss.specul.com/deep-reads/eval-harness-design.html"><b><span data-zh="">评测框架怎么选怎么用：指标、数据与可复现性</span><span data-en="">Choosing and using evaluation harnesses: metrics, data and reproducibility</span></b><span><span data-zh="">开源库 · 评测工具只负责跑数据、算指标、出报告；真正决定评测价值的是测试集是否代表你的真实任务。一个 30–50 条、覆…</span><span data-en="">OSS · Tools run data, compute metrics and report; the test set’s representa…</span></span></a><a class="hub-card" href="https://oss.specul.com/en/deep-reads/eval-harness-design.html"><b><span data-zh="">评测框架怎么选怎么用：指标、数据与可复现性</span><span data-en="">Choosing and using evaluation harnesses: metrics, data and reproducibility</span></b><span><span data-zh="">开源库 · 评测工具只负责跑数据、算指标、出报告；真正决定评测价值的是测试集是否代表你的真实任务。一个 30–50 条、覆…</span><span data-en="">OSS · Tools run data, compute metrics and report; the test set’s representa…</span></span></a><a class="hub-card" href="https://learn.specul.com/course/evaluation-and-regression/"><b><span data-zh="">评测与回归：让效果可度量</span><span data-en="">Evaluation and regression: making effectiveness measurable</span></b><span><span data-zh="">学 AI · 让效果可度量。这一课讲评测与回归：固定题集（版本对比可量化）、回归测试（改动后跑基线、通过率下降拦下）、三种判…</span><span data-en="">Learn · Making effectiveness measurable. This lesson covers evaluation and re…</span></span></a><a class="hub-card" href="https://oss.specul.com/scenes/eval-observability.html"><b><span data-zh="">评测与可观测</span><span data-en="">Evaluation &amp; Observability</span></b><span><span data-zh="">开源库 · 上线前要能测，上线后要能看。评测管“答得对不对”，可观测管“为什么慢、为什么贵、哪一步失败”。</span><span data-en="">OSS · Measure quality and trace failures: choose tools that record prompts,…</span></span></a><a class="hub-card" href="https://specul.com/domain-eval.html"><b><span data-zh="">评测：这个分数到底能说明什么</span><span data-en="">Evaluation: what does this score actually tell you?</span></b><span><span data-zh="">主站 · 领域深度 · 评测</span><span data-en="">Home · Field guide · Evaluation</span></span></a><a class="hub-card" href="https://specul.com/topic-eval.html"><b><span data-zh="">评测模型与智能体，按顺序找资料</span><span data-en="">Evaluate models and agents: resources in order</span></b><span><span data-zh="">主站 · 主题路线</span><span data-en="">Home · Topic route</span></span></a></div></section>
+<section class="hub-section" id="more"><h2 class="hub-h2"><span data-zh="">本站更多深读</span><span data-en="">More deep reads on this site</span></h2><div class="hub-cards"><a class="hub-card" href="index.html"><b><span data-zh="">本站全部出版级深读</span><span data-en="">All deep reads on this site</span></b><span><span data-zh="">按主题查看本站所有深读长文</span><span data-en="">Browse every deep read on this site by topic</span></span></a><a class="hub-card" href="rag-stack-components.html"><b><span data-zh="">开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼</span><span data-en="">An open-source RAG stack map: options per layer and how to combine them</span></b><span><span data-zh="">深读 · 约 14 分钟</span><span data-en="">Deep read · about 14 minutes</span></span></a></div></section>
+<section aria-label="Sources" class="hub-sources" id="sources"><h2><span data-zh="">来源与核验</span><span data-en="">Sources and verification</span></h2><p class="hub-meta"><span data-zh="">来源等级：A/B（官方/论文一手优先）；最后核验：2026-12-19。外部页面内容可能更新，关键结论请回原文核对。</span><span data-en="">Source grade: A/B (official/primary first); last checked: 2026-12-19. External pages may change; verify key claims at the original source.</span></p><ul><li><a href="https://docs.ragas.io/" rel="noopener" target="_blank">Ragas 文档</a></li><li><a href="https://arxiv.org/abs/2211.09110" rel="noopener" target="_blank">HELM 论文</a></li><li><a href="https://arxiv.org/abs/2406.12045" rel="noopener" target="_blank">τ-bench 论文</a></li><li><a href="https://arxiv.org/abs/2306.05685" rel="noopener" target="_blank">Judging LLM-as-a-Judge（MT-Bench）论文</a></li></ul></section>
 </div>
-  </main>
-  <footer class="site-footer foot-single">
-    <div class="container foot-line">
-      <div class="foot-brand">
-        <span class="foot-brand-main">
-          <span class="brand-dot" aria-hidden="true"></span>
-          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
-        </span>
-        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
-      </div>
-      <nav class="foot-sites" aria-label="Footer site links">
-        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
-      </nav>
-      <nav class="foot-legal" aria-label="Legal and corrections">
-        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
-      </nav>
-    </div>
-  </footer>
-<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
-    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
-    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
-    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
-    <a href="https://models.specul.com/"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
-    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
-    <a href="https://oss.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
-    <a href="https://hardware.specul.com/"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
-    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
-    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
-    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span>
+<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
+</nav>
+<nav aria-label="Legal and corrections" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
+</nav>
+</div>
+</footer>
+<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
+<a aria-current="page" href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
+<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
+<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
 </nav>
 </body>
 </html>

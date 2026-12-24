@@ -1,153 +1,152 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼 · 深读 — Specul</title>
-  <meta name="description" content="把 RAG 拆成解析、切分、嵌入、检索、重排、生成、评测七层，逐层看开源选择。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" />
-  <link rel="canonical" href="https://oss.specul.com/deep-reads/rag-stack-components.html" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼 · 深读" />
-  <meta property="og:url" content="https://oss.specul.com/deep-reads/rag-stack-components.html" />
-  <meta property="og:title" content="开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼 · 深读 — Specul" />
-  <meta property="og:description" content="把 RAG 拆成解析、切分、嵌入、检索、重排、生成、评测七层，逐层看开源选择。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" />
-  <meta property="og:locale" content="zh_CN" />
-  <meta property="og:locale:alternate" content="en_US" />
-  <meta name="theme-color" content="#16121f" />
-  <link rel="icon" type="image/png" href="../assets/brand/dandelion-favicon-site.png" />
-  <link rel="apple-touch-icon" href="../assets/brand/dandelion-apple-touch-site.png" />
-  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-  <script defer src="../brand.js?v=b5b4ab3c7f9b"></script>
-  <link rel="stylesheet" href="../brand.css?v=b5b4ab3c7f9b" />
-  <link rel="stylesheet" href="../site.css?v=376d37211798" />
-  <link rel="alternate" hreflang="zh-CN" href="https://oss.specul.com/deep-reads/rag-stack-components.html" /><link rel="alternate" hreflang="en" href="https://oss.specul.com/en/deep-reads/rag-stack-components.html" /><link rel="alternate" hreflang="x-default" href="https://oss.specul.com/deep-reads/rag-stack-components.html" /><link rel="stylesheet" href="../hub.css?v=5d747705c301" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼 · 深读 — Specul","description":"把 RAG 拆成解析、切分、嵌入、检索、重排、生成、评测七层，逐层看开源选择。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。","url":"https://oss.specul.com/deep-reads/rag-stack-components.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼 · 深读 — Specul</title>
+<meta content="把 RAG 拆成解析、切分、嵌入、检索、重排、生成、评测七层，逐层看开源选择。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" name="description"/>
+<link href="https://oss.specul.com/deep-reads/rag-stack-components.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼 · 深读" property="og:site_name"/>
+<meta content="https://oss.specul.com/deep-reads/rag-stack-components.html" property="og:url"/>
+<meta content="开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼 · 深读 — Specul" property="og:title"/>
+<meta content="把 RAG 拆成解析、切分、嵌入、检索、重排、生成、评测七层，逐层看开源选择。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="../brand.js?v=b5b4ab3c7f9b"></script>
+<link href="../brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
+<link href="../site.css?v=376d37211798" rel="stylesheet"/>
+<link href="../hub.css?v=5d747705c301" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼 · 深读 — Specul","description":"把 RAG 拆成解析、切分、嵌入、检索、重排、生成、评测七层，逐层看开源选择。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。","url":"https://oss.specul.com/deep-reads/rag-stack-components.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<link href="../brand-compat.css?v=67b460933ebc" rel="stylesheet"/>
+<link href="https://oss.specul.com/deep-reads/rag-stack-components.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/deep-reads/rag-stack-components.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/deep-reads/rag-stack-components.html" hreflang="x-default" rel="alternate"/></head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
-  <header class="site-header">
-    <div class="container site-bar">
-      <a class="brand" href="https://specul.com/" title="投机取巧">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-text">
-          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
-          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-        </span>
-      </a>
-      <nav class="nav-links" aria-label="站点导航">
-        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
-        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
-        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
-        <a href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a>
-        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
-        <a href="https://oss.specul.com/" aria-current="page"><span data-zh>开源库</span><span data-en>OSS</span></a>
-        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
-        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
-        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
-        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
-      </nav>
-      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav aria-label="站点导航" class="nav-links">
+<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
+<a aria-current="page" href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
+<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
+<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-      <span class="nav-tools">
-        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
-        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
-        <a aria-label="Switch to English" class="icon-btn" href="/en/deep-reads/rag-stack-components.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
-      </span>
-      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/deep-reads/rag-stack-components.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
-        <i></i><i></i><i></i>
-      </button>
-    </div>
-  </header>
-  <div class="nav-scrim"></div>
-  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
-    <div class="nav-drawer-h">
-      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
-      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
-    </div>
-    <nav class="nav-drawer-list">
-      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://models.specul.com/"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://oss.specul.com/" aria-current="page"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
-    </nav>
-    <div class="nav-drawer-foot">
-      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
-    </div>
-  </aside>
-  <main id="main">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
 <div class="hub-page">
 <header class="hub-hero">
-  <p class="hub-eyebrow"><span data-zh>出版级深读 · 开源库 · RAG 组件</span><span data-en>Deep read · OSS · RAG components</span></p>
-  <h1 class="hub-title"><span data-zh>开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼</span><span data-en>An open-source RAG stack map: options per layer and how to combine them</span></h1>
-  <p class="hub-lede"><span data-zh>把 RAG 拆成解析、切分、嵌入、检索、重排、生成、评测七层，逐层看开源选择。</span><span data-en>Split RAG into parsing, chunking, embedding, retrieval, reranking, generation and evaluation—with open-source choices per layer.</span></p>
-  <p class="hub-meta"><span data-zh>适合谁：要自建 RAG 系统的工程师与架构师、想理解各开源项目分工的技术负责人；读完能做：画出一张可替换组件的 RAG 架构图，并理解每层的选型标准。；预计 14 分钟。最后核验：2026-12-19。</span><span data-en>Best for: Engineers and architects building RAG, Tech leads mapping open-source components; after reading you can: Draw a RAG architecture with swappable components and selection criteria per layer.; about 14 minutes. Last checked: 2026-12-19.</span></p>
+<p class="hub-eyebrow"><span data-zh="">出版级深读 · 开源库 · RAG 组件</span><span data-en="">Deep read · OSS · RAG components</span></p>
+<h1 class="hub-title"><span data-zh="">开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼</span><span data-en="">An open-source RAG stack map: options per layer and how to combine them</span></h1>
+<p class="hub-lede"><span data-zh="">把 RAG 拆成解析、切分、嵌入、检索、重排、生成、评测七层，逐层看开源选择。</span><span data-en="">Split RAG into parsing, chunking, embedding, retrieval, reranking, generation and evaluation—with open-source choices per layer.</span></p>
+<p class="hub-meta"><span data-zh="">适合谁：要自建 RAG 系统的工程师与架构师、想理解各开源项目分工的技术负责人；读完能做：画出一张可替换组件的 RAG 架构图，并理解每层的选型标准。；预计 14 分钟。最后核验：2026-12-19。</span><span data-en="">Best for: Engineers and architects building RAG, Tech leads mapping open-source components; after reading you can: Draw a RAG architecture with swappable components and selection criteria per layer.; about 14 minutes. Last checked: 2026-12-19.</span></p>
 </header>
-<nav class="hub-toc" aria-label="On this page"><a href="#answer"><span data-zh>五分钟结论</span><span data-en>Five-minute answer</span></a><a href="#s1"><span data-zh>为什么要有组件地图</span><span data-en>Why a component map</span></a><a href="#s2"><span data-zh>第一到三层：解析、切分、嵌入</span><span data-en>Layers 1–3: parsing, chunking, embedding</span></a><a href="#s3"><span data-zh>第四到五层：检索与重排</span><span data-en>Layers 4–5: retrieval and reranking</span></a><a href="#s4"><span data-zh>第六到七层：生成、评测与追踪</span><span data-en>Layers 6–7: generation, evaluation and tracing</span></a><a href="#s5"><span data-zh>组合时的架构建议</span><span data-en>Architecture advice for combining layers</span></a><a href="#fail"><span data-zh>失败边界</span><span data-en>Failure boundaries</span></a><a href="#next"><span data-zh>下一步</span><span data-en>Next steps</span></a><a href="#sources"><span data-zh>来源</span><span data-en>Sources</span></a></nav>
-<section class="hub-answer" id="answer"><h2><span data-zh>五分钟结论</span><span data-en>Five-minute answer</span></h2><ul><li><span data-zh>RAG 不是一个项目，而是七个可替换环节的组合。</span><span data-en>RAG is not one project but seven replaceable stages.</span></li><li><span data-zh>向量库与检索各有侧重，先按权限过滤、混合检索与运维能力选型。</span><span data-en>Vector stores differ; choose by permission filtering, hybrid search and operations.</span></li><li><span data-zh>评估与追踪最容易缺位，却决定系统能否持续优化。</span><span data-en>Evaluation and tracing are most often missing yet decide improvement.</span></li><li><span data-zh>先把接口定清，每层都能换，避免被单一框架锁定。</span><span data-en>Define interfaces so each layer can be swapped and you avoid lock-in.</span></li></ul></section>
-<section class="hub-section" id="s1"><h2 class="hub-h2"><span data-zh>为什么要有组件地图</span><span data-en>Why a component map</span></h2><p class="lede"><span data-zh>很多人把 RAG 等同于“选一个框架加一个向量库”，结果出了问题（答案不准、引用错误、更新慢、权限乱）根本不知道查哪。把系统拆成七层后，每一层都能独立验收、独立替换、独立扩容。</span><span data-en>Many equate RAG with a framework plus a vector store, then cannot diagnose wrong answers, bad citations, slow updates or permissions. Seven layers make each stage testable, replaceable and scalable.</span></p><p class="lede"><span data-zh>本站的开源库站点按场景整理了 150 多个仓库，其中 RAG/知识库是一个主要场景。下面的分层是阅读和组合这些项目的参考框架。</span><span data-en>Our OSS site catalogs 150+ repos by scenario, with RAG/knowledge bases as a main one. This layering is a frame for reading and combining them.</span></p></section><section class="hub-section" id="s2"><h2 class="hub-h2"><span data-zh>第一到三层：解析、切分、嵌入</span><span data-en>Layers 1–3: parsing, chunking, embedding</span></h2><p class="lede"><span data-zh>解析层负责把 PDF、Office、HTML、邮件与扫描件转成带结构的文本，常见开源工具包括 PyMuPDF、Apache Tika、Unstructured 与各类 OCR（Tesseract、PaddleOCR）。切分层可按标题、段落或固定长度（带重叠）切块，并附上元数据。</span><span data-en>Parsing turns PDFs, Office, HTML, mail and scans into structured text with tools such as PyMuPDF, Apache Tika, Unstructured and OCR engines (Tesseract, PaddleOCR). Chunking splits by heading, paragraph or length with overlap and metadata.</span></p><p class="lede"><span data-zh>嵌入层把文本块变成向量。可选开源模型（如 BGE、E5、Jina、Sentence-Transformers 生态）或调用托管嵌入 API。嵌入模型要支持你的语言（中文场景要专门验证），并与向量库维度匹配；更换嵌入模型意味着重建全部索引。</span><span data-en>Embedding turns chunks into vectors using open models (BGE, E5, Jina, Sentence-Transformers) or hosted APIs. Verify Chinese support, match dimensions, and remember changing models means reindexing.</span></p></section><section class="hub-section" id="s3"><h2 class="hub-h2"><span data-zh>第四到五层：检索与重排</span><span data-en>Layers 4–5: retrieval and reranking</span></h2><p class="lede"><span data-zh>向量数据库的选项很多：Milvus、Qdrant、Weaviate、Chroma 面向向量检索；Elasticsearch/OpenSearch 与 PostgreSQL 的 pgvector 扩展则在已有全文检索或关系数据库上增加向量能力；FAISS 是嵌入式库，适合单机原型。</span><span data-en>Vector store options are many: Milvus, Qdrant, Weaviate, Chroma for vector search; Elasticsearch/OpenSearch and PostgreSQL pgvector add vectors to existing search or relational stacks; FAISS is an embedded library for single-machine prototypes.</span></p><p class="lede"><span data-zh>实践中常用混合检索：向量召回语义相关，关键词（BM25）召回编号与专有名词，合并后由重排模型（如基于交叉编码器的开源 reranker）精排。选型时重点看：权限过滤是否下推到检索、是否支持混合检索、元数据过滤、备份恢复与运维复杂度。</span><span data-en>Practices favour hybrid search: vectors for semantics, BM25 for IDs and names, merged then reranked by cross-encoder models. Compare stores by pushed-down permission filters, hybrid support, metadata filters, backup and operational complexity.</span></p></section><section class="hub-section" id="s4"><h2 class="hub-h2"><span data-zh>第六到七层：生成、评测与追踪</span><span data-en>Layers 6–7: generation, evaluation and tracing</span></h2><p class="lede"><span data-zh>生成层可以是开源模型（本地或自托管）或托管 API。编排框架（LangChain、LlamaIndex 等）帮助串联流程，但也可能引入抽象成本；很多团队最终选择“薄编排”：自己写几十行代码调用检索与生成，只保留少量必要组件。</span><span data-en>Generation uses open models or hosted APIs. Orchestration frameworks (LangChain, LlamaIndex) wire flows but add abstraction cost; many teams end up with thin orchestration—a few dozen lines calling retrieval and generation.</span></p><p class="lede"><span data-zh>评测与追踪最容易被忽略：需要记录每次请求的检索片段、重排分数、生成与引用，建立带标注的问答测试集，持续检查命中率、忠实度与“无答案”处理。开源框架如 Ragas 提供了一部分常用指标，但自建轻量评测往往更贴合业务。</span><span data-en>Evaluation and tracing are most neglected: log retrieved chunks, rerank scores, generations and citations; keep a labelled QA set and monitor hit rate, faithfulness and unanswerable handling. Frameworks such as Ragas offer metrics, but lightweight in-house evaluation often fits better.</span></p></section><section class="hub-section" id="s5"><h2 class="hub-h2"><span data-zh>组合时的架构建议</span><span data-en>Architecture advice for combining layers</span></h2><p class="lede"><span data-zh>第一，定义清晰的内部接口：检索器接口(输入问题与过滤条件，输出带来源与分数的片段)、生成器接口、评测接口。第二，把权限过滤与审计放在检索层之前，所有组件共享同一套身份映射。第三，保留原始文档与解析结果版本，便于出问题时回溯与重建索引。</span><span data-en>First define internal interfaces: retriever (question plus filters → chunks with sources and scores), generator, evaluator. Second put permission filters and audit before retrieval with shared identity mapping. Third keep original docs and parse versions for tracing and reindexing.</span></p><p class="lede"><span data-zh>对团队规模小、时间紧的场景，直接用成熟的一体化平台（如 Dify、RAGFlow）也可以；但要知道它们内部也遵循这些层次，必要时可以按层替换。</span><span data-en>Small teams with deadlines can use integrated platforms (Dify, RAGFlow), knowing they follow the same layers and can be swapped per layer when needed.</span></p></section>
-
-<section class="hub-section" id="fail"><h2 class="hub-h2"><span data-zh>失败边界与常见误读</span><span data-en>Failure boundaries and misreadings</span></h2><section class="hub-checklist"><h2><span data-zh>这些情况会失效</span><span data-en>Where this breaks</span></h2><ul><li><span data-zh>换了嵌入模型没重建索引，检索结果全乱。</span><span data-en>Changing embedding models without reindexing, scrambling retrieval.</span></li><li><span data-zh>权限在应用层过滤，数据已经进入向量库并被其他租户召回。</span><span data-en>Filtering permissions in the app after data sits in a shared vector store.</span></li><li><span data-zh>只选向量检索，型号与合同编号永远搜不到。</span><span data-en>Vector-only search that misses model numbers and contract IDs.</span></li><li><span data-zh>没有评测集，改一次提示只能靠感觉判断好坏。</span><span data-en>No evaluation set, judging prompt changes by feel.</span></li></ul></section></section>
-<aside class="hub-boundary"><h2><span data-zh>边界与不适用</span><span data-en>Boundaries and non-goals</span></h2><p><span data-zh>本页是组件地图，不评价具体项目优劣，也不提供价格；各项目的许可、维护状态以官方仓库为准。</span><span data-en>A component map, not project ratings or pricing; licences and maintenance follow official repos.</span></p></aside>
-<section class="hub-section" id="next"><h2 class="hub-h2"><span data-zh>下一步</span><span data-en>Next steps</span></h2><div class="hub-cards"><a class="hub-card" href="https://oss.specul.com/deep-reads/rag-stack-components.html"><b><span data-zh>开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼</span><span data-en>An open-source RAG stack map: options per layer and how to combine them</span></b><span><span data-zh>开源库 · 很多人把 RAG 等同于“选一个框架加一个向量库”，结果出了问题（答案不准、引用错误、更新慢、权限乱）根本不知…</span><span data-en>OSS · Many equate RAG with a framework plus a vector store, then cannot dia…</span></span></a><a class="hub-card" href="https://oss.specul.com/en/deep-reads/rag-stack-components.html"><b><span data-zh>开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼</span><span data-en>An open-source RAG stack map: options per layer and how to combine them</span></b><span><span data-zh>开源库 · 很多人把 RAG 等同于“选一个框架加一个向量库”，结果出了问题（答案不准、引用错误、更新慢、权限乱）根本不知…</span><span data-en>OSS · Many equate RAG with a framework plus a vector store, then cannot dia…</span></span></a><a class="hub-card" href="https://learn.specul.com/course/rag-full-chain/"><b><span data-zh>RAG 全链路：切分、检索、重排、评估</span><span data-en>RAG full chain: chunking, retrieval, reranking, evaluation</span></b><span><span data-zh>学 AI · 让模型带着资料回答。这一课讲 RAG 全链路五步：切分（按语义切 + 重叠）、检索（向量召回 top-k）、重…</span><span data-en>Learn · Making the model answer with materials. This lesson covers the five s…</span></span></a><a class="hub-card" href="https://learn.specul.com/course/vector-databases-and-retrieval/"><b><span data-zh>向量数据库与检索存储：RAG 的地基</span><span data-en>Vector Databases and Retrieval Storage: The Foundation of RAG</span></b><span><span data-zh>学 AI · RAG 的「查」靠什么查——向量索引与数据库选型。从嵌入到检索五步（嵌入/入库/查询/近邻搜索/重排），暴力搜…</span><span data-en>Learn · What powers the retrieval in RAG — vector indexing and database selec…</span></span></a><a class="hub-card" href="https://demos.specul.com/works/mimo26-ripple-tank.html"><b><span data-zh>波纹水槽：拖一拖波源，干涉就重排</span><span data-en>Ripple Tank: Drag a Source, Rearrange the Fringes</span></b><span><span data-zh>作品演示 · ← 全部作品 / 教育 / 278</span><span data-en>Playground · ← All pieces / Education / 278</span></span></a><a class="hub-card" href="https://oss.specul.com/deep-reads/"><b><span data-zh>开源库 · 全部出版级深读</span><span data-en>All deep reads · OSS</span></b><span><span data-zh>开源库 · Specul · 开源库 · 出版级深读</span><span data-en>OSS · Specul · OSS · Deep reads</span></span></a></div></section>
-<section class="hub-section hub-related"><h2 class="hub-h2"><span data-zh>同主题延伸</span><span data-en>Related reading</span></h2><div class="hub-cards"><a class="hub-card" href="https://oss.specul.com/deep-reads/rag-stack-components.html"><b><span data-zh>开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼</span><span data-en>An open-source RAG stack map: options per layer and how to combine them</span></b><span><span data-zh>开源库 · 很多人把 RAG 等同于“选一个框架加一个向量库”，结果出了问题（答案不准、引用错误、更新慢、权限乱）根本不知…</span><span data-en>OSS · Many equate RAG with a framework plus a vector store, then cannot dia…</span></span></a><a class="hub-card" href="https://oss.specul.com/en/deep-reads/rag-stack-components.html"><b><span data-zh>开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼</span><span data-en>An open-source RAG stack map: options per layer and how to combine them</span></b><span><span data-zh>开源库 · 很多人把 RAG 等同于“选一个框架加一个向量库”，结果出了问题（答案不准、引用错误、更新慢、权限乱）根本不知…</span><span data-en>OSS · Many equate RAG with a framework plus a vector store, then cannot dia…</span></span></a><a class="hub-card" href="https://learn.specul.com/course/rag-full-chain/"><b><span data-zh>RAG 全链路：切分、检索、重排、评估</span><span data-en>RAG full chain: chunking, retrieval, reranking, evaluation</span></b><span><span data-zh>学 AI · 让模型带着资料回答。这一课讲 RAG 全链路五步：切分（按语义切 + 重叠）、检索（向量召回 top-k）、重…</span><span data-en>Learn · Making the model answer with materials. This lesson covers the five s…</span></span></a><a class="hub-card" href="https://learn.specul.com/course/vector-databases-and-retrieval/"><b><span data-zh>向量数据库与检索存储：RAG 的地基</span><span data-en>Vector Databases and Retrieval Storage: The Foundation of RAG</span></b><span><span data-zh>学 AI · RAG 的「查」靠什么查——向量索引与数据库选型。从嵌入到检索五步（嵌入/入库/查询/近邻搜索/重排），暴力搜…</span><span data-en>Learn · What powers the retrieval in RAG — vector indexing and database selec…</span></span></a><a class="hub-card" href="https://demos.specul.com/works/mimo26-ripple-tank.html"><b><span data-zh>波纹水槽：拖一拖波源，干涉就重排</span><span data-en>Ripple Tank: Drag a Source, Rearrange the Fringes</span></b><span><span data-zh>作品演示 · ← 全部作品 / 教育 / 278</span><span data-en>Playground · ← All pieces / Education / 278</span></span></a><a class="hub-card" href="https://oss.specul.com/deep-reads/"><b><span data-zh>开源库 · 全部出版级深读</span><span data-en>All deep reads · OSS</span></b><span><span data-zh>开源库 · Specul · 开源库 · 出版级深读</span><span data-en>OSS · Specul · OSS · Deep reads</span></span></a></div></section>
-<section class="hub-section" id="more"><h2 class="hub-h2"><span data-zh>本站更多深读</span><span data-en>More deep reads on this site</span></h2><div class="hub-cards"><a class="hub-card" href="index.html"><b><span data-zh>本站全部出版级深读</span><span data-en>All deep reads on this site</span></b><span><span data-zh>按主题查看本站所有深读长文</span><span data-en>Browse every deep read on this site by topic</span></span></a><a class="hub-card" href="eval-harness-design.html"><b><span data-zh>评测框架怎么选怎么用：指标、数据与可复现性</span><span data-en>Choosing and using evaluation harnesses: metrics, data and reproducibility</span></b><span><span data-zh>深读 · 约 14 分钟</span><span data-en>Deep read · about 14 minutes</span></span></a></div></section>
-<section class="hub-sources" id="sources" aria-label="Sources"><h2><span data-zh>来源与核验</span><span data-en>Sources and verification</span></h2><p class="hub-meta"><span data-zh>来源等级：A/B（官方/论文一手优先）；最后核验：2026-12-19。外部页面内容可能更新，关键结论请回原文核对。</span><span data-en>Source grade: A/B (official/primary first); last checked: 2026-12-19. External pages may change; verify key claims at the original source.</span></p><ul><li><a href="https://docs.llamaindex.ai/" rel="noopener" target="_blank">LlamaIndex 文档</a></li><li><a href="https://python.langchain.com/" rel="noopener" target="_blank">LangChain 文档</a></li><li><a href="https://qdrant.tech/documentation/" rel="noopener" target="_blank">Qdrant 文档</a></li><li><a href="https://milvus.io/docs" rel="noopener" target="_blank">Milvus 文档</a></li><li><a href="https://docs.ragas.io/" rel="noopener" target="_blank">Ragas 文档</a></li></ul></section>
+<nav aria-label="On this page" class="hub-toc"><a href="#answer"><span data-zh="">五分钟结论</span><span data-en="">Five-minute answer</span></a><a href="#s1"><span data-zh="">为什么要有组件地图</span><span data-en="">Why a component map</span></a><a href="#s2"><span data-zh="">第一到三层：解析、切分、嵌入</span><span data-en="">Layers 1–3: parsing, chunking, embedding</span></a><a href="#s3"><span data-zh="">第四到五层：检索与重排</span><span data-en="">Layers 4–5: retrieval and reranking</span></a><a href="#s4"><span data-zh="">第六到七层：生成、评测与追踪</span><span data-en="">Layers 6–7: generation, evaluation and tracing</span></a><a href="#s5"><span data-zh="">组合时的架构建议</span><span data-en="">Architecture advice for combining layers</span></a><a href="#fail"><span data-zh="">失败边界</span><span data-en="">Failure boundaries</span></a><a href="#next"><span data-zh="">下一步</span><span data-en="">Next steps</span></a><a href="#sources"><span data-zh="">来源</span><span data-en="">Sources</span></a></nav>
+<section class="hub-answer" id="answer"><h2><span data-zh="">五分钟结论</span><span data-en="">Five-minute answer</span></h2><ul><li><span data-zh="">RAG 不是一个项目，而是七个可替换环节的组合。</span><span data-en="">RAG is not one project but seven replaceable stages.</span></li><li><span data-zh="">向量库与检索各有侧重，先按权限过滤、混合检索与运维能力选型。</span><span data-en="">Vector stores differ; choose by permission filtering, hybrid search and operations.</span></li><li><span data-zh="">评估与追踪最容易缺位，却决定系统能否持续优化。</span><span data-en="">Evaluation and tracing are most often missing yet decide improvement.</span></li><li><span data-zh="">先把接口定清，每层都能换，避免被单一框架锁定。</span><span data-en="">Define interfaces so each layer can be swapped and you avoid lock-in.</span></li></ul></section>
+<section class="hub-section" id="s1"><h2 class="hub-h2"><span data-zh="">为什么要有组件地图</span><span data-en="">Why a component map</span></h2><p class="lede"><span data-zh="">很多人把 RAG 等同于“选一个框架加一个向量库”，结果出了问题（答案不准、引用错误、更新慢、权限乱）根本不知道查哪。把系统拆成七层后，每一层都能独立验收、独立替换、独立扩容。</span><span data-en="">Many equate RAG with a framework plus a vector store, then cannot diagnose wrong answers, bad citations, slow updates or permissions. Seven layers make each stage testable, replaceable and scalable.</span></p><p class="lede"><span data-zh="">本站的开源库站点按场景整理了 150 多个仓库，其中 RAG/知识库是一个主要场景。下面的分层是阅读和组合这些项目的参考框架。</span><span data-en="">Our OSS site catalogs 150+ repos by scenario, with RAG/knowledge bases as a main one. This layering is a frame for reading and combining them.</span></p></section><section class="hub-section" id="s2"><h2 class="hub-h2"><span data-zh="">第一到三层：解析、切分、嵌入</span><span data-en="">Layers 1–3: parsing, chunking, embedding</span></h2><p class="lede"><span data-zh="">解析层负责把 PDF、Office、HTML、邮件与扫描件转成带结构的文本，常见开源工具包括 PyMuPDF、Apache Tika、Unstructured 与各类 OCR（Tesseract、PaddleOCR）。切分层可按标题、段落或固定长度（带重叠）切块，并附上元数据。</span><span data-en="">Parsing turns PDFs, Office, HTML, mail and scans into structured text with tools such as PyMuPDF, Apache Tika, Unstructured and OCR engines (Tesseract, PaddleOCR). Chunking splits by heading, paragraph or length with overlap and metadata.</span></p><p class="lede"><span data-zh="">嵌入层把文本块变成向量。可选开源模型（如 BGE、E5、Jina、Sentence-Transformers 生态）或调用托管嵌入 API。嵌入模型要支持你的语言（中文场景要专门验证），并与向量库维度匹配；更换嵌入模型意味着重建全部索引。</span><span data-en="">Embedding turns chunks into vectors using open models (BGE, E5, Jina, Sentence-Transformers) or hosted APIs. Verify Chinese support, match dimensions, and remember changing models means reindexing.</span></p></section><section class="hub-section" id="s3"><h2 class="hub-h2"><span data-zh="">第四到五层：检索与重排</span><span data-en="">Layers 4–5: retrieval and reranking</span></h2><p class="lede"><span data-zh="">向量数据库的选项很多：Milvus、Qdrant、Weaviate、Chroma 面向向量检索；Elasticsearch/OpenSearch 与 PostgreSQL 的 pgvector 扩展则在已有全文检索或关系数据库上增加向量能力；FAISS 是嵌入式库，适合单机原型。</span><span data-en="">Vector store options are many: Milvus, Qdrant, Weaviate, Chroma for vector search; Elasticsearch/OpenSearch and PostgreSQL pgvector add vectors to existing search or relational stacks; FAISS is an embedded library for single-machine prototypes.</span></p><p class="lede"><span data-zh="">实践中常用混合检索：向量召回语义相关，关键词（BM25）召回编号与专有名词，合并后由重排模型（如基于交叉编码器的开源 reranker）精排。选型时重点看：权限过滤是否下推到检索、是否支持混合检索、元数据过滤、备份恢复与运维复杂度。</span><span data-en="">Practices favour hybrid search: vectors for semantics, BM25 for IDs and names, merged then reranked by cross-encoder models. Compare stores by pushed-down permission filters, hybrid support, metadata filters, backup and operational complexity.</span></p></section><section class="hub-section" id="s4"><h2 class="hub-h2"><span data-zh="">第六到七层：生成、评测与追踪</span><span data-en="">Layers 6–7: generation, evaluation and tracing</span></h2><p class="lede"><span data-zh="">生成层可以是开源模型（本地或自托管）或托管 API。编排框架（LangChain、LlamaIndex 等）帮助串联流程，但也可能引入抽象成本；很多团队最终选择“薄编排”：自己写几十行代码调用检索与生成，只保留少量必要组件。</span><span data-en="">Generation uses open models or hosted APIs. Orchestration frameworks (LangChain, LlamaIndex) wire flows but add abstraction cost; many teams end up with thin orchestration—a few dozen lines calling retrieval and generation.</span></p><p class="lede"><span data-zh="">评测与追踪最容易被忽略：需要记录每次请求的检索片段、重排分数、生成与引用，建立带标注的问答测试集，持续检查命中率、忠实度与“无答案”处理。开源框架如 Ragas 提供了一部分常用指标，但自建轻量评测往往更贴合业务。</span><span data-en="">Evaluation and tracing are most neglected: log retrieved chunks, rerank scores, generations and citations; keep a labelled QA set and monitor hit rate, faithfulness and unanswerable handling. Frameworks such as Ragas offer metrics, but lightweight in-house evaluation often fits better.</span></p></section><section class="hub-section" id="s5"><h2 class="hub-h2"><span data-zh="">组合时的架构建议</span><span data-en="">Architecture advice for combining layers</span></h2><p class="lede"><span data-zh="">第一，定义清晰的内部接口：检索器接口(输入问题与过滤条件，输出带来源与分数的片段)、生成器接口、评测接口。第二，把权限过滤与审计放在检索层之前，所有组件共享同一套身份映射。第三，保留原始文档与解析结果版本，便于出问题时回溯与重建索引。</span><span data-en="">First define internal interfaces: retriever (question plus filters → chunks with sources and scores), generator, evaluator. Second put permission filters and audit before retrieval with shared identity mapping. Third keep original docs and parse versions for tracing and reindexing.</span></p><p class="lede"><span data-zh="">对团队规模小、时间紧的场景，直接用成熟的一体化平台（如 Dify、RAGFlow）也可以；但要知道它们内部也遵循这些层次，必要时可以按层替换。</span><span data-en="">Small teams with deadlines can use integrated platforms (Dify, RAGFlow), knowing they follow the same layers and can be swapped per layer when needed.</span></p></section>
+<section class="hub-section" id="fail"><h2 class="hub-h2"><span data-zh="">失败边界与常见误读</span><span data-en="">Failure boundaries and misreadings</span></h2><section class="hub-checklist"><h2><span data-zh="">这些情况会失效</span><span data-en="">Where this breaks</span></h2><ul><li><span data-zh="">换了嵌入模型没重建索引，检索结果全乱。</span><span data-en="">Changing embedding models without reindexing, scrambling retrieval.</span></li><li><span data-zh="">权限在应用层过滤，数据已经进入向量库并被其他租户召回。</span><span data-en="">Filtering permissions in the app after data sits in a shared vector store.</span></li><li><span data-zh="">只选向量检索，型号与合同编号永远搜不到。</span><span data-en="">Vector-only search that misses model numbers and contract IDs.</span></li><li><span data-zh="">没有评测集，改一次提示只能靠感觉判断好坏。</span><span data-en="">No evaluation set, judging prompt changes by feel.</span></li></ul></section></section>
+<aside class="hub-boundary"><h2><span data-zh="">边界与不适用</span><span data-en="">Boundaries and non-goals</span></h2><p><span data-zh="">本页是组件地图，不评价具体项目优劣，也不提供价格；各项目的许可、维护状态以官方仓库为准。</span><span data-en="">A component map, not project ratings or pricing; licences and maintenance follow official repos.</span></p></aside>
+<section class="hub-section" id="next"><h2 class="hub-h2"><span data-zh="">下一步</span><span data-en="">Next steps</span></h2><div class="hub-cards"><a class="hub-card" href="https://oss.specul.com/deep-reads/rag-stack-components.html"><b><span data-zh="">开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼</span><span data-en="">An open-source RAG stack map: options per layer and how to combine them</span></b><span><span data-zh="">开源库 · 很多人把 RAG 等同于“选一个框架加一个向量库”，结果出了问题（答案不准、引用错误、更新慢、权限乱）根本不知…</span><span data-en="">OSS · Many equate RAG with a framework plus a vector store, then cannot dia…</span></span></a><a class="hub-card" href="https://oss.specul.com/en/deep-reads/rag-stack-components.html"><b><span data-zh="">开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼</span><span data-en="">An open-source RAG stack map: options per layer and how to combine them</span></b><span><span data-zh="">开源库 · 很多人把 RAG 等同于“选一个框架加一个向量库”，结果出了问题（答案不准、引用错误、更新慢、权限乱）根本不知…</span><span data-en="">OSS · Many equate RAG with a framework plus a vector store, then cannot dia…</span></span></a><a class="hub-card" href="https://learn.specul.com/course/rag-full-chain/"><b><span data-zh="">RAG 全链路：切分、检索、重排、评估</span><span data-en="">RAG full chain: chunking, retrieval, reranking, evaluation</span></b><span><span data-zh="">学 AI · 让模型带着资料回答。这一课讲 RAG 全链路五步：切分（按语义切 + 重叠）、检索（向量召回 top-k）、重…</span><span data-en="">Learn · Making the model answer with materials. This lesson covers the five s…</span></span></a><a class="hub-card" href="https://learn.specul.com/course/vector-databases-and-retrieval/"><b><span data-zh="">向量数据库与检索存储：RAG 的地基</span><span data-en="">Vector Databases and Retrieval Storage: The Foundation of RAG</span></b><span><span data-zh="">学 AI · RAG 的「查」靠什么查——向量索引与数据库选型。从嵌入到检索五步（嵌入/入库/查询/近邻搜索/重排），暴力搜…</span><span data-en="">Learn · What powers the retrieval in RAG — vector indexing and database selec…</span></span></a><a class="hub-card" href="https://demos.specul.com/works/mimo26-ripple-tank.html"><b><span data-zh="">波纹水槽：拖一拖波源，干涉就重排</span><span data-en="">Ripple Tank: Drag a Source, Rearrange the Fringes</span></b><span><span data-zh="">作品演示 · ← 全部作品 / 教育 / 278</span><span data-en="">Playground · ← All pieces / Education / 278</span></span></a><a class="hub-card" href="https://oss.specul.com/deep-reads/"><b><span data-zh="">开源库 · 全部出版级深读</span><span data-en="">All deep reads · OSS</span></b><span><span data-zh="">开源库 · Specul · 开源库 · 出版级深读</span><span data-en="">OSS · Specul · OSS · Deep reads</span></span></a></div></section>
+<section class="hub-section hub-related"><h2 class="hub-h2"><span data-zh="">同主题延伸</span><span data-en="">Related reading</span></h2><div class="hub-cards"><a class="hub-card" href="https://oss.specul.com/deep-reads/rag-stack-components.html"><b><span data-zh="">开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼</span><span data-en="">An open-source RAG stack map: options per layer and how to combine them</span></b><span><span data-zh="">开源库 · 很多人把 RAG 等同于“选一个框架加一个向量库”，结果出了问题（答案不准、引用错误、更新慢、权限乱）根本不知…</span><span data-en="">OSS · Many equate RAG with a framework plus a vector store, then cannot dia…</span></span></a><a class="hub-card" href="https://oss.specul.com/en/deep-reads/rag-stack-components.html"><b><span data-zh="">开源 RAG 栈的组件地图：每一层有哪些可选项、怎么拼</span><span data-en="">An open-source RAG stack map: options per layer and how to combine them</span></b><span><span data-zh="">开源库 · 很多人把 RAG 等同于“选一个框架加一个向量库”，结果出了问题（答案不准、引用错误、更新慢、权限乱）根本不知…</span><span data-en="">OSS · Many equate RAG with a framework plus a vector store, then cannot dia…</span></span></a><a class="hub-card" href="https://learn.specul.com/course/rag-full-chain/"><b><span data-zh="">RAG 全链路：切分、检索、重排、评估</span><span data-en="">RAG full chain: chunking, retrieval, reranking, evaluation</span></b><span><span data-zh="">学 AI · 让模型带着资料回答。这一课讲 RAG 全链路五步：切分（按语义切 + 重叠）、检索（向量召回 top-k）、重…</span><span data-en="">Learn · Making the model answer with materials. This lesson covers the five s…</span></span></a><a class="hub-card" href="https://learn.specul.com/course/vector-databases-and-retrieval/"><b><span data-zh="">向量数据库与检索存储：RAG 的地基</span><span data-en="">Vector Databases and Retrieval Storage: The Foundation of RAG</span></b><span><span data-zh="">学 AI · RAG 的「查」靠什么查——向量索引与数据库选型。从嵌入到检索五步（嵌入/入库/查询/近邻搜索/重排），暴力搜…</span><span data-en="">Learn · What powers the retrieval in RAG — vector indexing and database selec…</span></span></a><a class="hub-card" href="https://demos.specul.com/works/mimo26-ripple-tank.html"><b><span data-zh="">波纹水槽：拖一拖波源，干涉就重排</span><span data-en="">Ripple Tank: Drag a Source, Rearrange the Fringes</span></b><span><span data-zh="">作品演示 · ← 全部作品 / 教育 / 278</span><span data-en="">Playground · ← All pieces / Education / 278</span></span></a><a class="hub-card" href="https://oss.specul.com/deep-reads/"><b><span data-zh="">开源库 · 全部出版级深读</span><span data-en="">All deep reads · OSS</span></b><span><span data-zh="">开源库 · Specul · 开源库 · 出版级深读</span><span data-en="">OSS · Specul · OSS · Deep reads</span></span></a></div></section>
+<section class="hub-section" id="more"><h2 class="hub-h2"><span data-zh="">本站更多深读</span><span data-en="">More deep reads on this site</span></h2><div class="hub-cards"><a class="hub-card" href="index.html"><b><span data-zh="">本站全部出版级深读</span><span data-en="">All deep reads on this site</span></b><span><span data-zh="">按主题查看本站所有深读长文</span><span data-en="">Browse every deep read on this site by topic</span></span></a><a class="hub-card" href="eval-harness-design.html"><b><span data-zh="">评测框架怎么选怎么用：指标、数据与可复现性</span><span data-en="">Choosing and using evaluation harnesses: metrics, data and reproducibility</span></b><span><span data-zh="">深读 · 约 14 分钟</span><span data-en="">Deep read · about 14 minutes</span></span></a></div></section>
+<section aria-label="Sources" class="hub-sources" id="sources"><h2><span data-zh="">来源与核验</span><span data-en="">Sources and verification</span></h2><p class="hub-meta"><span data-zh="">来源等级：A/B（官方/论文一手优先）；最后核验：2026-12-19。外部页面内容可能更新，关键结论请回原文核对。</span><span data-en="">Source grade: A/B (official/primary first); last checked: 2026-12-19. External pages may change; verify key claims at the original source.</span></p><ul><li><a href="https://docs.llamaindex.ai/" rel="noopener" target="_blank">LlamaIndex 文档</a></li><li><a href="https://python.langchain.com/" rel="noopener" target="_blank">LangChain 文档</a></li><li><a href="https://qdrant.tech/documentation/" rel="noopener" target="_blank">Qdrant 文档</a></li><li><a href="https://milvus.io/docs" rel="noopener" target="_blank">Milvus 文档</a></li><li><a href="https://docs.ragas.io/" rel="noopener" target="_blank">Ragas 文档</a></li></ul></section>
 </div>
-  </main>
-  <footer class="site-footer foot-single">
-    <div class="container foot-line">
-      <div class="foot-brand">
-        <span class="foot-brand-main">
-          <span class="brand-dot" aria-hidden="true"></span>
-          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
-        </span>
-        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
-      </div>
-      <nav class="foot-sites" aria-label="Footer site links">
-        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
-      </nav>
-      <nav class="foot-legal" aria-label="Legal and corrections">
-        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
-      </nav>
-    </div>
-  </footer>
-<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
-    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
-    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
-    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
-    <a href="https://models.specul.com/"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
-    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
-    <a href="https://oss.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
-    <a href="https://hardware.specul.com/"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
-    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
-    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
-    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span>
+<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
+</nav>
+<nav aria-label="Legal and corrections" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
+</nav>
+</div>
+</footer>
+<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
+<a aria-current="page" href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
+<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
+<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
 </nav>
 </body>
 </html>
