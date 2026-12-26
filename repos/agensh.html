@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Agensh · 开源 AI 工具库</title>
+<meta content="Agensh：微软研究院的去中心化自组织多 agent harness：无中央 orchestrator，用 Gitea 共享工作区、Mattermost 消息与改自 DeLM 的共享上下文让 worker 异步领取/验证/合并子任务；论文扩到… 许可 MIT，—，— stars（2026-11-20 快照）。" name="description"/>
+<link href="https://oss.specul.com/repos/agensh.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Agensh · 开源 AI 工具库" property="og:site_name"/>
+<meta content="https://oss.specul.com/repos/agensh.html" property="og:url"/>
+<meta content="Agensh · 开源 AI 工具库" property="og:title"/>
+<meta content="Agensh：微软研究院的去中心化自组织多 agent harness：无中央 orchestrator，用 Gitea 共享工作区、Mattermost 消息与改自 DeLM 的共享上下文让 worker 异步领取/验证/合并子任务；论文扩到… 许可 MIT，—，— stars（2026-11-20 快照）。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="../brand.js?v=b5b4ab3c7f9b"></script>
+<link href="../brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
+<link href="../site.css?v=376d37211798" rel="stylesheet"/>
+<link href="../oss.css?v=792ed834fad8" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Agensh · 开源 AI 工具库","description":"Agensh：微软研究院的去中心化自组织多 agent harness：无中央 orchestrator，用 Gitea 共享工作区、Mattermost 消息与改自 DeLM 的共享上下文让 worker 异步领取/验证/合并子任务；论文扩到… 许可 MIT，—，— stars（2026-11-20 快照）。","url":"https://oss.specul.com/repos/agensh.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<link href="../brand-compat.css?v=67b460933ebc" rel="stylesheet"/>
+<link href="https://oss.specul.com/repos/agensh.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/repos/agensh.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/repos/agensh.html" hreflang="x-default" rel="alternate"/></head>
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav aria-label="站点导航" class="nav-links">
+<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
+<a aria-current="page" href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
+<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
+<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/repos/agensh.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
+<div class="container">
+<header class="detail-hero">
+<div class="top"><span class="badge"><span data-zh="">Agent 框架与编排</span><span data-en="">Agent Frameworks &amp; Orchestration</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
+<h1>Agensh</h1>
+<p class="owner">microsoft / Agensh</p>
+<p class="sub"><span data-zh="">微软研究院的去中心化自组织多 agent harness：无中央 orchestrator，用 Gitea 共享工作区、Mattermost 消息与改自 DeLM 的共享上下文让 worker 异步领取/验证/合并子任务；论文扩到 1,024 agents，MIT。</span><span data-en="">Microsoft Research’s decentralised self-organised multi-agent harness: no central orchestrator, with a Gitea shared workspace, Mattermost messaging and shared context adapted from DeLM so workers asynchronously claim, verify and merge subtasks; the paper scales to 1,024 agents, MIT-licensed.</span></p>
+</header>
+<div class="factbar">
+<span><b>—</b> stars</span>
+<span><b>—</b> forks</span>
+<span><b>—</b> <span data-zh="">语言</span><span data-en="">Language</span></span>
+<span><b>MIT</b> <span data-zh="">许可</span><span data-en="">License</span></span>
+<span><span data-zh="">最近推送</span><span data-en="">Last push</span> <b>—</b></span>
+</div>
+<div class="detail-body">
+<h2><span data-zh="">为什么选</span><span data-en="">Why choose it</span></h2>
+<ul><li><span data-zh="">把多 agent 扩展从中央调度转向组织式自组织，论文给出 1→128→1,024 agents 的实测曲线，适合研究无中心编排的扩展上限。</span><span data-en="">Moves multi-agent scaling from central scheduling to organisational self-organisation, with measured curves from 1 to 128 to 1,024 agents for studying orchestrator-free limits.</span></li><li><span data-zh="">1.5（12-15）在等 96 agent-hours 下改善 cost-performance 与 time-performance Pareto，并测了 Claude Opus 5.5 xhigh/Claude Code 与 GPT-6.1 Sol high/Codex。</span><span data-en="">Version 1.5 (15 December) improves the cost-performance and time-performance Pareto at equal 96 agent-hours and tests Claude Opus 5.5 xhigh/Claude Code and GPT-6.1 Sol high/Codex.</span></li><li><span data-zh="">MIT 开源，支持 Copilot/Codex/Claude Code/Pi，可复用现有 CLI 模型与 Gitea/Mattermost 基础设施；适合作为长时程 coding 多 agent 实验基线。</span><span data-en="">MIT-licensed and compatible with Copilot/Codex/Claude Code/Pi, reusing existing CLI models and Gitea/Mattermost infrastructure as a long-horizon coding multi-agent baseline.</span></li></ul>
+<h2><span data-zh="">不适合</span><span data-en="">Not for</span></h2>
+<p class="warn"><span data-zh="">把作者自报的 ProgramBench/Pandoc 提升当作通用倍增：成绩未独立复现，且依赖任务、模型与 agent 数量。</span><span data-en="">Treating author-reported ProgramBench/Pandoc gains as a universal multiplier: they are not independently reproduced and depend on task, model and agent count.</span><br/><span data-zh="">想要零基础设施的轻量库：需要 Gitea、Mattermost 与模型 CLI 等一整套服务。</span><span data-en="">Expecting a zero-infrastructure lightweight library: it needs Gitea, Mattermost and model CLIs.</span><br/><span data-zh="">以为 1.5 是 12-25 新品：1.5 于 12-15 发布，论文预印本 09-22。</span><span data-en="">Calling 1.5 a 25 December launch: 1.5 shipped on 15 December and the preprint dates from 22 September.</span></p>
+<h2><span data-zh="">最小上手</span><span data-en="">Minimum setup</span></h2>
+<ol><li><span data-zh="">读论文 arXiv 2609.26781 与 GitHub README，确认 Gitea/Mattermost 与模型 CLI 的前置条件。</span><span data-en="">Read arXiv 2609.26781 and the README; confirm prerequisites for Gitea/Mattermost and the model CLIs.</span></li><li><span data-zh="">先用 2–4 个 worker 在单个 ProgramBench 任务上跑通领取、共享发现、验证与合并循环。</span><span data-en="">Run a 2–4 worker loop on one ProgramBench task, covering claim, share findings, verify and merge.</span></li><li><span data-zh="">逐步增加 agent 数并记录 96 agent-hours 下的时间/成本曲线，不要直接跳到 1,024 agents。</span><span data-en="">Increase agent count gradually and record the time/cost curve at 96 agent-hours; do not jump straight to 1,024 agents.</span></li></ol>
+<h2><span data-zh="">依赖与成本</span><span data-en="">Dependencies and cost</span></h2>
+<p><span data-zh="">Gitea、Mattermost、支持的模型 CLI（Copilot/Codex/Claude Code/Pi）及运行 worker 的计算环境。</span><span data-en="">Gitea, Mattermost, supported model CLIs (Copilot/Codex/Claude Code/Pi) and compute for the workers.</span></p>
+<h2><span data-zh="">许可与使用边界</span><span data-en="">License and usage boundaries</span></h2>
+<p><span data-zh="">GitHub 仓库 MIT（2026-12-26 核对）；论文为 arXiv 预印本（09-22）；模型 CLI 与 Gitea/Mattermost 遵循各自许可；论文与 1.5 成绩均为作者自报、未独立复现。</span><span data-en="">GitHub repository MIT (checked 26 December 2026); paper is an arXiv preprint (22 September); model CLIs and Gitea/Mattermost follow their own licences; paper and 1.5 scores are author-reported and not independently reproduced.</span></p>
+<p><span data-zh="">开源不等于可商用：GPL / AGPL 有传染性；代码许可、模型许可、生成内容许可要分开看。上线前读仓库 LICENSE 与模型卡，必要时让法务确认。</span><span data-en="">Open source is not automatically commercial-use friendly: GPL / AGPL are copyleft; code, model and output licenses are separate. Read the LICENSE and model card before launch, and involve legal when needed.</span></p>
+<h2><span data-zh="">替代与相邻</span><span data-en="">Alternatives and neighbors</span></h2>
+<ul><li><a href="../repos/the-harness.html">The Harness</a> — <span data-zh="">先试这个</span><span data-en="">Start here</span>，<span data-zh="">跨桌面、机器人与 Minecraft 的通用 Agent harness：动作接口与技能库分离，Fast 模式近反射式、Max 模式在无运行时 LLM 下规划宏观动作，配 C/S 与沙箱隔离；RoboDojo 34 项任务 72.12 分、64.58% 成功率。</span><span data-en="">A general agent harness spanning desktop, robotics and Minecraft: separate action interfaces and a skill library, a near-reflexive Fast mode and a Max mode that plans macro-actions without a runtime LLM, plus C/S and sandbox isolation; 72.12 points and 64.58% success on 34 RoboDojo tasks.</span></li><li><a href="../repos/openhands.html">OpenHands</a> — <span data-zh="">生产可用</span><span data-en="">Production</span>，<span data-zh="">能读代码、改代码、跑命令的软件工程 agent，提供 CLI、Web 界面与沙箱运行时，可接本地或云端模型。</span><span data-en="">A software-engineering agent that can read code, edit it and run commands, with CLI, web UI and a sandboxed runtime.</span></li></ul>
+<h2><span data-zh="">下一步</span><span data-en="">Next steps</span></h2>
+<ul>
+<li><span data-zh="">打开 GitHub，先读 README、LICENSE、最近 release 与 issue。</span><span data-en="">Open GitHub and read the README, LICENSE, latest release and issues first.</span></li>
+<li><span data-zh="">按“部署依赖 / 显存 / 数据 / 网络 / 权限”列一张上手清单。</span><span data-en="">Make an onboarding checklist for deployment dependencies, VRAM, data, network and permissions.</span></li>
+<li><span data-zh="">用一个小样本跑通，再决定是否进生产；不要直接上生产数据。</span><span data-en="">Run a small sample first, then decide on production; never start with production data.</span></li>
+</ul>
+<p><a class="btn" href="https://github.com/microsoft/Agensh" rel="noopener" target="_blank"><span data-zh="">GitHub 仓库 ↗</span><span data-en="">GitHub repository ↗</span></a> <a class="btn" href="https://arxiv.org/abs/2609.26781" rel="noopener" target="_blank"><span data-zh="">文档 ↗</span><span data-en="">Docs ↗</span></a> <a class="btn" href="../compare.html?ids=agensh"><span data-zh="">加入对比</span><span data-en="">Add to compare</span></a></p>
+</div>
+<div class="note"><span data-zh="">快照口径：stars / forks / language / license / pushed_at 来自 GitHub API 2026-11-20 快照；之后的变化没有回写。标签与“适合 / 不适合”是编辑判断，不是 GitHub 元数据。</span><span data-en="">Snapshot: stars / forks / language / license / pushed_at come from the GitHub API snapshot on 2026-11-20; later changes are not written back. Tags and “fit / not fit” are editorial judgments, not GitHub metadata.</span></div>
+<div class="note"><span data-zh="">不背书：本站只做索引与风险提示，不审计代码、不保证安全、不替你做许可判断。仓库脚本与模型权重请自行审查。</span><span data-en="">No endorsement: this site only indexes and flags risks; it does not audit code, guarantee security or make license decisions for you. Review repository scripts and model weights yourself.</span></div>
+</div>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span>
+<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
+</nav>
+<nav aria-label="Legal and corrections" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
+</nav>
+</div>
+</footer>
+<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
+<a aria-current="page" href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
+<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
+<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
+</nav>
+</body>
+</html>
