@@ -215,12 +215,18 @@
   <url><loc>https://oss.specul.com/repos/inferrax.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/repos/braintoken.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/repos/exfold.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/actual-cpp.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/chonk-cpp.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/ling-harness.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/agent-reach.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/en/about.html</loc></url>
   <url><loc>https://oss.specul.com/en/all.html</loc></url>
   <url><loc>https://oss.specul.com/en/compare.html</loc></url>
   <url><loc>https://oss.specul.com/en/</loc></url>
   <url><loc>https://oss.specul.com/en/repos/accelerate.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/actual-cpp.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/agensh.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/agent-reach.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/agno.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/aider.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/anythingllm.html</loc></url>
@@ -233,6 +239,7 @@
   <url><loc>https://oss.specul.com/en/repos/c2pa-python.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/candle.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/chattts.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/chonk-cpp.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/chroma.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/cleanlab.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/cline.html</loc></url>
@@ -314,6 +321,7 @@
   <url><loc>https://oss.specul.com/en/repos/libero.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/lighteval.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/lightrag.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/ling-harness.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/litellm.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/litgpt.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/liveact.html</loc></url>
