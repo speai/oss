@@ -1,6 +1,6 @@
 # Specul OSS — Open-source AI tool library
 
-> 196 AI open-source repositories in 7 scenes: agent frameworks, RAG, local inference, multimodal, speech, evaluation, training and fine-tuning. Licence, activity, dependencies, onboarding cost and "not for" are stated. No ranking, no security endorsement.
+> 200 AI open-source repositories in 7 scenes: agent frameworks, RAG, local inference, multimodal, speech, evaluation, training and fine-tuning. Licence, activity, dependencies, onboarding cost and "not for" are stated. No ranking, no security endorsement.
 
 - [Home](https://oss.specul.com/)
 - [All repositories](https://oss.specul.com/all.html)
@@ -215,3 +215,7 @@
 - [Agensh](https://oss.specul.com/repos/agensh.html) — 微软研究院的去中心化自组织多 agent harness：无中央 orchestrator，用 Gitea 共享工作区、Mattermost 消息与改自 DeLM 的共享上下文让 worker 异步领取/验证/合并子任务；论文扩到 1,024 agents，MIT。 Licence: MIT.
 - [FlashCUA + RIL](https://oss.specul.com/repos/flashcua.html) — CMU L3 的实时 computer-use 推理栈：Qwen4-35B-A3B + vLLM + 单卡 B300 做到服务端单步约 100ms；RIL 用 <10 token 的紧凑点击表示替代约 50 token XML，配 7 项工程修复，Apache-2.0。 Licence: Apache-2.0.
 - [StartLux-Prism](https://oss.specul.com/repos/startlux-prism.html) — 原点星辉的决策模型专用推理引擎 v1.1：支持 StartLux-Decision v1/v1.1 AutoThink 4B/9B/27B，Linux + NVIDIA Ampere+；官方称单 H200 int8 短问 19.0ms vs FP8 vLLM 53.1ms，8×H200 237.8 req/s。注意源码可用许可 + MITNC 条款，非 OSI 开源。 Licence: 见仓库.
+- [t3os](https://oss.specul.com/repos/t3os.html) — 给 AI coding agent 用的无头 Ubuntu 26.04 Server 镜像：预装 Claude Code、Codex、T3 Code，MIT；作者自报 top 4 编程模型机器类重复错误从 33→约 10 次/100 次，纯 SSH、免密 sudo、自动重启；早期 alpha，安装抹盘且无磁盘加密。 Licence: MIT.
+- [Inferrax](https://oss.specul.com/repos/inferrax.html) — Rust + Metal 4.1 的 macOS 本地推理/服务引擎（MIT，仅推理）：不依赖 Python、MLX runtime 或 llama.cpp；README 示例用 MXFP4 + expert-cap 19g 把磁盘 46.55 GiB 的 Mistral-Large-5-95B-A7B 放进约 23 GiB 统一内存、零 swap，32–36 GiB Mac 可启动。 Licence: 见仓库.
+- [BrainToken](https://oss.specul.com/repos/braintoken.html) — 北京智源 Brain-Inspired Group 的统一神经数据 tokenizer（Apache-2.0，为 BrainMU 1.0 准备）：人类 785M、猴 783M、鼠 717M、行为 650M 四个模型共用一套离散 token 架构，覆盖单神经元 spike 到 EEG/iEEG/MEG/fNIRS/fMRI 共 8 类模态；系统评测进行中、技术报告待发。 Licence: Apache-2.0.
+- [ExFold](https://oss.specul.com/repos/exfold.html) — 小红书/南科大/北大/上海交大的训练无关 MoE 加速（AAAI 2027，Apache-2.0）：Unified Expert Folding 把被忽略的路由专家折叠进保留专家，覆盖 prefill/decode 并提供 vLLM 集成；README 报告 Qwen3 prefill 最高 5.3× / decode 2.45×、DeepSeek-V4-Flash 1.27× / 1.88×，P3+D128 保留 99.32% 平均质量。 Licence: Apache-2.0.
