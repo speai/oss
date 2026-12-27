@@ -1,6 +1,6 @@
 # 开源 AI 工具库
 
-> 200 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
+> 204 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
 
 - [首页](https://oss.specul.com/)
 - [全部仓库](https://oss.specul.com/all.html)
@@ -221,3 +221,7 @@
 - [Inferrax](https://oss.specul.com/repos/inferrax.html) — Rust + Metal 4.1 的 macOS 本地推理/服务引擎（MIT，仅推理）：不依赖 Python、MLX runtime 或 llama.cpp；README 示例用 MXFP4 + expert-cap 19g 把磁盘 46.55 GiB 的 Mistral-Large-5-95B-A7B 放进约 23 GiB 统一内存、零 swap，32–36 GiB Mac 可启动。 许可 见仓库。
 - [BrainToken](https://oss.specul.com/repos/braintoken.html) — 北京智源 Brain-Inspired Group 的统一神经数据 tokenizer（Apache-2.0，为 BrainMU 1.0 准备）：人类 785M、猴 783M、鼠 717M、行为 650M 四个模型共用一套离散 token 架构，覆盖单神经元 spike 到 EEG/iEEG/MEG/fNIRS/fMRI 共 8 类模态；系统评测进行中、技术报告待发。 许可 Apache-2.0。
 - [ExFold](https://oss.specul.com/repos/exfold.html) — 小红书/南科大/北大/上海交大的训练无关 MoE 加速（AAAI 2027，Apache-2.0）：Unified Expert Folding 把被忽略的路由专家折叠进保留专家，覆盖 prefill/decode 并提供 vLLM 集成；README 报告 Qwen3 prefill 最高 5.3× / decode 2.45×、DeepSeek-V4-Flash 1.27× / 1.88×，P3+D128 保留 99.32% 平均质量。 许可 Apache-2.0。
+- [actual-cpp](https://oss.specul.com/repos/actual-cpp.html) — Actual Computer 开源的 MIT 版 llama.cpp 分支，随 Actual 客户端跑在 Apple Silicon Mac、DGX Spark、消费级 NVIDIA 卡与源码构建的 ROCm/CPU 上；新增 CUDA/Metal 内核、按序列分块的共享 KV 缓存、跨槽位预填充调度与 `--fit-strict` 严格内存适配。官方博客在 DGX Spark（Qwen3.8-27B Q4_K_M）自测：250K 续问首 token 1.79s 对 2.10s（-15%），16 路 92 对 73 tok/s，4K 提示吞吐平均 +28%。 许可 MIT。
+- [chonk.cpp](https://oss.specul.com/repos/chonk-cpp.html) — 基于 llama.cpp 的稀疏 MoE CUDA（另支持 Vulkan）补丁/引擎（MIT，约 381 stars）：单张 24GB RTX 3090 配合 64GB 系统内存运行 NemoChonk-Nano-95B-A7B（权重 49.7GiB），作者自报 4K 输入 107.92 tok/s；v2.4.0 于 2026-12-25 发布，称 Day-0 支持 Hy4.1-flash 220B 与 DFly2.1。 许可 MIT。
+- [Ling-Harness](https://oss.specul.com/repos/ling-harness.html) — 蚂蚁 inclusionAI 的长时间终端编码 Agent 运行时（MIT，v1.0.0 2026-12-24 发布，pi 衍生）：确定性退化输出恢复、保真上下文压缩（任务锚定/摘要保留原文/工具输出保留首尾）、引导式探索→复现→修复→验证、可选只读独立验证循环与并行子 Agent；自带 macOS/Linux/Windows（x64/arm64）运行时二进制，免 Node.js；支持交互、无头、RPC、SDK。无内置文件/进程/网络/凭证权限系统，需容器或沙箱；无自家遥测。 许可 MIT。
+- [Agent-Reach](https://oss.specul.com/repos/agent-reach.html) — 让 AI Agent 搜索与读取社交/内容平台的 MIT 开源 CLI/MCP 工具（约 125.9k stars / 11.4k forks）：开源版覆盖 B 站、V2EX、GitHub、YouTube、网页（默认）与小红书、雪球、BOSS 直聘、小宇宙、Reddit（可选）、Twitter/Instagram（实验）共 12 个渠道；可搜帖、读正文与评论、拉字幕/转写、读 GitHub issue/PR；登录态只留本机、只读不发帖。勿安装 PyPI 同名无关包，按仓库 install.md 安装。 许可 MIT。
