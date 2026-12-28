@@ -219,6 +219,8 @@
   <url><loc>https://oss.specul.com/repos/chonk-cpp.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/repos/ling-harness.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/repos/agent-reach.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/fermion-collider.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/blood-browser.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/en/about.html</loc></url>
   <url><loc>https://oss.specul.com/en/all.html</loc></url>
   <url><loc>https://oss.specul.com/en/compare.html</loc></url>
@@ -234,6 +236,7 @@
   <url><loc>https://oss.specul.com/en/repos/autogen.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/autogpt.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/axolotl.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/blood-browser.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/braintoken.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/browser-use.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/c2pa-python.html</loc></url>
@@ -274,6 +277,7 @@
   <url><loc>https://oss.specul.com/en/repos/f5-tts.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/faster-whisper.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/fastmcp.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/fermion-collider.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/fiftyone.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/firecrawl.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/fish-speech.html</loc></url>
@@ -437,11 +441,11 @@
   <url><loc>https://oss.specul.com/en/scenes/safety-governance.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/speech-audio.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/training-finetune.html</loc></url>
-  <url><loc>https://oss.specul.com/deep-reads/eval-harness-design.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://oss.specul.com/deep-reads/</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://oss.specul.com/deep-reads/rag-stack-components.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://oss.specul.com/en/2026.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://oss.specul.com/en/deep-reads/eval-harness-design.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://oss.specul.com/en/deep-reads/</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://oss.specul.com/en/deep-reads/rag-stack-components.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
+  <url><loc>https://oss.specul.com/deep-reads/eval-harness-design.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://oss.specul.com/deep-reads/</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://oss.specul.com/deep-reads/rag-stack-components.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://oss.specul.com/en/2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://oss.specul.com/en/deep-reads/eval-harness-design.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://oss.specul.com/en/deep-reads/</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://oss.specul.com/en/deep-reads/rag-stack-components.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
 </urlset>
