@@ -17,12 +17,12 @@
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="/brand.js?v=ce12874e790f"></script>
-<link href="/brand.css?v=ce12874e790f" rel="stylesheet"/>
+<script defer="" src="/brand.js?v=56a95f790cbd"></script>
+<link href="/brand.css?v=56a95f790cbd" rel="stylesheet"/>
 <link href="/site.css?v=376d37211798" rel="stylesheet"/>
 <link href="/oss.css?v=792ed834fad8" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Embodied AI, Robotics & Simulation | OSS","description":"From VLA foundation models to simulators and robot SDKs: decide where the policy runs, where data comes from and who owns safety.","url":"https://oss.specul.com/en/scenes/embodied.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<meta content="Embodied AI, Robotics &amp; Simulation | OSS" name="twitter:title"/><meta content="From VLA foundation models to simulators and robot SDKs: decide where the policy runs, where data comes from and who owns safety." name="twitter:description"/><link href="https://oss.specul.com/scenes/embodied.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/scenes/embodied.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/embodied.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../brand-compat.css?v=2da744eac879"/>
+<meta content="Embodied AI, Robotics &amp; Simulation | OSS" name="twitter:title"/><meta content="From VLA foundation models to simulators and robot SDKs: decide where the policy runs, where data comes from and who owns safety." name="twitter:description"/><link href="https://oss.specul.com/scenes/embodied.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/scenes/embodied.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/embodied.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../brand-compat.css?v=44cdda67decc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main">Skip to main content</a>
@@ -98,14 +98,26 @@
 </header>
 <div class="hero-actions">
 <a class="btn primary" href="/en/all.html?scene=embodied">See all in this scene →</a>
-<a class="btn" href="/en/compare.html?ids=mujoco,genesis,openvla">Compare first 3</a>
+<a class="btn" href="/en/compare.html?ids=lerobot,mujoco,genesis">Compare first 3</a>
 <a class="btn" href="../index.html">Home</a>
 </div>
-<div class="stats"><div><b>11</b><span>selected repos</span></div><div><b>For robot learning, VLA and simulation teams; pure software agent readers can skip.</b><span>Who it is for</span></div></div>
+<div class="stats"><div><b>12</b><span>selected repos</span></div><div><b>For robot learning, VLA and simulation teams; pure software agent readers can skip.</b><span>Who it is for</span></div></div>
 <div class="section-head"><h2>How to choose</h2></div>
 <div class="note">• Start and real-robot data: LeRobot; policies: OpenVLA, Octo, OpenPI.<br/>• Simulation: MuJoCo, Genesis, Isaac Lab, ManiSkill, LIBERO.<br/>• Check official robot SDKs (e.g. Unitree SDK2) per platform.<br/><b>Not for: </b>Simulation success is not real-world safety; add limits, e-stops and human takeover before open environments.</div>
-<div class="section-head"><h2>11 repos</h2><span class="sub">Ordered by onboarding, not stars</span></div>
-<div class="repo-grid"><article class="repo-card" data-id="mujoco" data-lang="—" data-license="permissive" data-scene="embodied" data-search="mujoco deepmind 维护的物理仿真引擎，常用于机器人控制、强化学习与接触动力学研究。（官方仓库描述：multi-joint dynamics with contact. a general purpose physics simulator.） c++ apache-2.0 机器人、具身与仿真" data-tier="prod">
+<div class="section-head"><h2>12 repos</h2><span class="sub">Ordered by onboarding, not stars</span></div>
+<div class="repo-grid"><article class="repo-card" data-id="lerobot" data-lang="Python" data-license="permissive" data-scene="embodied" data-search="lerobot hugging face 的机器人端到端学习库：统一数据集、策略模型与真实/仿真机器人接口，把具身智能流程开源化。 python apache-2.0 机器人 具身智能" data-tier="prod">
+<div class="repo-top"><span class="badge">Embodied AI, Robotics &amp; Simulation</span><span class="badge tier-prod">Production</span></div>
+<h3 class="repo-name"><a href="/en/repos/lerobot.html">LeRobot</a></h3>
+<p class="repo-owner">huggingface / lerobot</p>
+<p>Hugging Face’s end-to-end robot learning library: unified datasets, policies and real/sim robot interfaces for open embodied AI.</p>
+<dl class="repo-facts">
+<div><dt>Language</dt><dd>Python</dd></div>
+<div><dt>License</dt><dd>Apache-2.0</dd></div>
+<div><dt>Stars</dt><dd>29.3k</dd></div>
+<div><dt>Latest updates</dt><dd>2026-12-06</dd></div>
+</dl>
+<a class="repo-link" href="/en/repos/lerobot.html">View repo card →</a>
+</article><article class="repo-card" data-id="mujoco" data-lang="—" data-license="permissive" data-scene="embodied" data-search="mujoco deepmind 维护的物理仿真引擎，常用于机器人控制、强化学习与接触动力学研究。（官方仓库描述：multi-joint dynamics with contact. a general purpose physics simulator.） c++ apache-2.0 机器人、具身与仿真" data-tier="prod">
 <div class="repo-top"><span class="badge">Embodied AI, Robotics &amp; Simulation</span><span class="badge tier-prod">Production</span></div>
 <h3 class="repo-name"><a href="/en/repos/mujoco.html">mujoco</a></h3>
 <p class="repo-owner">google-deepmind / mujoco</p>
@@ -239,14 +251,14 @@
 <a class="repo-link" href="/en/repos/opendm.html">View repo card →</a>
 </article></div>
 <div class="section-head"><h2>Side by side</h2><span class="sub">Licence, language, activity, fit / not fit</span></div>
-<div class="compare-wrap"><table class="compare-table"><thead><tr><th>Field</th><th><a href="/en/repos/mujoco.html">mujoco</a></th><th><a href="/en/repos/genesis.html">genesis-world</a></th><th><a href="/en/repos/openvla.html">openvla</a></th><th><a href="/en/repos/octo.html">octo</a></th><th><a href="/en/repos/openpi.html">openpi</a></th><th><a href="/en/repos/habitat-lab.html">habitat-lab</a></th><th><a href="/en/repos/maniskill.html">ManiSkill</a></th><th><a href="/en/repos/robosuite.html">robosuite</a></th><th><a href="/en/repos/isaaclab.html">IsaacLab</a></th><th><a href="/en/repos/libero.html">LIBERO</a></th><th><a href="/en/repos/opendm.html">OpenDM</a></th></tr></thead><tbody>
-<tr><td>Starting tier</td><td>Production</td><td>Lightweight</td><td>Lightweight</td><td>Lightweight</td><td>Lightweight</td><td>Production</td><td>Lightweight</td><td>Production</td><td>Scale / performance</td><td>Lightweight</td><td>Local-first</td></tr>
-<tr><td>Language</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td>Licence</td><td>Apache-2.0</td><td>Apache-2.0</td><td>MIT</td><td>MIT</td><td>Apache-2.0</td><td>MIT</td><td>Apache-2.0</td><td>见仓库</td><td>见仓库</td><td>MIT</td><td>Apache-2.0</td></tr>
-<tr><td>Stars</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td>Last push</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td>Fit</td><td>DeepMind-maintained physics engine widely used for robot control, reinforcement learning and contact dynamics.</td><td>Generative physics engine for embodied AI emphasising large-batch simulation speed and multi-physics support.</td><td>Open vision-language-action foundation models and code for robot manipulation research and fine-tuning.</td><td>Generalist robot policy models and training code with multi-robot observations and instruction conditioning.</td><td>Physical Intelligence open VLA models and training/inference tooling (π series) for general robot control research.</td><td>Embodied AI platform for training and evaluating navigation, rearrangement and interaction tasks.</td><td>SAPIEN-based robot manipulation benchmark and simulator with GPU parallelism and visual manipulation tasks.</td><td>Modular robot manipulation simulation framework with standard environments, controllers and demo interfaces.</td><td>Robot learning framework built on Isaac Sim with GPU-parallel environments, sensor simulation and training pipelines.</td><td>Robot manipulation benchmark for lifelong learning and generalisation with multi-task demos and eval protocols.</td><td>An Apache-2.0 5.4B robot foundation model that runs Thinking on one 4090 has a low reproduction bar.</td></tr>
-<tr><td>Not for</td><td>Teams needing photoreal rendering or a full cloud simulation platform need extra tooling.</td><td>Projects needing certified simulation accuracy with established commercial engines.</td><td>Teams deploying straight to real robots without matching hardware or data.</td><td>Fixed scripted arm control where no learned policy is needed.</td><td>Expecting plug-and-play performance in any environment.</td><td>Tabletop manipulation teams not working on scene-level navigation.</td><td>Production tuning that needs real contact calibration, not visual benchmarks.</td><td>Beginners without MuJoCo basics who do not want to read configs.</td><td>CPU-only small experiments without NVIDIA RTX hardware.</td><td>Treating benchmark scores as proof of generalisation in real homes.</td><td>Treating author claims as independent evaluation: real-world tasks are concentrated (0/29 cloth folding, 0/10 long-horizon dual-arm) and cross-embodiment falls to 23.08%.</td></tr>
+<div class="compare-wrap"><table class="compare-table"><thead><tr><th>Field</th><th><a href="/en/repos/lerobot.html">LeRobot</a></th><th><a href="/en/repos/mujoco.html">mujoco</a></th><th><a href="/en/repos/genesis.html">genesis-world</a></th><th><a href="/en/repos/openvla.html">openvla</a></th><th><a href="/en/repos/octo.html">octo</a></th><th><a href="/en/repos/openpi.html">openpi</a></th><th><a href="/en/repos/habitat-lab.html">habitat-lab</a></th><th><a href="/en/repos/maniskill.html">ManiSkill</a></th><th><a href="/en/repos/robosuite.html">robosuite</a></th><th><a href="/en/repos/isaaclab.html">IsaacLab</a></th><th><a href="/en/repos/libero.html">LIBERO</a></th><th><a href="/en/repos/opendm.html">OpenDM</a></th></tr></thead><tbody>
+<tr><td>Starting tier</td><td>Production</td><td>Production</td><td>Lightweight</td><td>Lightweight</td><td>Lightweight</td><td>Lightweight</td><td>Production</td><td>Lightweight</td><td>Production</td><td>Scale / performance</td><td>Lightweight</td><td>Local-first</td></tr>
+<tr><td>Language</td><td>Python</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Licence</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td><td>MIT</td><td>MIT</td><td>Apache-2.0</td><td>MIT</td><td>Apache-2.0</td><td>见仓库</td><td>见仓库</td><td>MIT</td><td>Apache-2.0</td></tr>
+<tr><td>Stars</td><td>29.3k</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Last push</td><td>2026-12-06</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Fit</td><td>Covers data collection, training, evaluation and deployment.</td><td>DeepMind-maintained physics engine widely used for robot control, reinforcement learning and contact dynamics.</td><td>Generative physics engine for embodied AI emphasising large-batch simulation speed and multi-physics support.</td><td>Open vision-language-action foundation models and code for robot manipulation research and fine-tuning.</td><td>Generalist robot policy models and training code with multi-robot observations and instruction conditioning.</td><td>Physical Intelligence open VLA models and training/inference tooling (π series) for general robot control research.</td><td>Embodied AI platform for training and evaluating navigation, rearrangement and interaction tasks.</td><td>SAPIEN-based robot manipulation benchmark and simulator with GPU parallelism and visual manipulation tasks.</td><td>Modular robot manipulation simulation framework with standard environments, controllers and demo interfaces.</td><td>Robot learning framework built on Isaac Sim with GPU-parallel environments, sensor simulation and training pipelines.</td><td>Robot manipulation benchmark for lifelong learning and generalisation with multi-task demos and eval protocols.</td><td>An Apache-2.0 5.4B robot foundation model that runs Thinking on one 4090 has a low reproduction bar.</td></tr>
+<tr><td>Not for</td><td>No robot hardware and no simulation research.</td><td>Teams needing photoreal rendering or a full cloud simulation platform need extra tooling.</td><td>Projects needing certified simulation accuracy with established commercial engines.</td><td>Teams deploying straight to real robots without matching hardware or data.</td><td>Fixed scripted arm control where no learned policy is needed.</td><td>Expecting plug-and-play performance in any environment.</td><td>Tabletop manipulation teams not working on scene-level navigation.</td><td>Production tuning that needs real contact calibration, not visual benchmarks.</td><td>Beginners without MuJoCo basics who do not want to read configs.</td><td>CPU-only small experiments without NVIDIA RTX hardware.</td><td>Treating benchmark scores as proof of generalisation in real homes.</td><td>Treating author claims as independent evaluation: real-world tasks are concentrated (0/29 cloth folding, 0/10 long-horizon dual-arm) and cross-embodiment falls to 23.08%.</td></tr>
 </tbody></table></div>
 </div>
 </main>
@@ -276,17 +288,12 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
-<a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
-<a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
-<a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>
-<a href="https://models.specul.com/en/"><span aria-hidden="true" class="ti">▦</span>Models</a>
-<a href="https://demos.specul.com/en/"><span aria-hidden="true" class="ti">▷</span>Demos</a>
-<a aria-current="page" href="https://oss.specul.com/en/"><span aria-hidden="true" class="ti">▧</span>OSS</a>
-<a href="https://hardware.specul.com/en/"><span aria-hidden="true" class="ti">▣</span>Chips</a>
-<a href="https://papers.specul.com/en/"><span aria-hidden="true" class="ti">▥</span>Papers</a>
-<a href="https://chain.specul.com/en/"><span aria-hidden="true" class="ti">◇</span>Chain</a>
-<a data-nav-group="external" href="https://nav.specul.com/en/"><span aria-hidden="true" class="ti">↗</span>Nav</a>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="Quick navigation">
+    <a href="https://specul.com/en/"><span class="ti" aria-hidden="true">◎</span>Home</a>
+    <a href="https://learn.specul.com/en/"><span class="ti" aria-hidden="true">▤</span>Learn</a>
+    <a href="https://tools.specul.com/en/"><span class="ti" aria-hidden="true">◈</span>Tools</a>
+    <a href="https://models.specul.com/en/"><span class="ti" aria-hidden="true">▦</span>Models</a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" aria-label="More (current section is in this menu)" data-current="true"><span class="ti" aria-hidden="true">⋯</span>More</button>
 </nav>
 </body>
 </html>
