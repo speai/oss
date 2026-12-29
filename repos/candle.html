@@ -17,12 +17,12 @@
 <link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="../brand.js?v=ce12874e790f"></script>
-<link href="../brand.css?v=ce12874e790f" rel="stylesheet"/>
+<script defer="" src="../brand.js?v=56a95f790cbd"></script>
+<link href="../brand.css?v=56a95f790cbd" rel="stylesheet"/>
 <link href="../site.css?v=376d37211798" rel="stylesheet"/>
 <link href="../oss.css?v=792ed834fad8" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Candle · 开源 AI 工具库","description":"Candle：Hugging Face 出品的 Rust 极简机器学习框架：无 Python 依赖，可在本地、服务器与浏览器（WASM）跑推理与微调。 许可 Apache-2.0，Rust，21.5k stars（2026-11-20 快照）。","url":"https://oss.specul.com/repos/candle.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link href="https://oss.specul.com/repos/candle.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/repos/candle.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/repos/candle.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=2da744eac879"/>
+<link href="https://oss.specul.com/repos/candle.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/repos/candle.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/repos/candle.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=44cdda67decc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
@@ -117,7 +117,7 @@
 <p><span data-zh="">Apache-2.0；模型权重、数据集各有独立许可，商用前逐项核对。</span><span data-en="">Code is Apache-2.0; model weights, training data and generated content may have separate terms — check each before commercial use.</span></p>
 <p><span data-zh="">开源不等于可商用：GPL / AGPL 有传染性；代码许可、模型许可、生成内容许可要分开看。上线前读仓库 LICENSE 与模型卡，必要时让法务确认。</span><span data-en="">Open source is not automatically commercial-use friendly: GPL / AGPL are copyleft; code, model and output licenses are separate. Read the LICENSE and model card before launch, and involve legal when needed.</span></p>
 <h2><span data-zh="">替代与相邻</span><span data-en="">Alternatives and neighbors</span></h2>
-<ul><li><a href="../repos/llama-cpp.html">llama.cpp</a> — <span data-zh="">本地优先</span><span data-en="">Local-first</span>，<span data-zh="">C/C++ 推理引擎，CPU、Apple Silicon、消费级 GPU 都能跑，量化格式丰富。</span><span data-en="">A C/C++ inference engine that runs on CPUs, Apple Silicon and consumer GPUs, with a wide range of quantisation formats.</span></li><li><a href="../repos/mlc-llm.html">MLC LLM</a> — <span data-zh="">本地优先</span><span data-en="">Local-first</span>，<span data-zh="">基于 TVM 的通用 LLM 编译部署引擎，可把模型编译到 CUDA、ROCm、Metal、Vulkan、WebGPU 等后端。</span><span data-en="">A TVM-based compiler and deployment engine that compiles LLMs to CUDA, ROCm, Metal, Vulkan and WebGPU backends.</span></li></ul>
+<ul><li><a href="../repos/llama-cpp.html">llama.cpp</a> — <span data-zh="">本地优先</span><span data-en="">Local-first</span>，<span data-zh="">C/C++ 推理引擎，CPU、Apple Silicon、消费级 GPU 都能跑，量化格式丰富。</span><span data-en="">A C/C++ inference engine that runs on CPUs, Apple Silicon and consumer GPUs, with a wide range of quantisation formats.</span></li><li><a href="../repos/mlc-llm.html">MLC LLM</a> — <span data-zh="">本地优先</span><span data-en="">Local-first</span>，<span data-zh="">基于 TVM 的通用 LLM 编译部署引擎，可把模型编译到 CUDA、ROCm、Metal、Vulkan、WebGPU 等后端。</span><span data-en="">A TVM-based compiler and deployment engine that compiles LLMs to CUDA, ROCm, Metal, Vulkan and WebGPU backends.</span></li><li><a href="../repos/llamafile.html">llamafile</a> — <span data-zh="">轻量</span><span data-en="">Lightweight</span>，<span data-zh="">把 llama.cpp 与模型权重打包成单个可执行文件，跨 macOS/Windows/Linux/BSD 运行，无需安装 Python。</span><span data-en="">Package llama.cpp and model weights into a single executable that runs on macOS, Windows, Linux and BSD without Python.</span></li></ul>
 <h2><span data-zh="">下一步</span><span data-en="">Next steps</span></h2>
 <ul>
 <li><span data-zh="">打开 GitHub，先读 README、LICENSE、最近 release 与 issue。</span><span data-en="">Open GitHub and read the README, LICENSE, latest release and issues first.</span></li>
@@ -156,17 +156,12 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
-<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
-<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
-<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
-<a href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
-<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
-<a aria-current="page" href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
-<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
-<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
-<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
-<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
+    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
+    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
+    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
+    <a href="https://models.specul.com/"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" data-current="true" data-ui-aria-label-zh="更多（当前栏目在菜单内）" data-ui-aria-label-en="More (current section is in this menu)"><span class="ti" aria-hidden="true">⋯</span><span data-zh>更多</span><span data-en>More</span></button>
 </nav>
 </body>
 </html>
