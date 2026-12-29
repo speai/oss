@@ -1,6 +1,6 @@
 # 开源 AI 工具库
 
-> 206 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
+> 209 个 AI 开源仓库，按 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。不排名、不背书安全。
 
 - [首页](https://oss.specul.com/)
 - [全部仓库](https://oss.specul.com/all.html)
@@ -227,3 +227,6 @@
 - [Agent-Reach](https://oss.specul.com/repos/agent-reach.html) — 让 AI Agent 搜索与读取社交/内容平台的 MIT 开源 CLI/MCP 工具（约 125.9k stars / 11.4k forks）：开源版覆盖 B 站、V2EX、GitHub、YouTube、网页（默认）与小红书、雪球、BOSS 直聘、小宇宙、Reddit（可选）、Twitter/Instagram（实验）共 12 个渠道；可搜帖、读正文与评论、拉字幕/转写、读 GitHub issue/PR；登录态只留本机、只读不发帖。勿安装 PyPI 同名无关包，按仓库 install.md 安装。 许可 MIT。
 - [Fermion Collider](https://oss.specul.com/repos/fermion-collider.html) — Fermion Research 随 Neutrino-2 发布的 Apache-2.0 本地 Agent CLI（基于 Hermes agent）：零依赖，走本地 OpenAI 兼容 API 调用 Neutrino-2，内置 workspace 工具，支持 Python 工具模块（--tool-module）与 stdio MCP 服务器（--mcp-config）；官方称可完全离线、无 API key、无遥测、无订阅。 许可 Apache-2.0。
 - [Blood Browser](https://oss.specul.com/repos/blood-browser.html) — Context.dev 的 MIT 开源无头浏览器：用自研 Blood 语言从零写 HTML/CSS/布局/绘制/JS 引擎，单文件约 26MB，不含 Chromium；支持 CLI/HTTP、Playwright/Puppeteer/Selenium 与 MCP server，输出 HTML/Markdown/截图/PDF/JSON；Linux x64/Arm64、Apple silicon Mac、Docker，Windows x64 实验性。项目自报 933 页爬取 29MB 内存 vs headless Chromium 1,011MB、约 3.8× 快。 许可 MIT。
+- [Duo](https://oss.specul.com/repos/duo.html) — 蚂蚁 inclusionAI 的全双工音视频世界模型开源仓库：支持视频生成、交错式视觉问答与实时双向音视频交互；causal base 154.1GB、4 步蒸馏 2.8GB、FP8 约 47GB；官方 8 卡参考配置每卡加载 107.50GB，3 小时连续交互演示。代码 Apache-2.0；权重 MiniMax H3 Community License，排除欧盟/英国/韩国/美国，达到大型企业营收门槛需单独授权。 许可 见仓库。
+- [OpenDM](https://oss.specul.com/repos/opendm.html) — 原力灵机 Dexmal 的开放机器人基础模型仓库：包含 DM1-Flash 5.4B 权重（基于 Qwen3.5-4B）与 Dexinf 推理容器代码，Apache-2.0；BF16 约 10.8GB、HF 下载约 21.6GB，单张 RTX 4090 24GB 可跑 Thinking/Non-Thinking；作者自报真实世界 178 任务 534 次零样本 62.92%（Thinking）/54.87%（默认 Non-Thinking），跨 8 种本体 78 任务均值 51.1%；SFT/后训练代码 Coming soon。 许可 Apache-2.0。
+- [LLVeriM](https://oss.specul.com/repos/llverim.html) — Mistral Formal 的 Lean 4 形式验证项目：用 Lean 4 给 LLVM IR 写可执行形式语义，供 Lean 端到端验证 LLVM 优化；基于 Lean 4 与 FVM 形式化虚拟机，首个公开工具 LLVM2Lean 0.4.1 仍属 WIP，README 列出 49 个已知错误答案与约 30 个误报未定义行为；Apache-2.0；不接受 PR，欢迎 issue；规划覆盖 arm64 汇编、eBPF、RISC-V 与 JVM 字节码。 许可 Apache-2.0。
