@@ -221,6 +221,9 @@
   <url><loc>https://oss.specul.com/repos/agent-reach.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/repos/fermion-collider.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/repos/blood-browser.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/duo.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/opendm.html</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://oss.specul.com/repos/llverim.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://oss.specul.com/en/about.html</loc></url>
   <url><loc>https://oss.specul.com/en/all.html</loc></url>
   <url><loc>https://oss.specul.com/en/compare.html</loc></url>
@@ -269,6 +272,7 @@
   <url><loc>https://oss.specul.com/en/repos/docling.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/dolma.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/dspy.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/duo.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/dvc.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/earendil-pi.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/evals.html</loc></url>
@@ -334,6 +338,7 @@
   <url><loc>https://oss.specul.com/en/repos/llama-index.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/llamafactory.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/llamafile.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/llverim.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/lm-evaluation-harness.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/lmdeploy.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/localai.html</loc></url>
@@ -366,6 +371,7 @@
   <url><loc>https://oss.specul.com/en/repos/openai-agents.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/openclaw.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/opencode.html</loc></url>
+  <url><loc>https://oss.specul.com/en/repos/opendm.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/openhands.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/openpi.html</loc></url>
   <url><loc>https://oss.specul.com/en/repos/openrlhf.html</loc></url>
