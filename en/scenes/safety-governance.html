@@ -17,12 +17,12 @@
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="/brand.js?v=ce12874e790f"></script>
-<link href="/brand.css?v=ce12874e790f" rel="stylesheet"/>
+<script defer="" src="/brand.js?v=56a95f790cbd"></script>
+<link href="/brand.css?v=56a95f790cbd" rel="stylesheet"/>
 <link href="/site.css?v=376d37211798" rel="stylesheet"/>
 <link href="/oss.css?v=792ed834fad8" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Safety, Guardrails & Governance | OSS","description":"Turn safety from prompt wording into testable input/output filters, red-teaming and provenance evidence.","url":"https://oss.specul.com/en/scenes/safety-governance.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<meta content="Safety, Guardrails &amp; Governance | OSS" name="twitter:title"/><meta content="Turn safety from prompt wording into testable input/output filters, red-teaming and provenance evidence." name="twitter:description"/><link href="https://oss.specul.com/scenes/safety-governance.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/scenes/safety-governance.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/safety-governance.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../brand-compat.css?v=2da744eac879"/>
+<meta content="Safety, Guardrails &amp; Governance | OSS" name="twitter:title"/><meta content="Turn safety from prompt wording into testable input/output filters, red-teaming and provenance evidence." name="twitter:description"/><link href="https://oss.specul.com/scenes/safety-governance.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/scenes/safety-governance.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/safety-governance.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../brand-compat.css?v=44cdda67decc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main">Skip to main content</a>
@@ -101,10 +101,10 @@
 <a class="btn" href="/en/compare.html?ids=guardrails,nemo-guardrails,presidio">Compare first 3</a>
 <a class="btn" href="../index.html">Home</a>
 </div>
-<div class="stats"><div><b>11</b><span>selected repos</span></div><div><b>For teams shipping user-facing AI features that need auditability and compliance evidence.</b><span>Who it is for</span></div></div>
+<div class="stats"><div><b>9</b><span>selected repos</span></div><div><b>For teams shipping user-facing AI features that need auditability and compliance evidence.</b><span>Who it is for</span></div></div>
 <div class="section-head"><h2>How to choose</h2></div>
-<div class="note">• Guardrails: Guardrails AI, NeMo Guardrails, LLM Guard, Presidio.<br/>• Red teaming and evals: garak, PyRIT, promptfoo, DeepEval.<br/>• Provenance and safety: C2PA, PurpleLlama.<br/><b>Not for: </b>Guardrails are not a safety proof; combine with permissions, audit logs and human fallback.</div>
-<div class="section-head"><h2>11 repos</h2><span class="sub">Ordered by onboarding, not stars</span></div>
+<div class="note">• Input/output guardrails: Guardrails AI, NeMo Guardrails, Presidio (PII redaction).<br/>• Red teaming: garak, PyRIT; for an app risk checklist see OWASP Top 10 for LLM Applications.<br/>• Provenance and compliance: C2PA (content credentials), PurpleLlama (Llama Guard / CyberSecEval), LLVeriM (formal verification).<br/><b>Not for: </b>Guardrails are not a safety proof; combine with permissions, audit logs and human fallback.</div>
+<div class="section-head"><h2>9 repos</h2><span class="sub">Ordered by onboarding, not stars</span></div>
 <div class="repo-grid"><article class="repo-card" data-id="guardrails" data-lang="—" data-license="permissive" data-scene="safety-governance" data-search="guardrails 给 llm 输入输出加结构化校验与护栏（pii、越权、格式、范围）的 python 框架。（官方仓库描述：adding guardrails to large language models.） python apache-2.0 安全护栏、红队与合规" data-tier="light">
 <div class="repo-top"><span class="badge">Safety, Guardrails &amp; Governance</span><span class="badge tier-light">Lightweight</span></div>
 <h3 class="repo-name"><a href="/en/repos/guardrails.html">guardrails</a></h3>
@@ -201,30 +201,6 @@
 <div><dt>Latest updates</dt><dd>—</dd></div>
 </dl>
 <a class="repo-link" href="/en/repos/pyrit.html">View repo card →</a>
-</article><article class="repo-card" data-id="evals" data-lang="—" data-license="other" data-scene="safety-governance" data-search="evals 开源评测框架与评测登记库，可用于对比模型行为、回归与安全相关评测集。（官方仓库描述：evals is a framework for evaluating llms and llm systems, and an open-source registry of benchmarks.） python other" data-tier="light">
-<div class="repo-top"><span class="badge">Safety, Guardrails &amp; Governance</span><span class="badge tier-light">Lightweight</span></div>
-<h3 class="repo-name"><a href="/en/repos/evals.html">evals</a></h3>
-<p class="repo-owner">openai / evals</p>
-<p>Open evaluation framework and registry for comparing model behaviour, regressions and safety-related eval sets. (Official repo description: Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.)</p>
-<dl class="repo-facts">
-<div><dt>Language</dt><dd>—</dd></div>
-<div><dt>License</dt><dd>见仓库</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>Latest updates</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="/en/repos/evals.html">View repo card →</a>
-</article><article class="repo-card" data-id="helm" data-lang="—" data-license="permissive" data-scene="safety-governance" data-search="helm 斯坦福 crfm 的 holistic evaluation of language models 框架，按多维度（准确性、鲁棒性、公平性、偏见等）系统评测模型。（官方仓库描述：holistic evaluation of language models (helm) is an open source python framework created by the center for research on foundation models (crfm) at stanford.） python apache-2.0" data-tier="prod">
-<div class="repo-top"><span class="badge">Safety, Guardrails &amp; Governance</span><span class="badge tier-prod">Production</span></div>
-<h3 class="repo-name"><a href="/en/repos/helm.html">helm</a></h3>
-<p class="repo-owner">stanford-crfm / helm</p>
-<p>Stanford CRFM Holistic Evaluation of Language Models framework evaluating accuracy, robustness, fairness, bias and more. (Official repo description: Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford.)</p>
-<dl class="repo-facts">
-<div><dt>Language</dt><dd>—</dd></div>
-<div><dt>License</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>Latest updates</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="/en/repos/helm.html">View repo card →</a>
 </article><article class="repo-card" data-id="llverim" data-lang="—" data-license="permissive" data-scene="safety-governance" data-search="llverim mistral formal 的 lean 4 形式验证项目：用 lean 4 给 llvm ir 写可执行形式语义，供 lean 端到端验证 llvm 优化；基于 lean 4 与 fvm 形式化虚拟机，首个公开工具 llvm2lean 0.4.1 仍属 wip，readme 列出 49 个已知错误答案与约 30 个误报未定义行为；apache-2.0；不接受 pr，欢迎 issue；规划覆盖 arm64 汇编、ebpf、risc-v 与 jvm 字节码。 apache-2.0 lean 4 formal verification llvm ir fvm mistral formal" data-tier="niche">
 <div class="repo-top"><span class="badge">Safety, Guardrails &amp; Governance</span><span class="badge tier-niche">Niche</span></div>
 <h3 class="repo-name"><a href="/en/repos/llverim.html">LLVeriM</a></h3>
@@ -239,14 +215,14 @@
 <a class="repo-link" href="/en/repos/llverim.html">View repo card →</a>
 </article></div>
 <div class="section-head"><h2>Side by side</h2><span class="sub">Licence, language, activity, fit / not fit</span></div>
-<div class="compare-wrap"><table class="compare-table"><thead><tr><th>Field</th><th><a href="/en/repos/guardrails.html">guardrails</a></th><th><a href="/en/repos/nemo-guardrails.html">Guardrails</a></th><th><a href="/en/repos/presidio.html">presidio</a></th><th><a href="/en/repos/garak.html">garak</a></th><th><a href="/en/repos/purplellama.html">PurpleLlama</a></th><th><a href="/en/repos/c2pa-python.html">c2pa-python</a></th><th><a href="/en/repos/www-project-top-10-for-large-language-model-applications.html">www-project-top-10-for-large-language-model-applications</a></th><th><a href="/en/repos/pyrit.html">PyRIT</a></th><th><a href="/en/repos/evals.html">evals</a></th><th><a href="/en/repos/helm.html">helm</a></th><th><a href="/en/repos/llverim.html">LLVeriM</a></th></tr></thead><tbody>
-<tr><td>Starting tier</td><td>Lightweight</td><td>Production</td><td>Production</td><td>Lightweight</td><td>Production</td><td>Lightweight</td><td>Niche</td><td>Production</td><td>Lightweight</td><td>Production</td><td>Niche</td></tr>
-<tr><td>Language</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td>Licence</td><td>Apache-2.0</td><td>见仓库</td><td>MIT</td><td>Apache-2.0</td><td>见仓库</td><td>Apache-2.0</td><td>见仓库</td><td>MIT</td><td>见仓库</td><td>Apache-2.0</td><td>Apache-2.0</td></tr>
-<tr><td>Stars</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td>Last push</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td>Fit</td><td>Python framework adding structured validators and guardrails (PII, scope, format) to LLM inputs and outputs.</td><td>Conversational rails that constrain LLM app behaviour across input, output, retrieval and dialogue.</td><td>Microsoft open PII detection and de-identification for text and images.</td><td>LLM red-teaming and vulnerability scanner organising probes, attacks and detectors into reproducible runs.</td><td>Meta open LLM safety projects covering input/output safeguards, jailbreak evals and code/cyber risks.</td><td>Python tooling for C2PA content credentials to read and write provenance manifests.</td><td>Official OWASP Top 10 for LLM Applications repository for pre-launch risk checklists.</td><td>Microsoft open risk-identification and red-teaming toolkit for automated campaigns, attack strategies and risk assessment.</td><td>Open evaluation framework and registry for comparing model behaviour, regressions and safety-related eval sets.</td><td>Stanford CRFM Holistic Evaluation of Language Models framework evaluating accuracy, robustness, fairness, bias and more.</td><td>LLVM optimisations are a key compiler-correctness trust boundary and executable Lean semantics are rare; LLVeriM gives compiler and translation validation a Lean 4 base.</td></tr>
-<tr><td>Not for</td><td>Teams treating guardrails as a safety proof without permissions or audit.</td><td>Latency-critical embedded use where even rule matching is too heavy.</td><td>Formal anonymisation certification requires more than detection.</td><td>Treating a single scan as proof that a model is safe.</td><td>Users expecting a turnkey guarantee without reading each sub-project licence and scope.</td><td>Provenance manifests prove declared origin, not that the content is true.</td><td>Treating it as the only compliance basis; it is a risk list, not law.</td><td>Teams treating automated red-teaming as a compliance substitute.</td><td>Teams without eval design that only look at a single score.</td><td>Single-task micro-evals that do not need multi-axis reports.</td><td>Not a production compliance proof: semantics are incomplete, LLVM2Lean 0.4.1 has 49 known wrong answers and about 30 false UB reports, and no real LLVM pass is proved end to end.</td></tr>
+<div class="compare-wrap"><table class="compare-table"><thead><tr><th>Field</th><th><a href="/en/repos/guardrails.html">guardrails</a></th><th><a href="/en/repos/nemo-guardrails.html">Guardrails</a></th><th><a href="/en/repos/presidio.html">presidio</a></th><th><a href="/en/repos/garak.html">garak</a></th><th><a href="/en/repos/purplellama.html">PurpleLlama</a></th><th><a href="/en/repos/c2pa-python.html">c2pa-python</a></th><th><a href="/en/repos/www-project-top-10-for-large-language-model-applications.html">www-project-top-10-for-large-language-model-applications</a></th><th><a href="/en/repos/pyrit.html">PyRIT</a></th><th><a href="/en/repos/llverim.html">LLVeriM</a></th></tr></thead><tbody>
+<tr><td>Starting tier</td><td>Lightweight</td><td>Production</td><td>Production</td><td>Lightweight</td><td>Production</td><td>Lightweight</td><td>Niche</td><td>Production</td><td>Niche</td></tr>
+<tr><td>Language</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Licence</td><td>Apache-2.0</td><td>见仓库</td><td>MIT</td><td>Apache-2.0</td><td>见仓库</td><td>Apache-2.0</td><td>见仓库</td><td>MIT</td><td>Apache-2.0</td></tr>
+<tr><td>Stars</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Last push</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Fit</td><td>Python framework adding structured validators and guardrails (PII, scope, format) to LLM inputs and outputs.</td><td>Conversational rails that constrain LLM app behaviour across input, output, retrieval and dialogue.</td><td>Microsoft open PII detection and de-identification for text and images.</td><td>LLM red-teaming and vulnerability scanner organising probes, attacks and detectors into reproducible runs.</td><td>Meta open LLM safety projects covering input/output safeguards, jailbreak evals and code/cyber risks.</td><td>Python tooling for C2PA content credentials to read and write provenance manifests.</td><td>Official OWASP Top 10 for LLM Applications repository for pre-launch risk checklists.</td><td>Microsoft open risk-identification and red-teaming toolkit for automated campaigns, attack strategies and risk assessment.</td><td>LLVM optimisations are a key compiler-correctness trust boundary and executable Lean semantics are rare; LLVeriM gives compiler and translation validation a Lean 4 base.</td></tr>
+<tr><td>Not for</td><td>Teams treating guardrails as a safety proof without permissions or audit.</td><td>Latency-critical embedded use where even rule matching is too heavy.</td><td>Formal anonymisation certification requires more than detection.</td><td>Treating a single scan as proof that a model is safe.</td><td>Users expecting a turnkey guarantee without reading each sub-project licence and scope.</td><td>Provenance manifests prove declared origin, not that the content is true.</td><td>Treating it as the only compliance basis; it is a risk list, not law.</td><td>Teams treating automated red-teaming as a compliance substitute.</td><td>Not a production compliance proof: semantics are incomplete, LLVM2Lean 0.4.1 has 49 known wrong answers and about 30 false UB reports, and no real LLVM pass is proved end to end.</td></tr>
 </tbody></table></div>
 </div>
 </main>
@@ -276,17 +252,12 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
-<a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
-<a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
-<a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>
-<a href="https://models.specul.com/en/"><span aria-hidden="true" class="ti">▦</span>Models</a>
-<a href="https://demos.specul.com/en/"><span aria-hidden="true" class="ti">▷</span>Demos</a>
-<a aria-current="page" href="https://oss.specul.com/en/"><span aria-hidden="true" class="ti">▧</span>OSS</a>
-<a href="https://hardware.specul.com/en/"><span aria-hidden="true" class="ti">▣</span>Chips</a>
-<a href="https://papers.specul.com/en/"><span aria-hidden="true" class="ti">▥</span>Papers</a>
-<a href="https://chain.specul.com/en/"><span aria-hidden="true" class="ti">◇</span>Chain</a>
-<a data-nav-group="external" href="https://nav.specul.com/en/"><span aria-hidden="true" class="ti">↗</span>Nav</a>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="Quick navigation">
+    <a href="https://specul.com/en/"><span class="ti" aria-hidden="true">◎</span>Home</a>
+    <a href="https://learn.specul.com/en/"><span class="ti" aria-hidden="true">▤</span>Learn</a>
+    <a href="https://tools.specul.com/en/"><span class="ti" aria-hidden="true">◈</span>Tools</a>
+    <a href="https://models.specul.com/en/"><span class="ti" aria-hidden="true">▦</span>Models</a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" aria-label="More (current section is in this menu)" data-current="true"><span class="ti" aria-hidden="true">⋯</span>More</button>
 </nav>
 </body>
 </html>
