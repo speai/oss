@@ -345,3 +345,67 @@
   .repo-grid { grid-template-columns: 1fr; }
   .oss-search { flex-direction: column; }
 }
+
+/* 怎么选：条件 → 推荐 决策路线板 */
+.dec-board {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 12px 0 16px;
+}
+.dec-row {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) 26px minmax(0, 1.1fr);
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  border: 1px solid var(--line-mid, #d8cfbb);
+  border-left: 3px solid var(--accent, #2453f0);
+  border-radius: 12px;
+  background: var(--bg-panel, #fffdf7);
+  color: var(--ink, #1d1a14);
+}
+.dec-row--tip {
+  grid-template-columns: 34px minmax(0, 1fr);
+  border-left-color: var(--amber, #d99a2b);
+}
+.dec-idx {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--ink-dim, #6b6353);
+  font-variant-numeric: tabular-nums;
+}
+.dec-if {
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+.dec-arrow {
+  color: var(--accent, #2453f0);
+  font-size: 18px;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1;
+}
+.dec-pick {
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 800;
+  color: var(--accent, #2453f0);
+}
+@media (max-width: 620px) {
+  .dec-row {
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 4px 8px;
+    padding: 10px 12px;
+  }
+  .dec-arrow {
+    grid-column: 2;
+    text-align: left;
+    transform: rotate(90deg);
+    width: 18px;
+    margin: -2px 0;
+  }
+  .dec-pick { grid-column: 2; }
+}
