@@ -455,6 +455,7 @@
   <url><loc>https://oss.specul.com/en/scenes/safety-governance.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/speech-audio.html</loc></url>
   <url><loc>https://oss.specul.com/en/scenes/training-finetune.html</loc></url>
+  <url><loc>https://oss.specul.com/en/trending.html</loc></url>
   <url><loc>https://oss.specul.com/deep-reads/eval-harness-design.html</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
   <url><loc>https://oss.specul.com/deep-reads/</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
   <url><loc>https://oss.specul.com/deep-reads/rag-stack-components.html</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
@@ -462,4 +463,5 @@
   <url><loc>https://oss.specul.com/en/deep-reads/eval-harness-design.html</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
   <url><loc>https://oss.specul.com/en/deep-reads/</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
   <url><loc>https://oss.specul.com/en/deep-reads/rag-stack-components.html</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
+  <url><loc>https://oss.specul.com/trending.html</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
 </urlset>
