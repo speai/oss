@@ -20,7 +20,7 @@
 <script defer="" src="/brand.js?v=ce1d4fefe239"></script>
 <link href="/brand.css?v=ce1d4fefe239" rel="stylesheet"/>
 <link href="/site.css?v=376d37211798" rel="stylesheet"/>
-<link href="/oss.css?v=792ed834fad8" rel="stylesheet"/>
+<link href="/oss.css?v=e1d2242aaaff" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Training & Fine-tuning | OSS","description":"Turn a base model into your own: from single-GPU QLoRA to multi-node RLHF, start with VRAM, parallelism and reproducibility.","url":"https://oss.specul.com/en/scenes/training-finetune.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <meta content="Training &amp; Fine-tuning | OSS" name="twitter:title"/><meta content="Turn a base model into your own: from single-GPU QLoRA to multi-node RLHF, start with VRAM, parallelism and reproducibility." name="twitter:description"/><link href="https://oss.specul.com/scenes/training-finetune.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/scenes/training-finetune.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/training-finetune.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../brand-compat.css?v=44cdda67decc"/>
 </head>
@@ -98,8 +98,9 @@
 <a class="btn" href="../index.html">Home</a>
 </div>
 <div class="stats"><div><b>24</b><span>selected repos</span></div><div><b>For people who need to change model behavior, adapt to a domain or run alignment training; inference-only work does not need this scene.</b><span>Who it is for</span></div></div>
-<div class="section-head"><h2>How to choose</h2></div>
-<div class="note">• 24 GB single GPU, 7B model: start with Unsloth.<br/>• Turn fine-tuning into a reproducible config: Axolotl.<br/>• DPO/PPO/GRPO alignment: start with TRL, scale with verl / OpenRLHF.<br/>• Large-model or multi-node training: DeepSpeed, TorchTitan.<br/>• MoE does not fit locally: KTransformers expert offload.<br/><b>Not for: </b>Do not choose full-parameter training by default; most domain adaptation is served by LoRA/QLoRA. Estimate data volume and eval gain first.</div>
+<div class="section-head"><h2>How to choose</h2><span class="sub">Find your constraint, then the repo</span></div>
+<div class="dec-board"><div class="dec-row"><span class="dec-idx">01</span><div class="dec-if">24 GB single GPU, 7B model</div><span aria-hidden="true" class="dec-arrow">→</span><div class="dec-pick">start with Unsloth.</div></div><div class="dec-row"><span class="dec-idx">02</span><div class="dec-if">Turn fine-tuning into a reproducible config</div><span aria-hidden="true" class="dec-arrow">→</span><div class="dec-pick">Axolotl.</div></div><div class="dec-row"><span class="dec-idx">03</span><div class="dec-if">DPO/PPO/GRPO alignment</div><span aria-hidden="true" class="dec-arrow">→</span><div class="dec-pick">start with TRL, scale with verl / OpenRLHF.</div></div><div class="dec-row"><span class="dec-idx">04</span><div class="dec-if">Large-model or multi-node training</div><span aria-hidden="true" class="dec-arrow">→</span><div class="dec-pick">DeepSpeed, TorchTitan.</div></div><div class="dec-row"><span class="dec-idx">05</span><div class="dec-if">MoE does not fit locally</div><span aria-hidden="true" class="dec-arrow">→</span><div class="dec-pick">KTransformers expert offload.</div></div></div>
+<div class="note"><b>Not for: </b>Do not choose full-parameter training by default; most domain adaptation is served by LoRA/QLoRA. Estimate data volume and eval gain first.</div>
 <div class="section-head"><h2>24 repos</h2><span class="sub">Ordered by onboarding, not stars</span></div>
 <div class="repo-grid"><article class="repo-card" data-id="unsloth" data-lang="Python" data-license="permissive" data-scene="training-finetune" data-search="unsloth qlora/lora 微调加速：用 triton 内核把 7b–70b 模型的显存占用和训练时间压下来。 python apache-2.0 qlora 单卡" data-tier="start">
 <div class="repo-top"><span class="badge">Training &amp; Fine-tuning</span><span class="badge tier-start">Start here</span></div>
