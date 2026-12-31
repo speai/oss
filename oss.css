@@ -1,5 +1,59 @@
 /* OSS 分站组件：场景卡、仓库卡、筛选、对比表 */
 
+/* 2026-12-31 R57：首页首屏 GitHub 雷达横图（左大图右文字，对齐 models 量化选型横图） */
+.oss-radar-spot .ors-inner {
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: clamp(22px, 3vw, 40px); padding: 14px 0 8px;
+}
+.oss-radar-spot .ors-figure {
+  position: relative; display: block; flex: 1 1 520px; max-width: 760px; min-width: 0;
+  border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
+  background: var(--panel); text-decoration: none;
+}
+.oss-radar-spot .ors-figure img {
+  display: block; width: 100%; height: auto; aspect-ratio: 880 / 550;
+  object-fit: contain; transition: transform .35s ease;
+}
+.oss-radar-spot .ors-figure:hover img { transform: scale(1.012); }
+.oss-radar-spot .ors-zoom {
+  position: absolute; right: 12px; bottom: 12px; padding: 6px 11px; border-radius: 999px;
+  background: rgba(15, 13, 22, .82); color: #fff; font-size: 12px; font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, .16); line-height: 1.3; transition: background .2s;
+}
+.oss-radar-spot .ors-figure:hover .ors-zoom { background: var(--brand); color: var(--brand-on); }
+.oss-radar-spot .ors-copy { flex: 1 1 300px; min-width: 0; }
+.oss-radar-spot .ors-kicker {
+  display: inline-block; margin: 0 0 .45em; font-size: 12px; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--cat-teal-ink, var(--brand));
+}
+.oss-radar-spot .ors-copy h2 {
+  margin: 0 0 .55em; font-size: clamp(21px, 2.2vw, 29px); line-height: 1.2; letter-spacing: -.01em;
+}
+.oss-radar-spot .ors-lead { margin: 0 0 13px; color: var(--ink-dim); font-size: 15px; line-height: 1.65; }
+.oss-radar-spot .ors-points { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 7px; }
+.oss-radar-spot .ors-points li {
+  position: relative; padding-left: 15px; font-size: 13px; line-height: 1.58; color: var(--ink-dim);
+}
+.oss-radar-spot .ors-points li::before {
+  content: ""; position: absolute; left: 0; top: .66em; width: 6px; height: 6px;
+  border-radius: 50%; background: var(--brand);
+}
+.oss-radar-spot .ors-points b { color: var(--ink); font-weight: 600; }
+.oss-radar-spot .ors-foot { margin: 0; font-size: 13px; color: var(--ink-dim); line-height: 1.6; }
+.oss-radar-spot .ors-foot a { color: var(--brand); text-decoration: none; font-weight: 600; }
+.oss-radar-spot .ors-foot a:hover { text-decoration: underline; }
+.oss-radar-spot .ors-btn {
+  display: inline-flex; align-items: center; gap: 4px; padding: 7px 13px; border-radius: 999px;
+  background: var(--brand); color: var(--brand-on) !important; font-weight: 700;
+  text-decoration: none; margin-right: 14px;
+}
+.oss-radar-spot .ors-btn:hover { text-decoration: none !important; filter: brightness(1.08); }
+@media (max-width: 880px) {
+  .oss-radar-spot .ors-inner { gap: 16px; }
+  .oss-radar-spot .ors-figure { flex-basis: 100%; max-width: 100%; }
+  .oss-radar-spot .ors-copy h2 { font-size: clamp(20px, 5vw, 26px); }
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
