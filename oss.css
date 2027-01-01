@@ -1,27 +1,75 @@
 /* OSS 分站组件：场景卡、仓库卡、筛选、对比表 */
 
-/* 2026-12-31 R57：首页首屏 GitHub 雷达横图（左大图右文字，对齐 models 量化选型横图） */
+/* 2026-12-31 R58：首页首屏交互式 GitHub 雷达（去 hero；指标/视图/场景筛选 + 排行/气泡） */
+.oss-radar-spot { margin: 2px 0 14px; }
 .oss-radar-spot .ors-inner {
-  display: flex; flex-wrap: wrap; align-items: center;
-  gap: clamp(22px, 3vw, 40px); padding: 14px 0 8px;
+  display: flex; flex-wrap: wrap; align-items: flex-start;
+  gap: clamp(20px, 2.6vw, 36px); padding: 4px 0 6px;
 }
-.oss-radar-spot .ors-figure {
-  position: relative; display: block; flex: 1 1 520px; max-width: 760px; min-width: 0;
-  border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
-  background: var(--panel); text-decoration: none;
+.oss-radar-spot .oss-radar-panel {
+  flex: 1.65 1 560px; max-width: 790px; min-width: 0;
+  border: 1px solid var(--line); border-radius: 16px; background: var(--panel);
+  padding: 12px 14px 10px; box-shadow: 0 8px 24px rgba(0, 0, 0, .06);
 }
-.oss-radar-spot .ors-figure img {
-  display: block; width: 100%; height: auto; aspect-ratio: 880 / 550;
-  object-fit: contain; transition: transform .35s ease;
+.oss-radar-spot .ogr-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.oss-radar-spot .ogr-title { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--ink); letter-spacing: .01em; }
+.oss-radar-spot .ogr-title i { width: 7px; height: 7px; border-radius: 50%; background: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+.oss-radar-spot .ogr-snap { font-size: 11px; color: var(--ink-faint); white-space: nowrap; }
+.oss-radar-spot .ogr-ctrls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-bottom: 7px; }
+.oss-radar-spot .ogr-seg { display: inline-flex; gap: 2px; padding: 2px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg-inset); }
+.oss-radar-spot .ogr-seg button {
+  appearance: none; border: 0; background: transparent; color: var(--ink-dim);
+  padding: 4px 9px; border-radius: 999px; font: inherit; font-size: 11.5px; font-weight: 600;
+  line-height: 1.3; white-space: nowrap; cursor: pointer; transition: background .15s, color .15s;
 }
-.oss-radar-spot .ors-figure:hover img { transform: scale(1.012); }
-.oss-radar-spot .ors-zoom {
-  position: absolute; right: 12px; bottom: 12px; padding: 6px 11px; border-radius: 999px;
-  background: rgba(15, 13, 22, .82); color: #fff; font-size: 12px; font-weight: 600;
-  border: 1px solid rgba(255, 255, 255, .16); line-height: 1.3; transition: background .2s;
+.oss-radar-spot .ogr-seg button:hover { color: var(--ink); }
+.oss-radar-spot .ogr-seg button[aria-pressed="true"] { background: var(--brand); color: var(--brand-on); }
+.oss-radar-spot .ogr-seg button:disabled { opacity: .42; cursor: not-allowed; }
+.oss-radar-spot .ogr-seg button:focus-visible,
+.oss-radar-spot .ogr-chip:focus-visible,
+.oss-radar-spot .ogr-bar:focus-visible { outline: 2px solid var(--brand); outline-offset: 1px; }
+.oss-radar-spot .ogr-scenes { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 8px; }
+.oss-radar-spot .ogr-chip {
+  appearance: none; display: inline-flex; align-items: center; gap: 4px;
+  padding: 3px 8px; border: 1px solid var(--line); border-radius: 999px;
+  background: transparent; color: var(--ink-dim); font: inherit; font-size: 11px; line-height: 1.4;
+  white-space: nowrap; cursor: pointer; transition: border-color .15s, background .15s, color .15s;
 }
-.oss-radar-spot .ors-figure:hover .ors-zoom { background: var(--brand); color: var(--brand-on); }
-.oss-radar-spot .ors-copy { flex: 1 1 300px; min-width: 0; }
+.oss-radar-spot .ogr-chip i { flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--c, var(--brand)); }
+.oss-radar-spot .ogr-chip em { font-style: normal; color: var(--ink-faint); font-size: 10px; font-variant-numeric: tabular-nums; }
+.oss-radar-spot .ogr-chip:hover { border-color: var(--brand); color: var(--ink); }
+.oss-radar-spot .ogr-chip[aria-pressed="true"] { border-color: var(--brand); background: var(--brand-soft); color: var(--ink); }
+.oss-radar-spot .ogr-chip[aria-pressed="true"] em { color: var(--ink-dim); }
+.oss-radar-spot .ogr-summary { margin: 0 0 7px; font-size: 12.5px; font-weight: 600; line-height: 1.5; color: var(--ink); }
+.oss-radar-spot .ogr-stage { min-height: 232px; }
+.oss-radar-spot .ogr-bars { display: flex; flex-direction: column; gap: 2px; }
+.oss-radar-spot .ogr-bar {
+  display: grid; grid-template-columns: 22px minmax(98px, 148px) minmax(0, 1fr) 68px;
+  align-items: center; gap: 8px; padding: 4px 4px; border-radius: 8px;
+  color: var(--ink); text-decoration: none; transition: background .15s;
+}
+.oss-radar-spot .ogr-bar:hover { background: var(--bg-inset); }
+.oss-radar-spot .ogr-rank { font-size: 10.5px; color: var(--ink-faint); font-variant-numeric: tabular-nums; }
+.oss-radar-spot .ogr-who { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
+.oss-radar-spot .ogr-who b { font-size: 12px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.oss-radar-spot .ogr-who small { font-size: 10px; color: var(--ink-faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.oss-radar-spot .ogr-track { display: block; height: 10px; border-radius: 999px; background: var(--bg-inset); overflow: hidden; }
+.oss-radar-spot .ogr-track i { display: block; height: 100%; border-radius: inherit; }
+.oss-radar-spot .ogr-val { font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.oss-radar-spot .ogr-subnote { margin: 5px 0 0; font-size: 10.5px; color: var(--ink-faint); text-align: right; }
+.oss-radar-spot .ogr-empty { padding: 26px 10px; text-align: center; color: var(--ink-dim); font-size: 13px; }
+.oss-radar-spot .ogr-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.oss-radar-spot .ogr-gridline { stroke: var(--line); stroke-width: 1; stroke-dasharray: 2 4; }
+.oss-radar-spot .ogr-axt { fill: var(--ink-faint); font-size: 10.5px; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.oss-radar-spot .ogr-axname { font-family: inherit; font-size: 10.5px; fill: var(--ink-dim); }
+.oss-radar-spot .ogr-pt { cursor: pointer; outline: none; }
+.oss-radar-spot .ogr-pt circle { stroke: var(--panel); stroke-width: 1.5; transition: stroke .15s, stroke-width .15s; }
+.oss-radar-spot .ogr-pt:hover circle,
+.oss-radar-spot .ogr-pt:focus-visible circle { stroke: var(--ink); stroke-width: 2.5; }
+.oss-radar-spot .ogr-plabel { fill: var(--ink); font-size: 11px; font-weight: 600; pointer-events: none; paint-order: stroke; stroke: var(--panel); stroke-width: 3px; stroke-linejoin: round; }
+.oss-radar-spot .ogr-pick { margin: 5px 0 0; min-height: 1.55em; font-size: 11.5px; line-height: 1.55; color: var(--ink-dim); }
+.oss-radar-spot .ogr-note { margin: 6px 0 0; padding-top: 6px; border-top: 1px dashed var(--line); font-size: 11px; line-height: 1.55; color: var(--ink-faint); }
+.oss-radar-spot .ors-copy { flex: 1 1 300px; min-width: 0; padding-top: 4px; }
 .oss-radar-spot .ors-kicker {
   display: inline-block; margin: 0 0 .45em; font-size: 12px; font-weight: 700;
   letter-spacing: .08em; text-transform: uppercase; color: var(--cat-teal-ink, var(--brand));
@@ -49,9 +97,26 @@
 }
 .oss-radar-spot .ors-btn:hover { text-decoration: none !important; filter: brightness(1.08); }
 @media (max-width: 880px) {
-  .oss-radar-spot .ors-inner { gap: 16px; }
-  .oss-radar-spot .ors-figure { flex-basis: 100%; max-width: 100%; }
+  .oss-radar-spot { margin-top: 0; }
+  .oss-radar-spot .ors-inner { gap: 16px; padding-top: 2px; }
+  .oss-radar-spot .oss-radar-panel { flex-basis: 100%; max-width: 100%; padding: 10px 10px 9px; }
+  .oss-radar-spot .ors-copy { flex-basis: 100%; padding-top: 0; }
   .oss-radar-spot .ors-copy h2 { font-size: clamp(20px, 5vw, 26px); }
+}
+@media (max-width: 620px) {
+  .oss-radar-spot .ogr-scenes { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .oss-radar-spot .ogr-scenes::-webkit-scrollbar { display: none; }
+  .oss-radar-spot .ogr-bar { grid-template-columns: 20px minmax(0, 1fr) auto; row-gap: 3px; }
+  .oss-radar-spot .ogr-rank { grid-column: 1; grid-row: 1; }
+  .oss-radar-spot .ogr-who { grid-column: 2; grid-row: 1; flex-direction: row; align-items: baseline; gap: 5px; }
+  .oss-radar-spot .ogr-who small { font-size: 9.5px; }
+  .oss-radar-spot .ogr-val { grid-column: 3; grid-row: 1; font-size: 11px; }
+  .oss-radar-spot .ogr-track { grid-column: 2 / 4; grid-row: 2; height: 6px; }
+  .oss-radar-spot .ogr-seg button { padding: 4px 8px; font-size: 11px; }
+  .oss-radar-spot .ogr-top { flex-wrap: wrap; gap: 2px 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .oss-radar-spot .ogr-seg button, .oss-radar-spot .ogr-chip, .oss-radar-spot .ogr-bar, .oss-radar-spot .ogr-pt circle { transition: none; }
 }
 
 .hero-actions {
