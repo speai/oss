@@ -1,41 +1,42 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>开源 AI 工具库 — 自己拿下来跑 · Specul</title>
-<meta content="213 个 AI 开源仓库，按 Agent、RAG、本地推理、多模态、语音、评测、训练与微调 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。" name="description"/>
-<link href="https://oss.specul.com/" rel="canonical"/>
-<meta content="website" property="og:type"/>
-<meta content="开源 AI 工具库" property="og:site_name"/>
-<meta content="https://oss.specul.com/" property="og:url"/>
-<meta content="开源 AI 工具库 — 自己拿下来跑 · Specul" property="og:title"/>
-<meta content="213 个 AI 开源仓库，按 Agent、RAG、本地推理、多模态、语音、评测、训练与微调 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。" property="og:description"/>
-<meta content="zh_CN" property="og:locale"/>
-<meta content="en_US" property="og:locale:alternate"/>
-<meta content="#16121f" name="theme-color"/>
-<link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
-<link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
-<script defer="" src="brand.js?v=338780e3ba19"></script>
-<link href="brand.css?v=338780e3ba19" rel="stylesheet"/>
-<link href="site.css?v=376d37211798" rel="stylesheet"/>
-<link href="oss.css?v=4977b6b027ca" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"开源 AI 工具库 — 自己拿下来跑 · Specul","description":"213 个 AI 开源仓库，按 Agent、RAG、本地推理、多模态、语音、评测、训练与微调 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。","url":"https://oss.specul.com/","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link href="https://oss.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=1ecd6f666868"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>开源 AI 工具库 — 自己拿下来跑 · Specul</title>
+  <meta name="description" content="213 个 AI 开源仓库，按 Agent、RAG、本地推理、多模态、语音、评测、训练与微调 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。" />
+  <link rel="canonical" href="https://oss.specul.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="开源 AI 工具库" />
+  <meta property="og:url" content="https://oss.specul.com/" />
+  <meta property="og:title" content="开源 AI 工具库 — 自己拿下来跑 · Specul" />
+  <meta property="og:description" content="213 个 AI 开源仓库，按 Agent、RAG、本地推理、多模态、语音、评测、训练与微调 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="theme-color" content="#FFF8EC" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#17100D" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" type="image/png" href="assets/brand/dandelion-favicon-site.png" />
+  <link rel="apple-touch-icon" href="assets/brand/dandelion-apple-touch-site.png" />
+  <script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
+  <script defer src="brand.js?v=4d7fe45087a6"></script>
+  <link rel="stylesheet" href="brand.css?v=4d7fe45087a6" />
+  <link rel="stylesheet" href="site.css?v=376d37211798" />
+  <link rel="stylesheet" href="oss.css?v=0fbfd94f8978" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"开源 AI 工具库 — 自己拿下来跑 · Specul","description":"213 个 AI 开源仓库，按 Agent、RAG、本地推理、多模态、语音、评测、训练与微调 7 个场景整理；写清许可、活跃度、依赖、上手成本与“不适合”。","url":"https://oss.specul.com/","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<link rel="stylesheet" href="brand-compat.css?v=e77f474b249f"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
-<header class="site-header">
-<div class="container site-bar">
-<a class="brand" href="https://specul.com/" title="投机取巧">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="brand-text">
-<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
-</span>
-</a>
-<nav class="nav-links" aria-label="站点导航">
+  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
+  <header class="site-header">
+    <div class="container site-bar">
+      <a class="brand" href="https://specul.com/" title="投机取巧">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
+          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="站点导航">
         <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
         <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
         <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
@@ -45,32 +46,32 @@
         <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
         <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
       </nav>
-<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-<span class="nav-tools">
-<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="Switch to English" class="icon-btn" href="/en/" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
-</span>
-<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+      <span class="nav-tools">
+        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
+      </span>
+      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
-<i></i><i></i><i></i>
-</button>
-</div>
-</header>
-<div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
-<div class="nav-drawer-h">
-<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
-</div>
-<nav class="nav-drawer-list">
+      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </header>
+  <div class="nav-scrim"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
+    <div class="nav-drawer-h">
+      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
+      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
+    </div>
+    <nav class="nav-drawer-list">
       <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
       <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
       <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
@@ -80,237 +81,237 @@
       <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
       <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
     </nav>
-<div class="nav-drawer-foot">
-<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
-</div>
-</aside>
-<main id="main">
+    <div class="nav-drawer-foot">
+      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
+    </div>
+  </aside>
+  <main id="main">
 <div class="container">
-<h1 class="u-sr-only"><span data-zh="">开源 AI</span><span data-en="">Open-source AI</span></h1>
-<section aria-labelledby="oss-radar-title" class="oss-radar-spot">
+<h1 class="u-sr-only"><span data-zh>开源 AI</span><span data-en>Open-source AI</span></h1>
+<section class="oss-radar-spot" aria-labelledby="oss-radar-title">
 <div class="ors-inner">
-<div class="oss-radar-panel" data-oss-radar="">
-<div class="ogr-top"><span class="ogr-title"><i></i><span data-zh="">GitHub 雷达 · 交互图</span><span data-en="">GitHub radar · interactive</span></span><span class="ogr-snap"><span data-zh="">31 个仓库 · 2026-12-30 快照</span><span data-en="">31 repos · 2026-12-30 snapshot</span></span></div>
-<div class="ogr-ctrls">
-<div aria-label="指标" class="ogr-seg" data-ui-aria-label-en="Metric" data-ui-aria-label-zh="指标" role="group"><button aria-pressed="true" data-ogr-metric="delta" type="button"><span data-zh="">新增星数</span><span data-en="">New stars</span></button><button aria-pressed="false" data-ogr-metric="growth" type="button"><span data-zh="">增速</span><span data-en="">Growth</span></button><button aria-pressed="false" data-ogr-metric="total" type="button"><span data-zh="">总星数</span><span data-en="">Total stars</span></button><button aria-pressed="false" data-ogr-metric="velocity" type="button"><span data-zh="">日均新增</span><span data-en="">Stars/day</span></button></div>
-<div aria-label="视图" class="ogr-seg" data-ui-aria-label-en="View" data-ui-aria-label-zh="视图" role="group"><button aria-pressed="true" data-ogr-view="bars" type="button"><span data-zh="">排行</span><span data-en="">Ranking</span></button><button aria-pressed="false" data-ogr-view="bubble" type="button"><span data-zh="">气泡</span><span data-en="">Bubble</span></button></div>
-</div>
-<div aria-label="按场景筛选" class="ogr-scenes" data-ui-aria-label-en="Filter by scene" data-ui-aria-label-zh="按场景筛选" role="group"><button aria-pressed="true" class="ogr-chip" data-ogr-scene="all" type="button"><i style="--c:#2453f0"></i><span data-zh="">全部</span><span data-en="">All</span><em>31</em></button><button aria-pressed="false" class="ogr-chip" data-ogr-scene="agent-frameworks" type="button"><i style="--c:#2453f0"></i><span data-zh="">Agent 框架与编排</span><span data-en="">Agent Frameworks &amp; Orchestration</span><em>13</em></button><button aria-pressed="false" class="ogr-chip" data-ogr-scene="rag-knowledge" type="button"><i style="--c:#25937a"></i><span data-zh="">RAG 与知识库</span><span data-en="">RAG &amp; Knowledge Bases</span><em>2</em></button><button aria-pressed="false" class="ogr-chip" data-ogr-scene="local-inference" type="button"><i style="--c:#8a5cf6"></i><span data-zh="">本地推理与部署</span><span data-en="">Local Inference &amp; Serving</span><em>4</em></button><button aria-pressed="false" class="ogr-chip" data-ogr-scene="multimodal-visual" type="button"><i style="--c:#e85d3f"></i><span data-zh="">多模态与图像视频</span><span data-en="">Multimodal, Image &amp; Video</span><em>4</em></button><button aria-pressed="false" class="ogr-chip" data-ogr-scene="speech-audio" type="button"><i style="--c:#d97706"></i><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span><em>3</em></button><button aria-pressed="false" class="ogr-chip" data-ogr-scene="eval-observability" type="button"><i style="--c:#0e7490"></i><span data-zh="">评测与可观测</span><span data-en="">Evaluation &amp; Observability</span><em>2</em></button><button aria-pressed="false" class="ogr-chip" data-ogr-scene="training-finetune" type="button"><i style="--c:#1f6feb"></i><span data-zh="">训练与微调</span><span data-en="">Training &amp; Fine-tuning</span><em>2</em></button><button aria-pressed="false" class="ogr-chip" data-ogr-scene="data-curation" type="button"><i style="--c:#b45309"></i><span data-zh="">数据清洗、标注与合成</span><span data-en="">Data Curation, Labelling &amp; Synthetic Data</span><em>0</em></button><button aria-pressed="false" class="ogr-chip" data-ogr-scene="safety-governance" type="button"><i style="--c:#c73434"></i><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span><em>0</em></button><button aria-pressed="false" class="ogr-chip" data-ogr-scene="embodied" type="button"><i style="--c:#575043"></i><span data-zh="">机器人、具身与仿真</span><span data-en="">Embodied AI, Robotics &amp; Simulation</span><em>1</em></button></div>
-<p aria-live="polite" class="ogr-summary" data-ogr-summary=""><span data-zh="">按新增排行：全部场景 14 个仓库，firecrawl 以 +21.3k 居首。</span><span data-en="">New stars ranking · all scenes · 14 repos · top: firecrawl +21.3k</span></p>
-<div class="ogr-stage" data-ogr-stage=""><div class="ogr-bars"><a class="ogr-bar" href="https://github.com/firecrawl/firecrawl" rel="noopener" target="_blank" title="firecrawl/firecrawl"><span class="ogr-rank">01</span><span class="ogr-who"><b>firecrawl</b><small>firecrawl</small></span><span class="ogr-track"><i style="width:100%;background:#25937a"></i></span><span class="ogr-val">+21.3k</span></a><a class="ogr-bar" href="https://github.com/deepseek-ai/deepseek-harness" rel="noopener" target="_blank" title="deepseek-ai/deepseek-harness"><span class="ogr-rank">02</span><span class="ogr-who"><b>deepseek-harness</b><small>deepseek-ai</small></span><span class="ogr-track"><i style="width:85.5%;background:#2453f0"></i></span><span class="ogr-val">+18.2k</span></a><a class="ogr-bar" href="https://github.com/Comfy-Org/ComfyUI" rel="noopener" target="_blank" title="comfyanonymous/ComfyUI"><span class="ogr-rank">03</span><span class="ogr-who"><b>ComfyUI</b><small>comfyanonymous</small></span><span class="ogr-track"><i style="width:29.6%;background:#e85d3f"></i></span><span class="ogr-val">+6.3k</span></a><a class="ogr-bar" href="https://github.com/unslothai/unsloth" rel="noopener" target="_blank" title="unslothai/unsloth"><span class="ogr-rank">04</span><span class="ogr-who"><b>unsloth</b><small>unslothai</small></span><span class="ogr-track"><i style="width:28.1%;background:#1f6feb"></i></span><span class="ogr-val">+6.0k</span></a><a class="ogr-bar" href="https://github.com/microsoft/markitdown" rel="noopener" target="_blank" title="microsoft/markitdown"><span class="ogr-rank">05</span><span class="ogr-who"><b>markitdown</b><small>microsoft</small></span><span class="ogr-track"><i style="width:25.2%;background:#25937a"></i></span><span class="ogr-val">+5.4k</span></a><a class="ogr-bar" href="https://github.com/ollama/ollama" rel="noopener" target="_blank" title="ollama/ollama"><span class="ogr-rank">06</span><span class="ogr-who"><b>ollama</b><small>ollama</small></span><span class="ogr-track"><i style="width:20.3%;background:#8a5cf6"></i></span><span class="ogr-val">+4.3k</span></a><a class="ogr-bar" href="https://github.com/openai/whisper" rel="noopener" target="_blank" title="openai/whisper"><span class="ogr-rank">07</span><span class="ogr-who"><b>whisper</b><small>openai</small></span><span class="ogr-track"><i style="width:18.1%;background:#d97706"></i></span><span class="ogr-val">+3.9k</span></a><a class="ogr-bar" href="https://github.com/openclaw/openclaw" rel="noopener" target="_blank" title="openclaw/openclaw"><span class="ogr-rank">08</span><span class="ogr-who"><b>openclaw</b><small>openclaw</small></span><span class="ogr-track"><i style="width:10.4%;background:#2453f0"></i></span><span class="ogr-val">+2.2k</span></a><a class="ogr-bar" href="https://github.com/mlflow/mlflow" rel="noopener" target="_blank" title="mlflow/mlflow"><span class="ogr-rank">09</span><span class="ogr-who"><b>mlflow</b><small>mlflow</small></span><span class="ogr-track"><i style="width:9.2%;background:#0e7490"></i></span><span class="ogr-val">+2.0k</span></a><a class="ogr-bar" href="https://github.com/langfuse/langfuse" rel="noopener" target="_blank" title="langfuse/langfuse"><span class="ogr-rank">10</span><span class="ogr-who"><b>langfuse</b><small>langfuse</small></span><span class="ogr-track"><i style="width:7.5%;background:#0e7490"></i></span><span class="ogr-val">+1.6k</span></a></div><p class="ogr-subnote"><span data-zh="">显示前 10 / 共 14 个 · 按当前指标降序</span><span data-en="">Top 10 of 14 · sorted by the current metric</span></p></div>
-<p class="ogr-note" data-ogr-note=""><span data-zh="">只统计有基线增量的 14 个仓库；16 个新面孔暂无基线，1 个负增量异常不进排行。 快照 2026-12-30 · 基线 2026-11-19~20（约 40 天）· 来源：GitHub REST / Search API · 星数只说明关注度，不代表质量或适合你。</span><span data-en="">Only the 14 repos with a baseline delta; 16 new faces have no baseline and 1 negative-delta anomalies are left out. Snapshot 2026-12-30 · baseline 2026-11-19~20 (~40 days) · source: GitHub REST / Search API · stars measure attention, not quality or fit.</span></p>
+<div class="oss-radar-panel" data-oss-radar>
+  <div class="ogr-top"><span class="ogr-title"><i></i><span data-zh>GitHub 雷达 · 交互图</span><span data-en>GitHub radar · interactive</span></span><span class="ogr-snap"><span data-zh>31 个仓库 · 2026-12-30 快照</span><span data-en>31 repos · 2026-12-30 snapshot</span></span></div>
+  <div class="ogr-ctrls">
+    <div class="ogr-seg" role="group" aria-label="指标" data-ui-aria-label-zh="指标" data-ui-aria-label-en="Metric"><button type="button" data-ogr-metric="delta" aria-pressed="true"><span data-zh>新增星数</span><span data-en>New stars</span></button><button type="button" data-ogr-metric="growth" aria-pressed="false"><span data-zh>增速</span><span data-en>Growth</span></button><button type="button" data-ogr-metric="total" aria-pressed="false"><span data-zh>总星数</span><span data-en>Total stars</span></button><button type="button" data-ogr-metric="velocity" aria-pressed="false"><span data-zh>日均新增</span><span data-en>Stars/day</span></button></div>
+    <div class="ogr-seg" role="group" aria-label="视图" data-ui-aria-label-zh="视图" data-ui-aria-label-en="View"><button type="button" data-ogr-view="bars" aria-pressed="true"><span data-zh>排行</span><span data-en>Ranking</span></button><button type="button" data-ogr-view="bubble" aria-pressed="false"><span data-zh>气泡</span><span data-en>Bubble</span></button></div>
+  </div>
+  <div class="ogr-scenes" role="group" aria-label="按场景筛选" data-ui-aria-label-zh="按场景筛选" data-ui-aria-label-en="Filter by scene"><button type="button" class="ogr-chip" data-ogr-scene="all" aria-pressed="true"><i style="--c:#2F9BD0"></i><span data-zh>全部</span><span data-en>All</span><em>31</em></button><button type="button" class="ogr-chip" data-ogr-scene="agent-frameworks" aria-pressed="false"><i style="--c:#2F9BD0"></i><span data-zh>Agent 框架与编排</span><span data-en>Agent Frameworks &amp; Orchestration</span><em>13</em></button><button type="button" class="ogr-chip" data-ogr-scene="rag-knowledge" aria-pressed="false"><i style="--c:#3FAE5E"></i><span data-zh>RAG 与知识库</span><span data-en>RAG &amp; Knowledge Bases</span><em>2</em></button><button type="button" class="ogr-chip" data-ogr-scene="local-inference" aria-pressed="false"><i style="--c:#8B6CF6"></i><span data-zh>本地推理与部署</span><span data-en>Local Inference &amp; Serving</span><em>4</em></button><button type="button" class="ogr-chip" data-ogr-scene="multimodal-visual" aria-pressed="false"><i style="--c:#FF6B5E"></i><span data-zh>多模态与图像视频</span><span data-en>Multimodal, Image &amp; Video</span><em>4</em></button><button type="button" class="ogr-chip" data-ogr-scene="speech-audio" aria-pressed="false"><i style="--c:#E8941A"></i><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span><em>3</em></button><button type="button" class="ogr-chip" data-ogr-scene="eval-observability" aria-pressed="false"><i style="--c:#2BB3A3"></i><span data-zh>评测与可观测</span><span data-en>Evaluation &amp; Observability</span><em>2</em></button><button type="button" class="ogr-chip" data-ogr-scene="training-finetune" aria-pressed="false"><i style="--c:#4C7FE8"></i><span data-zh>训练与微调</span><span data-en>Training &amp; Fine-tuning</span><em>2</em></button><button type="button" class="ogr-chip" data-ogr-scene="data-curation" aria-pressed="false"><i style="--c:#C97A12"></i><span data-zh>数据清洗、标注与合成</span><span data-en>Data Curation, Labelling &amp; Synthetic Data</span><em>0</em></button><button type="button" class="ogr-chip" data-ogr-scene="safety-governance" aria-pressed="false"><i style="--c:#D6453A"></i><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span><em>0</em></button><button type="button" class="ogr-chip" data-ogr-scene="embodied" aria-pressed="false"><i style="--c:#8B6F5E"></i><span data-zh>机器人、具身与仿真</span><span data-en>Embodied AI, Robotics &amp; Simulation</span><em>1</em></button></div>
+  <p class="ogr-summary" data-ogr-summary aria-live="polite"><span data-zh>按新增排行：全部场景 14 个仓库，firecrawl 以 +21.3k 居首。</span><span data-en>New stars ranking · all scenes · 14 repos · top: firecrawl +21.3k</span></p>
+  <div class="ogr-stage" data-ogr-stage><div class="ogr-bars"><a class="ogr-bar" href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener" title="firecrawl/firecrawl"><span class="ogr-rank">01</span><span class="ogr-who"><b>firecrawl</b><small>firecrawl</small></span><span class="ogr-track"><i style="width:100%;background:#3FAE5E"></i></span><span class="ogr-val">+21.3k</span></a><a class="ogr-bar" href="https://github.com/deepseek-ai/deepseek-harness" target="_blank" rel="noopener" title="deepseek-ai/deepseek-harness"><span class="ogr-rank">02</span><span class="ogr-who"><b>deepseek-harness</b><small>deepseek-ai</small></span><span class="ogr-track"><i style="width:85.5%;background:#2F9BD0"></i></span><span class="ogr-val">+18.2k</span></a><a class="ogr-bar" href="https://github.com/Comfy-Org/ComfyUI" target="_blank" rel="noopener" title="comfyanonymous/ComfyUI"><span class="ogr-rank">03</span><span class="ogr-who"><b>ComfyUI</b><small>comfyanonymous</small></span><span class="ogr-track"><i style="width:29.6%;background:#FF6B5E"></i></span><span class="ogr-val">+6.3k</span></a><a class="ogr-bar" href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener" title="unslothai/unsloth"><span class="ogr-rank">04</span><span class="ogr-who"><b>unsloth</b><small>unslothai</small></span><span class="ogr-track"><i style="width:28.1%;background:#4C7FE8"></i></span><span class="ogr-val">+6.0k</span></a><a class="ogr-bar" href="https://github.com/microsoft/markitdown" target="_blank" rel="noopener" title="microsoft/markitdown"><span class="ogr-rank">05</span><span class="ogr-who"><b>markitdown</b><small>microsoft</small></span><span class="ogr-track"><i style="width:25.2%;background:#3FAE5E"></i></span><span class="ogr-val">+5.4k</span></a><a class="ogr-bar" href="https://github.com/ollama/ollama" target="_blank" rel="noopener" title="ollama/ollama"><span class="ogr-rank">06</span><span class="ogr-who"><b>ollama</b><small>ollama</small></span><span class="ogr-track"><i style="width:20.3%;background:#8B6CF6"></i></span><span class="ogr-val">+4.3k</span></a><a class="ogr-bar" href="https://github.com/openai/whisper" target="_blank" rel="noopener" title="openai/whisper"><span class="ogr-rank">07</span><span class="ogr-who"><b>whisper</b><small>openai</small></span><span class="ogr-track"><i style="width:18.1%;background:#E8941A"></i></span><span class="ogr-val">+3.9k</span></a><a class="ogr-bar" href="https://github.com/openclaw/openclaw" target="_blank" rel="noopener" title="openclaw/openclaw"><span class="ogr-rank">08</span><span class="ogr-who"><b>openclaw</b><small>openclaw</small></span><span class="ogr-track"><i style="width:10.4%;background:#2F9BD0"></i></span><span class="ogr-val">+2.2k</span></a><a class="ogr-bar" href="https://github.com/mlflow/mlflow" target="_blank" rel="noopener" title="mlflow/mlflow"><span class="ogr-rank">09</span><span class="ogr-who"><b>mlflow</b><small>mlflow</small></span><span class="ogr-track"><i style="width:9.2%;background:#2BB3A3"></i></span><span class="ogr-val">+2.0k</span></a><a class="ogr-bar" href="https://github.com/langfuse/langfuse" target="_blank" rel="noopener" title="langfuse/langfuse"><span class="ogr-rank">10</span><span class="ogr-who"><b>langfuse</b><small>langfuse</small></span><span class="ogr-track"><i style="width:7.5%;background:#2BB3A3"></i></span><span class="ogr-val">+1.6k</span></a></div><p class="ogr-subnote"><span data-zh>显示前 10 / 共 14 个 · 按当前指标降序</span><span data-en>Top 10 of 14 · sorted by the current metric</span></p></div>
+  <p class="ogr-note" data-ogr-note><span data-zh>只统计有基线增量的 14 个仓库；16 个新面孔暂无基线，1 个负增量异常不进排行。 快照 2026-12-30 · 基线 2026-11-19~20（约 40 天）· 来源：GitHub REST / Search API · 星数只说明关注度，不代表质量或适合你。</span><span data-en>Only the 14 repos with a baseline delta; 16 new faces have no baseline and 1 negative-delta anomalies are left out. Snapshot 2026-12-30 · baseline 2026-11-19~20 (~40 days) · source: GitHub REST / Search API · stars measure attention, not quality or fit.</span></p>
 </div>
 <div class="ors-copy">
-<span class="ors-kicker"><span data-zh="">GitHub 热门仓库雷达 · 2026-12-30 快照</span><span data-en="">GitHub repository radar · 2026-12-30 snapshot</span></span>
-<h2 id="oss-radar-title"><span data-zh="">GitHub 上，哪些 AI 仓库这一轮涨得最快？</span><span data-en="">Which AI repositories are climbing fastest on GitHub?</span></h2>
-<p class="ors-lead"><span data-zh="">把「总星数 × 这一轮新增星数」放进一张可交互的图：10 个 AI 工程场景、31 个仓库样本。openclaw 星数第一，firecrawl 和 deepseek-harness 增量领跑。</span><span data-en="">Total stars × new stars this round, as an interactive chart: 10 AI engineering scenes and 31 repo samples. openclaw leads on stars; firecrawl and deepseek-harness lead on momentum.</span></p>
-<ul class="ors-points"><li><span data-zh=""><b>这一轮增量前三</b>：firecrawl +21.3k（225.6k 星）、deepseek-harness +18.2k（302.5k 星）、ComfyUI +6.3k（153.8k 星）</span><span data-en=""><b>Top three by gain this round</b>: firecrawl +21.3k (225.6k stars), deepseek-harness +18.2k (302.5k), ComfyUI +6.3k (153.8k)</span></li><li><span data-zh=""><b>星数第一</b>：openclaw 397.1k 星，这一轮 +2.2k；关注度和涨势不是一回事</span><span data-en=""><b>Most starred</b>: openclaw at 397.1k stars, +2.2k this round — attention and momentum are not the same</span></li><li><span data-zh=""><b>自己切</b>：按 10 个场景筛，再切「新增 / 增速 / 总星数 / 日均」，排行和气泡两种看法</span><span data-en=""><b>Slice it yourself</b>: filter by any of 10 scenes, switch new stars / growth / total / stars per day, and toggle ranking or bubble view</span></li></ul>
-<p class="ors-foot"><a class="ors-btn" href="trending.html"><span data-zh="">打开完整 GitHub 雷达 →</span><span data-en="">Open the full GitHub radar →</span></a><a href="trending.html#repo-list"><span data-zh="">看 31 个仓库样本 →</span><span data-en="">See 31 repo samples →</span></a></p>
+  <span class="ors-kicker"><span data-zh>GitHub 热门仓库雷达 · 2026-12-30 快照</span><span data-en>GitHub repository radar · 2026-12-30 snapshot</span></span>
+  <h2 id="oss-radar-title"><span data-zh>GitHub 上，哪些 AI 仓库这一轮涨得最快？</span><span data-en>Which AI repositories are climbing fastest on GitHub?</span></h2>
+  <p class="ors-lead"><span data-zh>把「总星数 × 这一轮新增星数」放进一张可交互的图：10 个 AI 工程场景、31 个仓库样本。openclaw 星数第一，firecrawl 和 deepseek-harness 增量领跑。</span><span data-en>Total stars × new stars this round, as an interactive chart: 10 AI engineering scenes and 31 repo samples. openclaw leads on stars; firecrawl and deepseek-harness lead on momentum.</span></p>
+  <ul class="ors-points"><li><span data-zh><b>这一轮增量前三</b>：firecrawl +21.3k（225.6k 星）、deepseek-harness +18.2k（302.5k 星）、ComfyUI +6.3k（153.8k 星）</span><span data-en><b>Top three by gain this round</b>: firecrawl +21.3k (225.6k stars), deepseek-harness +18.2k (302.5k), ComfyUI +6.3k (153.8k)</span></li><li><span data-zh><b>星数第一</b>：openclaw 397.1k 星，这一轮 +2.2k；关注度和涨势不是一回事</span><span data-en><b>Most starred</b>: openclaw at 397.1k stars, +2.2k this round — attention and momentum are not the same</span></li><li><span data-zh><b>自己切</b>：按 10 个场景筛，再切「新增 / 增速 / 总星数 / 日均」，排行和气泡两种看法</span><span data-en><b>Slice it yourself</b>: filter by any of 10 scenes, switch new stars / growth / total / stars per day, and toggle ranking or bubble view</span></li></ul>
+  <p class="ors-foot"><a class="ors-btn" href="trending.html"><span data-zh>打开完整 GitHub 雷达 →</span><span data-en>Open the full GitHub radar →</span></a><a href="trending.html#repo-list"><span data-zh>看 31 个仓库样本 →</span><span data-en>See 31 repo samples →</span></a></p>
 </div>
 </div>
 </section>
-<script>window.__OSS_RADAR={"snapshot":"2026-12-30","days":40,"counts":{"total":31,"withDelta":14,"newFaces":16,"negatives":1},"scenes":[{"id":"agent-frameworks","zh":"Agent 框架与编排","en":"Agent Frameworks \u0026 Orchestration","color":"#2453f0","count":13},{"id":"rag-knowledge","zh":"RAG 与知识库","en":"RAG \u0026 Knowledge Bases","color":"#25937a","count":2},{"id":"local-inference","zh":"本地推理与部署","en":"Local Inference \u0026 Serving","color":"#8a5cf6","count":4},{"id":"multimodal-visual","zh":"多模态与图像视频","en":"Multimodal, Image \u0026 Video","color":"#e85d3f","count":4},{"id":"speech-audio","zh":"语音与音频","en":"Speech \u0026 Audio","color":"#d97706","count":3},{"id":"eval-observability","zh":"评测与可观测","en":"Evaluation \u0026 Observability","color":"#0e7490","count":2},{"id":"training-finetune","zh":"训练与微调","en":"Training \u0026 Fine-tuning","color":"#1f6feb","count":2},{"id":"data-curation","zh":"数据清洗、标注与合成","en":"Data Curation, Labelling \u0026 Synthetic Data","color":"#b45309","count":0},{"id":"safety-governance","zh":"安全护栏、红队与合规","en":"Safety, Guardrails \u0026 Governance","color":"#c73434","count":0},{"id":"embodied","zh":"机器人、具身与仿真","en":"Embodied AI, Robotics \u0026 Simulation","color":"#575043","count":1}],"repos":[{"id":"openclaw/openclaw","owner":"openclaw","name":"openclaw","scene":"agent-frameworks","stars":397061,"delta":2226,"growth":0.56,"perDay":55.7,"baseline":"2026-11-20","url":"https://github.com/openclaw/openclaw"},{"id":"deepseek-ai/deepseek-harness","owner":"deepseek-ai","name":"deepseek-harness","scene":"agent-frameworks","stars":302456,"delta":18239,"growth":6.42,"perDay":456,"baseline":"2026-11-20","url":"https://github.com/deepseek-ai/deepseek-harness"},{"id":"firecrawl/firecrawl","owner":"firecrawl","name":"firecrawl","scene":"rag-knowledge","stars":225569,"delta":21338,"growth":10.45,"perDay":533.5,"baseline":"2026-11-20","url":"https://github.com/firecrawl/firecrawl"},{"id":"microsoft/markitdown","owner":"microsoft","name":"markitdown","scene":"rag-knowledge","stars":205404,"delta":5375,"growth":2.69,"perDay":134.4,"baseline":"2026-11-20","url":"https://github.com/microsoft/markitdown"},{"id":"ollama/ollama","owner":"ollama","name":"ollama","scene":"local-inference","stars":191885,"delta":4329,"growth":2.31,"perDay":108.2,"baseline":"2026-11-20","url":"https://github.com/ollama/ollama"},{"id":"huggingface/transformers","owner":"huggingface","name":"transformers","scene":"local-inference","stars":170509,"delta":1189,"growth":0.7,"perDay":29.7,"baseline":"2026-11-20","url":"https://github.com/huggingface/transformers"},{"id":"AUTOMATIC1111/stable-diffusion-webui","owner":"AUTOMATIC1111","name":"stable-diffusion-webui","scene":"multimodal-visual","stars":165537,"delta":199,"growth":0.12,"perDay":5,"baseline":"2026-11-20","url":"https://github.com/AUTOMATIC1111/stable-diffusion-webui"},{"id":"comfyanonymous/ComfyUI","owner":"comfyanonymous","name":"ComfyUI","scene":"multimodal-visual","stars":153840,"delta":6322,"growth":4.29,"perDay":158.1,"baseline":"2026-11-20","url":"https://github.com/Comfy-Org/ComfyUI"},{"id":"openai/whisper","owner":"openai","name":"whisper","scene":"speech-audio","stars":116880,"delta":3858,"growth":3.41,"perDay":96.5,"baseline":"2026-11-20","url":"https://github.com/openai/whisper"},{"id":"RVC-Boss/GPT-SoVITS","owner":"RVC-Boss","name":"GPT-SoVITS","scene":"speech-audio","stars":381,"delta":-63759,"growth":null,"perDay":null,"baseline":"2026-11-20","url":"https://github.com/RVC-Boss/GPT-SoVITS"},{"id":"langfuse/langfuse","owner":"langfuse","name":"langfuse","scene":"eval-observability","stars":39200,"delta":1596,"growth":4.24,"perDay":39.9,"baseline":"2026-11-20","url":"https://github.com/langfuse/langfuse"},{"id":"mlflow/mlflow","owner":"mlflow","name":"mlflow","scene":"eval-observability","stars":30870,"delta":1961,"growth":6.78,"perDay":49,"baseline":"2026-11-20","url":"https://github.com/mlflow/mlflow"},{"id":"unslothai/unsloth","owner":"unslothai","name":"unsloth","scene":"training-finetune","stars":85772,"delta":5995,"growth":7.51,"perDay":149.9,"baseline":"2026-11-20","url":"https://github.com/unslothai/unsloth"},{"id":"hiyouga/LLaMA-Factory","owner":"hiyouga","name":"LLaMA-Factory","scene":"training-finetune","stars":76747,"delta":605,"growth":0.79,"perDay":15.1,"baseline":"2026-11-20","url":"https://github.com/hiyouga/LlamaFactory"},{"id":"huggingface/lerobot","owner":"huggingface","name":"lerobot","scene":"embodied","stars":29789,"delta":532,"growth":1.82,"perDay":13.3,"baseline":"2026-11-20","url":"https://github.com/huggingface/lerobot"},{"id":"ccch1mneyyy/dsh-Go","owner":"ccch1mneyyy","name":"dsh-Go","scene":"agent-frameworks","stars":84899,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/ccch1mneyyy/dsh-Go"},{"id":"BaaRai/ARTEX","owner":"BaaRai","name":"ARTEX","scene":"agent-frameworks","stars":58413,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/BaaRai/ARTEX"},{"id":"walidboulanouar/freefall","owner":"walidboulanouar","name":"freefall","scene":"speech-audio","stars":47108,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/walidboulanouar/freefall"},{"id":"wangzan101/Mika","owner":"wangzan101","name":"Mika","scene":"agent-frameworks","stars":12326,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/wangzan101/Mika"},{"id":"mdiri-ai/SoduWork","owner":"mdiri-ai","name":"SoduWork","scene":"agent-frameworks","stars":10363,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/mdiri-ai/SoduWork"},{"id":"HKUDS/Game-Anything","owner":"HKUDS","name":"Game-Anything","scene":"agent-frameworks","stars":10014,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/HKUDS/Game-Anything"},{"id":"alesha-pro/llm.asm","owner":"alesha-pro","name":"llm.asm","scene":"local-inference","stars":9895,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/alesha-pro/llm.asm"},{"id":"microsoft/TokenEconomizer","owner":"microsoft","name":"TokenEconomizer","scene":"agent-frameworks","stars":9786,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/microsoft/TokenEconomizer"},{"id":"51bodila/all-uncensored-ai","owner":"51bodila","name":"all-uncensored-ai","scene":"local-inference","stars":9684,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/51bodila/all-uncensored-ai"},{"id":"QingYunA/answer-me-with-html","owner":"QingYunA","name":"answer-me-with-html","scene":"agent-frameworks","stars":7203,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/QingYunA/answer-me-with-html"},{"id":"jiwoochris/artex-global","owner":"jiwoochris","name":"artex-global","scene":"agent-frameworks","stars":6986,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/jiwoochris/artex-global"},{"id":"onehumanbeing/esp32-iphone-agent","owner":"onehumanbeing","name":"esp32-iphone-agent","scene":"agent-frameworks","stars":6522,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/onehumanbeing/esp32-iphone-agent"},{"id":"wrong-nebula/sculta","owner":"wrong-nebula","name":"sculta","scene":"multimodal-visual","stars":41969,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/wrong-nebula/sculta"},{"id":"microsoft/FreeHand","owner":"microsoft","name":"FreeHand","scene":"agent-frameworks","stars":15213,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/microsoft/FreeHand"},{"id":"PopostAI/popost","owner":"PopostAI","name":"popost","scene":"multimodal-visual","stars":13307,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/PopostAI/popost"},{"id":"EL4CTEO/fast-anything","owner":"EL4CTEO","name":"fast-anything","scene":"agent-frameworks","stars":8562,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/EL4CTEO/fast-anything"}]};</script>
-<script defer="" src="assets/oss-radar.js?v=3c8c82577a55"></script>
-<form action="all.html" class="oss-search" method="get">
-<input aria-label="搜索开源仓库" data-ui-aria-label-en="Search open-source repositories" data-ui-aria-label-zh="搜索开源仓库" data-ui-placeholder-en="Search repos: RAG, video, speech, evals…" data-ui-placeholder-zh="搜仓库：RAG、视频、语音、评测……" name="q" placeholder="搜仓库：RAG、视频、语音、评测……" type="search"/>
-<button type="submit"><span data-zh="">搜索</span><span data-en="">Search</span></button>
+<script>window.__OSS_RADAR={"snapshot":"2026-12-30","days":40,"counts":{"total":31,"withDelta":14,"newFaces":16,"negatives":1},"scenes":[{"id":"agent-frameworks","zh":"Agent 框架与编排","en":"Agent Frameworks \u0026 Orchestration","color":"#2F9BD0","count":13},{"id":"rag-knowledge","zh":"RAG 与知识库","en":"RAG \u0026 Knowledge Bases","color":"#3FAE5E","count":2},{"id":"local-inference","zh":"本地推理与部署","en":"Local Inference \u0026 Serving","color":"#8B6CF6","count":4},{"id":"multimodal-visual","zh":"多模态与图像视频","en":"Multimodal, Image \u0026 Video","color":"#FF6B5E","count":4},{"id":"speech-audio","zh":"语音与音频","en":"Speech \u0026 Audio","color":"#E8941A","count":3},{"id":"eval-observability","zh":"评测与可观测","en":"Evaluation \u0026 Observability","color":"#2BB3A3","count":2},{"id":"training-finetune","zh":"训练与微调","en":"Training \u0026 Fine-tuning","color":"#4C7FE8","count":2},{"id":"data-curation","zh":"数据清洗、标注与合成","en":"Data Curation, Labelling \u0026 Synthetic Data","color":"#C97A12","count":0},{"id":"safety-governance","zh":"安全护栏、红队与合规","en":"Safety, Guardrails \u0026 Governance","color":"#D6453A","count":0},{"id":"embodied","zh":"机器人、具身与仿真","en":"Embodied AI, Robotics \u0026 Simulation","color":"#8B6F5E","count":1}],"repos":[{"id":"openclaw/openclaw","owner":"openclaw","name":"openclaw","scene":"agent-frameworks","stars":397061,"delta":2226,"growth":0.56,"perDay":55.7,"baseline":"2026-11-20","url":"https://github.com/openclaw/openclaw"},{"id":"deepseek-ai/deepseek-harness","owner":"deepseek-ai","name":"deepseek-harness","scene":"agent-frameworks","stars":302456,"delta":18239,"growth":6.42,"perDay":456,"baseline":"2026-11-20","url":"https://github.com/deepseek-ai/deepseek-harness"},{"id":"firecrawl/firecrawl","owner":"firecrawl","name":"firecrawl","scene":"rag-knowledge","stars":225569,"delta":21338,"growth":10.45,"perDay":533.5,"baseline":"2026-11-20","url":"https://github.com/firecrawl/firecrawl"},{"id":"microsoft/markitdown","owner":"microsoft","name":"markitdown","scene":"rag-knowledge","stars":205404,"delta":5375,"growth":2.69,"perDay":134.4,"baseline":"2026-11-20","url":"https://github.com/microsoft/markitdown"},{"id":"ollama/ollama","owner":"ollama","name":"ollama","scene":"local-inference","stars":191885,"delta":4329,"growth":2.31,"perDay":108.2,"baseline":"2026-11-20","url":"https://github.com/ollama/ollama"},{"id":"huggingface/transformers","owner":"huggingface","name":"transformers","scene":"local-inference","stars":170509,"delta":1189,"growth":0.7,"perDay":29.7,"baseline":"2026-11-20","url":"https://github.com/huggingface/transformers"},{"id":"AUTOMATIC1111/stable-diffusion-webui","owner":"AUTOMATIC1111","name":"stable-diffusion-webui","scene":"multimodal-visual","stars":165537,"delta":199,"growth":0.12,"perDay":5,"baseline":"2026-11-20","url":"https://github.com/AUTOMATIC1111/stable-diffusion-webui"},{"id":"comfyanonymous/ComfyUI","owner":"comfyanonymous","name":"ComfyUI","scene":"multimodal-visual","stars":153840,"delta":6322,"growth":4.29,"perDay":158.1,"baseline":"2026-11-20","url":"https://github.com/Comfy-Org/ComfyUI"},{"id":"openai/whisper","owner":"openai","name":"whisper","scene":"speech-audio","stars":116880,"delta":3858,"growth":3.41,"perDay":96.5,"baseline":"2026-11-20","url":"https://github.com/openai/whisper"},{"id":"RVC-Boss/GPT-SoVITS","owner":"RVC-Boss","name":"GPT-SoVITS","scene":"speech-audio","stars":381,"delta":-63759,"growth":null,"perDay":null,"baseline":"2026-11-20","url":"https://github.com/RVC-Boss/GPT-SoVITS"},{"id":"langfuse/langfuse","owner":"langfuse","name":"langfuse","scene":"eval-observability","stars":39200,"delta":1596,"growth":4.24,"perDay":39.9,"baseline":"2026-11-20","url":"https://github.com/langfuse/langfuse"},{"id":"mlflow/mlflow","owner":"mlflow","name":"mlflow","scene":"eval-observability","stars":30870,"delta":1961,"growth":6.78,"perDay":49,"baseline":"2026-11-20","url":"https://github.com/mlflow/mlflow"},{"id":"unslothai/unsloth","owner":"unslothai","name":"unsloth","scene":"training-finetune","stars":85772,"delta":5995,"growth":7.51,"perDay":149.9,"baseline":"2026-11-20","url":"https://github.com/unslothai/unsloth"},{"id":"hiyouga/LLaMA-Factory","owner":"hiyouga","name":"LLaMA-Factory","scene":"training-finetune","stars":76747,"delta":605,"growth":0.79,"perDay":15.1,"baseline":"2026-11-20","url":"https://github.com/hiyouga/LlamaFactory"},{"id":"huggingface/lerobot","owner":"huggingface","name":"lerobot","scene":"embodied","stars":29789,"delta":532,"growth":1.82,"perDay":13.3,"baseline":"2026-11-20","url":"https://github.com/huggingface/lerobot"},{"id":"ccch1mneyyy/dsh-Go","owner":"ccch1mneyyy","name":"dsh-Go","scene":"agent-frameworks","stars":84899,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/ccch1mneyyy/dsh-Go"},{"id":"BaaRai/ARTEX","owner":"BaaRai","name":"ARTEX","scene":"agent-frameworks","stars":58413,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/BaaRai/ARTEX"},{"id":"walidboulanouar/freefall","owner":"walidboulanouar","name":"freefall","scene":"speech-audio","stars":47108,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/walidboulanouar/freefall"},{"id":"wangzan101/Mika","owner":"wangzan101","name":"Mika","scene":"agent-frameworks","stars":12326,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/wangzan101/Mika"},{"id":"mdiri-ai/SoduWork","owner":"mdiri-ai","name":"SoduWork","scene":"agent-frameworks","stars":10363,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/mdiri-ai/SoduWork"},{"id":"HKUDS/Game-Anything","owner":"HKUDS","name":"Game-Anything","scene":"agent-frameworks","stars":10014,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/HKUDS/Game-Anything"},{"id":"alesha-pro/llm.asm","owner":"alesha-pro","name":"llm.asm","scene":"local-inference","stars":9895,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/alesha-pro/llm.asm"},{"id":"microsoft/TokenEconomizer","owner":"microsoft","name":"TokenEconomizer","scene":"agent-frameworks","stars":9786,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/microsoft/TokenEconomizer"},{"id":"51bodila/all-uncensored-ai","owner":"51bodila","name":"all-uncensored-ai","scene":"local-inference","stars":9684,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/51bodila/all-uncensored-ai"},{"id":"QingYunA/answer-me-with-html","owner":"QingYunA","name":"answer-me-with-html","scene":"agent-frameworks","stars":7203,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/QingYunA/answer-me-with-html"},{"id":"jiwoochris/artex-global","owner":"jiwoochris","name":"artex-global","scene":"agent-frameworks","stars":6986,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/jiwoochris/artex-global"},{"id":"onehumanbeing/esp32-iphone-agent","owner":"onehumanbeing","name":"esp32-iphone-agent","scene":"agent-frameworks","stars":6522,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/onehumanbeing/esp32-iphone-agent"},{"id":"wrong-nebula/sculta","owner":"wrong-nebula","name":"sculta","scene":"multimodal-visual","stars":41969,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/wrong-nebula/sculta"},{"id":"microsoft/FreeHand","owner":"microsoft","name":"FreeHand","scene":"agent-frameworks","stars":15213,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/microsoft/FreeHand"},{"id":"PopostAI/popost","owner":"PopostAI","name":"popost","scene":"multimodal-visual","stars":13307,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/PopostAI/popost"},{"id":"EL4CTEO/fast-anything","owner":"EL4CTEO","name":"fast-anything","scene":"agent-frameworks","stars":8562,"delta":null,"growth":null,"perDay":null,"baseline":null,"url":"https://github.com/EL4CTEO/fast-anything"}]};</script>
+<script src="assets/oss-radar.js?v=b152a4987107" defer></script>
+<form class="oss-search" action="all.html" method="get">
+  <input type="search" name="q" placeholder="搜仓库：RAG、视频、语音、评测……" data-ui-placeholder-zh="搜仓库：RAG、视频、语音、评测……" data-ui-placeholder-en="Search repos: RAG, video, speech, evals…" aria-label="搜索开源仓库" data-ui-aria-label-zh="搜索开源仓库" data-ui-aria-label-en="Search open-source repositories" />
+  <button type="submit"><span data-zh>搜索</span><span data-en>Search</span></button>
 </form>
 <div class="hero-actions">
-<a class="btn primary" href="all.html">看全部仓库 →</a>
-<a class="btn" href="compare.html">并排对比</a>
-<a class="btn" href="about.html">怎么挑仓库</a>
+  <a class="btn primary" href="all.html">看全部仓库 →</a>
+  <a class="btn" href="compare.html">并排对比</a>
+  <a class="btn" href="about.html">怎么挑仓库</a>
 </div>
 <div class="section-head"><h2>按场景找</h2><span class="sub">七个场景，挑一个你手上的活</span></div>
 <div class="scene-grid"><a class="scene-card scene-1" href="scenes/agent-frameworks.html">
-<span class="no">01 · 50 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
-<h3><span data-zh="">Agent 框架与编排</span><span data-en="">Agent Frameworks &amp; Orchestration</span></h3>
-<p><span data-zh="">把模型、工具、状态和人工确认串成一条可执行、可恢复的流程。先想清楚要不要状态机，再决定用哪一层抽象。</span><span data-en="">Wire models, tools, state and human approval into a workflow that can run, retry and resume. Decide whether you need a state machine before choosing an abstraction.</span></p>
-<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+  <span class="no">01 · 50 <span data-zh>个仓库</span><span data-en>repos</span></span>
+  <h3><span data-zh>Agent 框架与编排</span><span data-en>Agent Frameworks &amp; Orchestration</span></h3>
+  <p><span data-zh>把模型、工具、状态和人工确认串成一条可执行、可恢复的流程。先想清楚要不要状态机，再决定用哪一层抽象。</span><span data-en>Wire models, tools, state and human approval into a workflow that can run, retry and resume. Decide whether you need a state machine before choosing an abstraction.</span></p>
+  <span class="more"><span data-zh>进入场景 →</span><span data-en>Open scene →</span></span>
 </a><a class="scene-card scene-2" href="scenes/rag-knowledge.html">
-<span class="no">02 · 22 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
-<h3><span data-zh="">RAG 与知识库</span><span data-en="">RAG &amp; Knowledge Bases</span></h3>
-<p><span data-zh="">从文档解析、切分、索引、检索到引用，缺一段都会让答案看起来对、实际不可靠。先定问题，再定语料与评测。</span><span data-en="">Retrieval quality depends on chunking, recall, permissions and evaluation; choose a stack whose sources you can inspect.</span></p>
-<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+  <span class="no">02 · 22 <span data-zh>个仓库</span><span data-en>repos</span></span>
+  <h3><span data-zh>RAG 与知识库</span><span data-en>RAG &amp; Knowledge Bases</span></h3>
+  <p><span data-zh>从文档解析、切分、索引、检索到引用，缺一段都会让答案看起来对、实际不可靠。先定问题，再定语料与评测。</span><span data-en>Retrieval quality depends on chunking, recall, permissions and evaluation; choose a stack whose sources you can inspect.</span></p>
+  <span class="more"><span data-zh>进入场景 →</span><span data-en>Open scene →</span></span>
 </a><a class="scene-card scene-3" href="scenes/local-inference.html">
-<span class="no">03 · 25 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
-<h3><span data-zh="">本地推理与部署</span><span data-en="">Local Inference &amp; Serving</span></h3>
-<p><span data-zh="">从单机一条命令，到多卡高吞吐服务，差的是批处理、显存、量化和运维。先按并发与延迟选层，不要一上来就上集群。</span><span data-en="">Run models on hardware you control: check quantisation, memory fit, concurrency and serving API before choosing.</span></p>
-<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+  <span class="no">03 · 25 <span data-zh>个仓库</span><span data-en>repos</span></span>
+  <h3><span data-zh>本地推理与部署</span><span data-en>Local Inference &amp; Serving</span></h3>
+  <p><span data-zh>从单机一条命令，到多卡高吞吐服务，差的是批处理、显存、量化和运维。先按并发与延迟选层，不要一上来就上集群。</span><span data-en>Run models on hardware you control: check quantisation, memory fit, concurrency and serving API before choosing.</span></p>
+  <span class="more"><span data-zh>进入场景 →</span><span data-en>Open scene →</span></span>
 </a><a class="scene-card scene-4" href="scenes/multimodal-visual.html">
-<span class="no">04 · 21 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
-<h3><span data-zh="">多模态与图像视频</span><span data-en="">Multimodal, Image &amp; Video</span></h3>
-<p><span data-zh="">图像与视频生成的工具分两层：工作流界面（ComfyUI / WebUI）和代码库（Diffusers）。先看你要创作还是集成。</span><span data-en="">Generate and edit images or video: check model licence, VRAM, input limits and commercial-use terms.</span></p>
-<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+  <span class="no">04 · 21 <span data-zh>个仓库</span><span data-en>repos</span></span>
+  <h3><span data-zh>多模态与图像视频</span><span data-en>Multimodal, Image &amp; Video</span></h3>
+  <p><span data-zh>图像与视频生成的工具分两层：工作流界面（ComfyUI / WebUI）和代码库（Diffusers）。先看你要创作还是集成。</span><span data-en>Generate and edit images or video: check model licence, VRAM, input limits and commercial-use terms.</span></p>
+  <span class="more"><span data-zh>进入场景 →</span><span data-en>Open scene →</span></span>
 </a><a class="scene-card scene-5" href="scenes/speech-audio.html">
-<span class="no">05 · 21 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
-<h3><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></h3>
-<p><span data-zh="">语音分识别（ASR）与合成（TTS）两条链。先看语言、实时性、说话人分离和授权，再选模型。</span><span data-en="">Transcribe, synthesise and separate speakers: check language coverage, latency, streaming and data handling.</span></p>
-<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+  <span class="no">05 · 21 <span data-zh>个仓库</span><span data-en>repos</span></span>
+  <h3><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></h3>
+  <p><span data-zh>语音分识别（ASR）与合成（TTS）两条链。先看语言、实时性、说话人分离和授权，再选模型。</span><span data-en>Transcribe, synthesise and separate speakers: check language coverage, latency, streaming and data handling.</span></p>
+  <span class="more"><span data-zh>进入场景 →</span><span data-en>Open scene →</span></span>
 </a><a class="scene-card scene-6" href="scenes/eval-observability.html">
-<span class="no">06 · 18 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
-<h3><span data-zh="">评测与可观测</span><span data-en="">Evaluation &amp; Observability</span></h3>
-<p><span data-zh="">上线前要能测，上线后要能看。评测管“答得对不对”，可观测管“为什么慢、为什么贵、哪一步失败”。</span><span data-en="">Measure quality and trace failures: choose tools that record prompts, retrieval, tool calls, latency and cost.</span></p>
-<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+  <span class="no">06 · 18 <span data-zh>个仓库</span><span data-en>repos</span></span>
+  <h3><span data-zh>评测与可观测</span><span data-en>Evaluation &amp; Observability</span></h3>
+  <p><span data-zh>上线前要能测，上线后要能看。评测管“答得对不对”，可观测管“为什么慢、为什么贵、哪一步失败”。</span><span data-en>Measure quality and trace failures: choose tools that record prompts, retrieval, tool calls, latency and cost.</span></p>
+  <span class="more"><span data-zh>进入场景 →</span><span data-en>Open scene →</span></span>
 </a><a class="scene-card scene-7" href="scenes/training-finetune.html">
-<span class="no">07 · 24 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
-<h3><span data-zh="">训练与微调</span><span data-en="">Training &amp; Fine-tuning</span></h3>
-<p><span data-zh="">把现成模型改成你自己的：从单卡 QLoRA 到多机 RLHF，先看显存、并行方式与可复现性。</span><span data-en="">Turn a base model into your own: from single-GPU QLoRA to multi-node RLHF, start with VRAM, parallelism and reproducibility.</span></p>
-<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+  <span class="no">07 · 24 <span data-zh>个仓库</span><span data-en>repos</span></span>
+  <h3><span data-zh>训练与微调</span><span data-en>Training &amp; Fine-tuning</span></h3>
+  <p><span data-zh>把现成模型改成你自己的：从单卡 QLoRA 到多机 RLHF，先看显存、并行方式与可复现性。</span><span data-en>Turn a base model into your own: from single-GPU QLoRA to multi-node RLHF, start with VRAM, parallelism and reproducibility.</span></p>
+  <span class="more"><span data-zh>进入场景 →</span><span data-en>Open scene →</span></span>
 </a><a class="scene-card scene-8" href="scenes/data-curation.html">
-<span class="no">08 · 11 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
-<h3><span data-zh="">数据清洗、标注与合成</span><span data-en="">Data Curation, Labelling &amp; Synthetic Data</span></h3>
-<p><span data-zh="">训练与评测的上限往往由数据决定：清洗、去重、标注、合成、版本化，每一环都要能追溯来源与许可。</span><span data-en="">Cleaning, deduplication, labelling, synthetic data and versioning decide the ceiling of training and eval; keep provenance and licensing traceable.</span></p>
-<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+  <span class="no">08 · 11 <span data-zh>个仓库</span><span data-en>repos</span></span>
+  <h3><span data-zh>数据清洗、标注与合成</span><span data-en>Data Curation, Labelling &amp; Synthetic Data</span></h3>
+  <p><span data-zh>训练与评测的上限往往由数据决定：清洗、去重、标注、合成、版本化，每一环都要能追溯来源与许可。</span><span data-en>Cleaning, deduplication, labelling, synthetic data and versioning decide the ceiling of training and eval; keep provenance and licensing traceable.</span></p>
+  <span class="more"><span data-zh>进入场景 →</span><span data-en>Open scene →</span></span>
 </a><a class="scene-card scene-9" href="scenes/safety-governance.html">
-<span class="no">09 · 9 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
-<h3><span data-zh="">安全护栏、红队与合规</span><span data-en="">Safety, Guardrails &amp; Governance</span></h3>
-<p><span data-zh="">把“不要输出什么”从提示词里拿出来，做成可测试的输入过滤、输出过滤、红队评测与来源凭证。</span><span data-en="">Turn safety from prompt wording into testable input/output filters, red-teaming and provenance evidence.</span></p>
-<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+  <span class="no">09 · 9 <span data-zh>个仓库</span><span data-en>repos</span></span>
+  <h3><span data-zh>安全护栏、红队与合规</span><span data-en>Safety, Guardrails &amp; Governance</span></h3>
+  <p><span data-zh>把“不要输出什么”从提示词里拿出来，做成可测试的输入过滤、输出过滤、红队评测与来源凭证。</span><span data-en>Turn safety from prompt wording into testable input/output filters, red-teaming and provenance evidence.</span></p>
+  <span class="more"><span data-zh>进入场景 →</span><span data-en>Open scene →</span></span>
 </a><a class="scene-card scene-10" href="scenes/embodied.html">
-<span class="no">010 · 12 <span data-zh="">个仓库</span><span data-en="">repos</span></span>
-<h3><span data-zh="">机器人、具身与仿真</span><span data-en="">Embodied AI, Robotics &amp; Simulation</span></h3>
-<p><span data-zh="">从机器人基础模型（VLA）到仿真器与真机中间件，先想清楚策略在哪跑、数据从哪来、安全边界谁兜底。</span><span data-en="">From VLA foundation models to simulators and robot SDKs: decide where the policy runs, where data comes from and who owns safety.</span></p>
-<span class="more"><span data-zh="">进入场景 →</span><span data-en="">Open scene →</span></span>
+  <span class="no">010 · 12 <span data-zh>个仓库</span><span data-en>repos</span></span>
+  <h3><span data-zh>机器人、具身与仿真</span><span data-en>Embodied AI, Robotics &amp; Simulation</span></h3>
+  <p><span data-zh>从机器人基础模型（VLA）到仿真器与真机中间件，先想清楚策略在哪跑、数据从哪来、安全边界谁兜底。</span><span data-en>From VLA foundation models to simulators and robot SDKs: decide where the policy runs, where data comes from and who owns safety.</span></p>
+  <span class="more"><span data-zh>进入场景 →</span><span data-en>Open scene →</span></span>
 </a></div>
 <div class="section-head"><h2>先试这几个</h2><a href="all.html">看全部 →</a></div>
-<div class="repo-grid"><article class="repo-card" data-id="crewai" data-lang="Python" data-license="permissive" data-scene="agent-frameworks" data-search="crewai 用“角色 + 任务 + 协作流程”搭多 agent 团队，适合快速把分工跑起来。 python mit 多 agent" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">Agent 框架与编排</span><span data-en="">Agent Frameworks &amp; Orchestration</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="repos/crewai.html">CrewAI</a></h3>
-<p class="repo-owner">crewAIInc / crewAI</p>
-<p><span data-zh="">用“角色 + 任务 + 协作流程”搭多 agent 团队，适合快速把分工跑起来。</span><span data-en="">Build multi-agent teams from roles, tasks and a collaboration process; good for getting division of labour running quickly.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>61.1k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-18</dd></div>
-</dl>
-<a class="repo-link" href="repos/crewai.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="ragflow" data-lang="Go" data-license="permissive" data-scene="rag-knowledge" data-search="ragflow 带文档解析、切分、检索与引用的 rag 平台，适合把一套知识库跑起来。 python apache-2.0 rag 平台" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">RAG 与知识库</span><span data-en="">RAG &amp; Knowledge Bases</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="repos/ragflow.html">RAGFlow</a></h3>
-<p class="repo-owner">infiniflow / ragflow</p>
-<p><span data-zh="">带文档解析、切分、检索与引用的 RAG 平台，适合把一套知识库跑起来。</span><span data-en="">A RAG platform with document parsing, chunking, retrieval and citations, built to get a knowledge base running.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Go</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>94.4k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-18</dd></div>
-</dl>
-<a class="repo-link" href="repos/ragflow.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="ollama" data-lang="Go" data-license="permissive" data-scene="local-inference" data-search="ollama 一条命令拉模型、跑本地推理，自带模型库与 openai 兼容 api。 go mit 本地推理" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">本地推理与部署</span><span data-en="">Local Inference &amp; Serving</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="repos/ollama.html">Ollama</a></h3>
-<p class="repo-owner">ollama / ollama</p>
-<p><span data-zh="">一条命令拉模型、跑本地推理，自带模型库与 OpenAI 兼容 API。</span><span data-en="">Pull and run local models with one command, with a built-in model library and an OpenAI-compatible API.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Go</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>187.6k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-18</dd></div>
-</dl>
-<a class="repo-link" href="repos/ollama.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="comfyui" data-lang="Python" data-license="strong" data-scene="multimodal-visual" data-search="comfyui 节点式图像/视频生成工作流，把模型、采样、控制网、后处理拼成图。 python gpl-3.0 节点工作流" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">多模态与图像视频</span><span data-en="">Multimodal, Image &amp; Video</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="repos/comfyui.html">ComfyUI</a></h3>
-<p class="repo-owner">comfyanonymous / ComfyUI</p>
-<p><span data-zh="">节点式图像/视频生成工作流，把模型、采样、控制网、后处理拼成图。</span><span data-en="">A node-based image and video generation workflow that wires models, samplers, ControlNet and post-processing into a graph.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>GPL-3.0</dd></div>
-<div><dt>Stars</dt><dd>147.5k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-18</dd></div>
-</dl>
-<a class="repo-link" href="repos/comfyui.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="whisper" data-lang="Python" data-license="permissive" data-scene="speech-audio" data-search="whisper openai 的语音识别模型与推理代码，多语言、带时间戳，安装简单。 python mit asr" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="repos/whisper.html">Whisper</a></h3>
-<p class="repo-owner">openai / whisper</p>
-<p><span data-zh="">OpenAI 的语音识别模型与推理代码，多语言、带时间戳，安装简单。</span><span data-en="">OpenAI’s speech-recognition models and inference code, multilingual and timestamp-capable, with a simple install.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>113.0k</dd></div>
-<div><dt>最近推送</dt><dd>2026-08-31</dd></div>
-</dl>
-<a class="repo-link" href="repos/whisper.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="langfuse" data-lang="TypeScript" data-license="other" data-scene="eval-observability" data-search="langfuse llm 应用的追踪、评测、prompt 管理与成本分析平台，可自托管。 typescript/python mit 可观测" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">评测与可观测</span><span data-en="">Evaluation &amp; Observability</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="repos/langfuse.html">Langfuse</a></h3>
-<p class="repo-owner">langfuse / langfuse</p>
-<p><span data-zh="">LLM 应用的追踪、评测、prompt 管理与成本分析平台，可自托管。</span><span data-en="">Tracing, evaluation, prompt management and cost analytics for LLM applications, available self-hosted.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>TypeScript</dd></div>
-<div><dt>许可</dt><dd>NOASSERTION</dd></div>
-<div><dt>Stars</dt><dd>37.6k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-19</dd></div>
-</dl>
-<a class="repo-link" href="repos/langfuse.html">看仓库卡 →</a>
+<div class="repo-grid"><article class="repo-card" data-id="crewai" data-scene="agent-frameworks" data-lang="Python" data-license="permissive" data-tier="start" data-search="crewai 用“角色 + 任务 + 协作流程”搭多 agent 团队，适合快速把分工跑起来。 python mit 多 agent">
+  <div class="repo-top"><span class="badge"><span data-zh>Agent 框架与编排</span><span data-en>Agent Frameworks &amp; Orchestration</span></span><span class="badge tier-start"><span data-zh>先试这个</span><span data-en>Start here</span></span></div>
+  <h3 class="repo-name"><a href="repos/crewai.html">CrewAI</a></h3>
+  <p class="repo-owner">crewAIInc / crewAI</p>
+  <p><span data-zh>用“角色 + 任务 + 协作流程”搭多 agent 团队，适合快速把分工跑起来。</span><span data-en>Build multi-agent teams from roles, tasks and a collaboration process; good for getting division of labour running quickly.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>61.1k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-18</dd></div>
+  </dl>
+  <a class="repo-link" href="repos/crewai.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="ragflow" data-scene="rag-knowledge" data-lang="Go" data-license="permissive" data-tier="start" data-search="ragflow 带文档解析、切分、检索与引用的 rag 平台，适合把一套知识库跑起来。 python apache-2.0 rag 平台">
+  <div class="repo-top"><span class="badge"><span data-zh>RAG 与知识库</span><span data-en>RAG &amp; Knowledge Bases</span></span><span class="badge tier-start"><span data-zh>先试这个</span><span data-en>Start here</span></span></div>
+  <h3 class="repo-name"><a href="repos/ragflow.html">RAGFlow</a></h3>
+  <p class="repo-owner">infiniflow / ragflow</p>
+  <p><span data-zh>带文档解析、切分、检索与引用的 RAG 平台，适合把一套知识库跑起来。</span><span data-en>A RAG platform with document parsing, chunking, retrieval and citations, built to get a knowledge base running.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Go</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>94.4k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-18</dd></div>
+  </dl>
+  <a class="repo-link" href="repos/ragflow.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="ollama" data-scene="local-inference" data-lang="Go" data-license="permissive" data-tier="start" data-search="ollama 一条命令拉模型、跑本地推理，自带模型库与 openai 兼容 api。 go mit 本地推理">
+  <div class="repo-top"><span class="badge"><span data-zh>本地推理与部署</span><span data-en>Local Inference &amp; Serving</span></span><span class="badge tier-start"><span data-zh>先试这个</span><span data-en>Start here</span></span></div>
+  <h3 class="repo-name"><a href="repos/ollama.html">Ollama</a></h3>
+  <p class="repo-owner">ollama / ollama</p>
+  <p><span data-zh>一条命令拉模型、跑本地推理，自带模型库与 OpenAI 兼容 API。</span><span data-en>Pull and run local models with one command, with a built-in model library and an OpenAI-compatible API.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Go</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>187.6k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-18</dd></div>
+  </dl>
+  <a class="repo-link" href="repos/ollama.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="comfyui" data-scene="multimodal-visual" data-lang="Python" data-license="strong" data-tier="start" data-search="comfyui 节点式图像/视频生成工作流，把模型、采样、控制网、后处理拼成图。 python gpl-3.0 节点工作流">
+  <div class="repo-top"><span class="badge"><span data-zh>多模态与图像视频</span><span data-en>Multimodal, Image &amp; Video</span></span><span class="badge tier-start"><span data-zh>先试这个</span><span data-en>Start here</span></span></div>
+  <h3 class="repo-name"><a href="repos/comfyui.html">ComfyUI</a></h3>
+  <p class="repo-owner">comfyanonymous / ComfyUI</p>
+  <p><span data-zh>节点式图像/视频生成工作流，把模型、采样、控制网、后处理拼成图。</span><span data-en>A node-based image and video generation workflow that wires models, samplers, ControlNet and post-processing into a graph.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>GPL-3.0</dd></div>
+    <div><dt>Stars</dt><dd>147.5k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-18</dd></div>
+  </dl>
+  <a class="repo-link" href="repos/comfyui.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="whisper" data-scene="speech-audio" data-lang="Python" data-license="permissive" data-tier="start" data-search="whisper openai 的语音识别模型与推理代码，多语言、带时间戳，安装简单。 python mit asr">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-start"><span data-zh>先试这个</span><span data-en>Start here</span></span></div>
+  <h3 class="repo-name"><a href="repos/whisper.html">Whisper</a></h3>
+  <p class="repo-owner">openai / whisper</p>
+  <p><span data-zh>OpenAI 的语音识别模型与推理代码，多语言、带时间戳，安装简单。</span><span data-en>OpenAI’s speech-recognition models and inference code, multilingual and timestamp-capable, with a simple install.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>113.0k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-08-31</dd></div>
+  </dl>
+  <a class="repo-link" href="repos/whisper.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="langfuse" data-scene="eval-observability" data-lang="TypeScript" data-license="other" data-tier="prod" data-search="langfuse llm 应用的追踪、评测、prompt 管理与成本分析平台，可自托管。 typescript/python mit 可观测">
+  <div class="repo-top"><span class="badge"><span data-zh>评测与可观测</span><span data-en>Evaluation &amp; Observability</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="repos/langfuse.html">Langfuse</a></h3>
+  <p class="repo-owner">langfuse / langfuse</p>
+  <p><span data-zh>LLM 应用的追踪、评测、prompt 管理与成本分析平台，可自托管。</span><span data-en>Tracing, evaluation, prompt management and cost analytics for LLM applications, available self-hosted.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>TypeScript</dd></div>
+    <div><dt>许可</dt><dd>NOASSERTION</dd></div>
+    <div><dt>Stars</dt><dd>37.6k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-19</dd></div>
+  </dl>
+  <a class="repo-link" href="repos/langfuse.html">看仓库卡 →</a>
 </article></div>
 <div class="section-head"><h2>2026 新上架</h2><span class="sub">star 多不等于适合你，先看权限与许可</span></div>
-<div class="repo-grid"><article class="repo-card" data-id="openclaw" data-lang="TypeScript" data-license="permissive" data-scene="agent-frameworks" data-search="openclaw 把个人助理跑在自己机器上，接入 20+ 聊天渠道与原生桌面/移动端；一个 gateway 管理会话、技能、定时任务和沙箱执行。 typescript mit 2026 新项目 个人助理 20+ 渠道" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">Agent 框架与编排</span><span data-en="">Agent Frameworks &amp; Orchestration</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="repos/openclaw.html">OpenClaw</a></h3>
-<p class="repo-owner">openclaw / openclaw</p>
-<p><span data-zh="">把个人助理跑在自己机器上，接入 20+ 聊天渠道与原生桌面/移动端；一个 Gateway 管理会话、技能、定时任务和沙箱执行。</span><span data-en="">Run a personal assistant on your own machine, connected to 20+ chat channels plus native desktop and mobile; one Gateway manages sessions, skills, schedules and sandboxed execution.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>TypeScript</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>394.8k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-20</dd></div>
-</dl>
-<a class="repo-link" href="repos/openclaw.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="deepseek-harness" data-lang="TypeScript" data-license="permissive" data-scene="agent-frameworks" data-search="deepseek harness deepseek 的插件化 agent harness（dsh）：一切皆插件，本地 web ui 一条命令起，面向多模型、多工具的长期任务。 typescript mit 2026 新项目 插件化 dsh" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">Agent 框架与编排</span><span data-en="">Agent Frameworks &amp; Orchestration</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="repos/deepseek-harness.html">DeepSeek Harness</a></h3>
-<p class="repo-owner">deepseek-ai / deepseek-harness</p>
-<p><span data-zh="">DeepSeek 的插件化 agent harness（dsh）：一切皆插件，本地 Web UI 一条命令起，面向多模型、多工具的长期任务。</span><span data-en="">DeepSeek’s plugin-based agent harness (dsh): everything is a plugin, a local web UI starts with one command, and it targets long tasks across models and tools.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>TypeScript</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>284.2k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-18</dd></div>
-</dl>
-<a class="repo-link" href="repos/deepseek-harness.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="codex-cli" data-lang="Rust" data-license="permissive" data-scene="agent-frameworks" data-search="codex cli openai 的本地 coding agent：rust 实现、os 级沙箱、mcp 与云任务交接，适合终端里改代码。 rust apache-2.0 coding agent 沙箱 mcp" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">Agent 框架与编排</span><span data-en="">Agent Frameworks &amp; Orchestration</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="repos/codex-cli.html">Codex CLI</a></h3>
-<p class="repo-owner">openai / codex</p>
-<p><span data-zh="">OpenAI 的本地 coding agent：Rust 实现、OS 级沙箱、MCP 与云任务交接，适合终端里改代码。</span><span data-en="">OpenAI’s local coding agent: Rust binary, OS-level sandbox, MCP and cloud-task handoff, built for editing code in the terminal.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Rust</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>135.9k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-20</dd></div>
-</dl>
-<a class="repo-link" href="repos/codex-cli.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="firecrawl" data-lang="TypeScript" data-license="strong" data-scene="rag-knowledge" data-search="firecrawl 把网站抓成干净 markdown / 结构化数据，供 rag 与 agent 使用；可本地单二进制、mcp server 或自托管 api。 typescript agpl-3.0 网页抓取 markdown mcp" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">RAG 与知识库</span><span data-en="">RAG &amp; Knowledge Bases</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="repos/firecrawl.html">Firecrawl</a></h3>
-<p class="repo-owner">firecrawl / firecrawl</p>
-<p><span data-zh="">把网站抓成干净 markdown / 结构化数据，供 RAG 与 agent 使用；可本地单二进制、MCP server 或自托管 API。</span><span data-en="">Crawl websites into clean Markdown or structured data for RAG and agents, available as a local binary, MCP server or self-hosted API.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>TypeScript</dd></div>
-<div><dt>许可</dt><dd>AGPL-3.0</dd></div>
-<div><dt>Stars</dt><dd>204.2k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-20</dd></div>
-</dl>
-<a class="repo-link" href="repos/firecrawl.html">看仓库卡 →</a>
+<div class="repo-grid"><article class="repo-card" data-id="openclaw" data-scene="agent-frameworks" data-lang="TypeScript" data-license="permissive" data-tier="start" data-search="openclaw 把个人助理跑在自己机器上，接入 20+ 聊天渠道与原生桌面/移动端；一个 gateway 管理会话、技能、定时任务和沙箱执行。 typescript mit 2026 新项目 个人助理 20+ 渠道">
+  <div class="repo-top"><span class="badge"><span data-zh>Agent 框架与编排</span><span data-en>Agent Frameworks &amp; Orchestration</span></span><span class="badge tier-start"><span data-zh>先试这个</span><span data-en>Start here</span></span></div>
+  <h3 class="repo-name"><a href="repos/openclaw.html">OpenClaw</a></h3>
+  <p class="repo-owner">openclaw / openclaw</p>
+  <p><span data-zh>把个人助理跑在自己机器上，接入 20+ 聊天渠道与原生桌面/移动端；一个 Gateway 管理会话、技能、定时任务和沙箱执行。</span><span data-en>Run a personal assistant on your own machine, connected to 20+ chat channels plus native desktop and mobile; one Gateway manages sessions, skills, schedules and sandboxed execution.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>TypeScript</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>394.8k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-20</dd></div>
+  </dl>
+  <a class="repo-link" href="repos/openclaw.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="deepseek-harness" data-scene="agent-frameworks" data-lang="TypeScript" data-license="permissive" data-tier="start" data-search="deepseek harness deepseek 的插件化 agent harness（dsh）：一切皆插件，本地 web ui 一条命令起，面向多模型、多工具的长期任务。 typescript mit 2026 新项目 插件化 dsh">
+  <div class="repo-top"><span class="badge"><span data-zh>Agent 框架与编排</span><span data-en>Agent Frameworks &amp; Orchestration</span></span><span class="badge tier-start"><span data-zh>先试这个</span><span data-en>Start here</span></span></div>
+  <h3 class="repo-name"><a href="repos/deepseek-harness.html">DeepSeek Harness</a></h3>
+  <p class="repo-owner">deepseek-ai / deepseek-harness</p>
+  <p><span data-zh>DeepSeek 的插件化 agent harness（dsh）：一切皆插件，本地 Web UI 一条命令起，面向多模型、多工具的长期任务。</span><span data-en>DeepSeek’s plugin-based agent harness (dsh): everything is a plugin, a local web UI starts with one command, and it targets long tasks across models and tools.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>TypeScript</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>284.2k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-18</dd></div>
+  </dl>
+  <a class="repo-link" href="repos/deepseek-harness.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="codex-cli" data-scene="agent-frameworks" data-lang="Rust" data-license="permissive" data-tier="prod" data-search="codex cli openai 的本地 coding agent：rust 实现、os 级沙箱、mcp 与云任务交接，适合终端里改代码。 rust apache-2.0 coding agent 沙箱 mcp">
+  <div class="repo-top"><span class="badge"><span data-zh>Agent 框架与编排</span><span data-en>Agent Frameworks &amp; Orchestration</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="repos/codex-cli.html">Codex CLI</a></h3>
+  <p class="repo-owner">openai / codex</p>
+  <p><span data-zh>OpenAI 的本地 coding agent：Rust 实现、OS 级沙箱、MCP 与云任务交接，适合终端里改代码。</span><span data-en>OpenAI’s local coding agent: Rust binary, OS-level sandbox, MCP and cloud-task handoff, built for editing code in the terminal.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Rust</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>135.9k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-20</dd></div>
+  </dl>
+  <a class="repo-link" href="repos/codex-cli.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="firecrawl" data-scene="rag-knowledge" data-lang="TypeScript" data-license="strong" data-tier="prod" data-search="firecrawl 把网站抓成干净 markdown / 结构化数据，供 rag 与 agent 使用；可本地单二进制、mcp server 或自托管 api。 typescript agpl-3.0 网页抓取 markdown mcp">
+  <div class="repo-top"><span class="badge"><span data-zh>RAG 与知识库</span><span data-en>RAG &amp; Knowledge Bases</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="repos/firecrawl.html">Firecrawl</a></h3>
+  <p class="repo-owner">firecrawl / firecrawl</p>
+  <p><span data-zh>把网站抓成干净 markdown / 结构化数据，供 RAG 与 agent 使用；可本地单二进制、MCP server 或自托管 API。</span><span data-en>Crawl websites into clean Markdown or structured data for RAG and agents, available as a local binary, MCP server or self-hosted API.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>TypeScript</dd></div>
+    <div><dt>许可</dt><dd>AGPL-3.0</dd></div>
+    <div><dt>Stars</dt><dd>204.2k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-20</dd></div>
+  </dl>
+  <a class="repo-link" href="repos/firecrawl.html">看仓库卡 →</a>
 </article></div>
 <div class="section-head"><h2>怎么用这个站</h2></div>
-<div class="note"><b>1. 先看“不适合”：</b>每张卡都写它不做什么。比“为什么选”更能帮你排除。<br/><b>2. 再看许可与依赖：</b>开源不等于可商用；GPL / AGPL 有传染性，模型与代码的许可要分开看。<br/><b>3. 最后看活跃度：</b>star 是快照，不是质量保证；看最近推送、issue、release 与维护者。</div>
+<div class="note"><b>1. 先看“不适合”：</b>每张卡都写它不做什么。比“为什么选”更能帮你排除。<br><b>2. 再看许可与依赖：</b>开源不等于可商用；GPL / AGPL 有传染性，模型与代码的许可要分开看。<br><b>3. 最后看活跃度：</b>star 是快照，不是质量保证；看最近推送、issue、release 与维护者。</div>
 <div class="note"><b>说明：</b>GitHub 信息更新到 2026-11-20；许可以仓库 LICENSE 为准，商用前自己再读一遍。</div>
 </div>
-</main>
-<footer class="site-footer foot-single">
-<div class="container foot-line">
-<div class="foot-brand">
-<span class="foot-brand-main">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
-</span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
-</div>
-<nav class="foot-sites" aria-label="Footer site links">
+  </main>
+  <footer class="site-footer foot-single">
+    <div class="container foot-line">
+      <div class="foot-brand">
+        <span class="foot-brand-main">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
+        </span><span class="sep foot-brand-sep" aria-hidden="true">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
+      </div>
+      <nav class="foot-sites" aria-label="Footer site links">
         <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
@@ -320,12 +321,12 @@
         <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
       </nav>
-<nav aria-label="Legal and privacy" class="foot-legal">
-<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a>
-</nav>
-</div>
-</footer>
+      <nav class="foot-legal" aria-label="Legal and privacy">
+        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a>
+      </nav>
+    </div>
+  </footer>
 <nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
     <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
     <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
