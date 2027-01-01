@@ -52,7 +52,7 @@
     if (!s) return id;
     return en() ? (s.en || s.zh || id) : (s.zh || id);
   }
-  function sceneColor(id) { return (scenes[id] && scenes[id].color) || '#2453f0'; }
+  function sceneColor(id) { return (scenes[id] && scenes[id].color) || '#2F9BD0'; }
   function shortName(r) { return SHORT[r.id] || r.name || r.id; }
 
   function fmtK(n) {
