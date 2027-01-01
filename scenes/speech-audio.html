@@ -1,41 +1,42 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>语音与音频 · 开源 AI 工具库</title>
-<meta content="语音与音频：语音分识别（ASR）与合成（TTS）两条链。先看语言、实时性、说话人分离和授权，再选模型。 收录 21 个开源仓库，写清许可、活跃度、适合与不适合。" name="description"/>
-<link href="https://oss.specul.com/scenes/speech-audio.html" rel="canonical"/>
-<meta content="website" property="og:type"/>
-<meta content="语音与音频 · 开源 AI 工具库" property="og:site_name"/>
-<meta content="https://oss.specul.com/scenes/speech-audio.html" property="og:url"/>
-<meta content="语音与音频 · 开源 AI 工具库" property="og:title"/>
-<meta content="语音与音频：语音分识别（ASR）与合成（TTS）两条链。先看语言、实时性、说话人分离和授权，再选模型。 收录 21 个开源仓库，写清许可、活跃度、适合与不适合。" property="og:description"/>
-<meta content="zh_CN" property="og:locale"/>
-<meta content="en_US" property="og:locale:alternate"/>
-<meta content="#16121f" name="theme-color"/>
-<link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
-<link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
-<script defer="" src="../brand.js?v=338780e3ba19"></script>
-<link href="../brand.css?v=338780e3ba19" rel="stylesheet"/>
-<link href="../site.css?v=376d37211798" rel="stylesheet"/>
-<link href="../oss.css?v=4977b6b027ca" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"语音与音频 · 开源 AI 工具库","description":"语音与音频：语音分识别（ASR）与合成（TTS）两条链。先看语言、实时性、说话人分离和授权，再选模型。 收录 21 个开源仓库，写清许可、活跃度、适合与不适合。","url":"https://oss.specul.com/scenes/speech-audio.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link href="https://oss.specul.com/scenes/speech-audio.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/scenes/speech-audio.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/scenes/speech-audio.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=1ecd6f666868"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>语音与音频 · 开源 AI 工具库</title>
+  <meta name="description" content="语音与音频：语音分识别（ASR）与合成（TTS）两条链。先看语言、实时性、说话人分离和授权，再选模型。 收录 21 个开源仓库，写清许可、活跃度、适合与不适合。" />
+  <link rel="canonical" href="https://oss.specul.com/scenes/speech-audio.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="语音与音频 · 开源 AI 工具库" />
+  <meta property="og:url" content="https://oss.specul.com/scenes/speech-audio.html" />
+  <meta property="og:title" content="语音与音频 · 开源 AI 工具库" />
+  <meta property="og:description" content="语音与音频：语音分识别（ASR）与合成（TTS）两条链。先看语言、实时性、说话人分离和授权，再选模型。 收录 21 个开源仓库，写清许可、活跃度、适合与不适合。" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="theme-color" content="#FFF8EC" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#17100D" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" type="image/png" href="../assets/brand/dandelion-favicon-site.png" />
+  <link rel="apple-touch-icon" href="../assets/brand/dandelion-apple-touch-site.png" />
+  <script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
+  <script defer src="../brand.js?v=4d7fe45087a6"></script>
+  <link rel="stylesheet" href="../brand.css?v=4d7fe45087a6" />
+  <link rel="stylesheet" href="../site.css?v=376d37211798" />
+  <link rel="stylesheet" href="../oss.css?v=0fbfd94f8978" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"语音与音频 · 开源 AI 工具库","description":"语音与音频：语音分识别（ASR）与合成（TTS）两条链。先看语言、实时性、说话人分离和授权，再选模型。 收录 21 个开源仓库，写清许可、活跃度、适合与不适合。","url":"https://oss.specul.com/scenes/speech-audio.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<link rel="stylesheet" href="../brand-compat.css?v=e77f474b249f"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
-<header class="site-header">
-<div class="container site-bar">
-<a class="brand" href="https://specul.com/" title="投机取巧">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="brand-text">
-<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
-</span>
-</a>
-<nav class="nav-links" aria-label="站点导航">
+  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
+  <header class="site-header">
+    <div class="container site-bar">
+      <a class="brand" href="https://specul.com/" title="投机取巧">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
+          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="站点导航">
         <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
         <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
         <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
@@ -45,32 +46,32 @@
         <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
         <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
       </nav>
-<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-<span class="nav-tools">
-<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="Switch to English" class="icon-btn" href="/en/scenes/speech-audio.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
-</span>
-<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+      <span class="nav-tools">
+        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
+      </span>
+      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
-<i></i><i></i><i></i>
-</button>
-</div>
-</header>
-<div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
-<div class="nav-drawer-h">
-<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
-</div>
-<nav class="nav-drawer-list">
+      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </header>
+  <div class="nav-scrim"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
+    <div class="nav-drawer-h">
+      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
+      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
+    </div>
+    <nav class="nav-drawer-list">
       <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
       <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
       <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
@@ -80,16 +81,16 @@
       <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
       <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
     </nav>
-<div class="nav-drawer-foot">
-<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
-</div>
-</aside>
-<main id="main">
+    <div class="nav-drawer-foot">
+      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
+    </div>
+  </aside>
+  <main id="main">
 <div class="container">
 <header class="page-head">
-<p class="eyebrow">OSS · Scene 05</p>
-<h1><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></h1>
+  <p class="eyebrow">OSS · Scene 05</p>
+  <h1><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></h1>
 <figure class="cx cx-rank" id="o-01-speech-audio-stars-bars" data-cx="o-01-speech-audio-stars-bars" data-cx-kind="rank">
 <figcaption class="cx-cap"><span class="cx-tag"><span data-zh>排序横条</span><span data-en>Ranked bars</span></span><b class="cx-title"><span data-zh>场景内 2 个仓库：Stars 前 2</span><span data-en>2 repositories in this scene: top 2 by stars</span></b><span class="cx-meta"><span data-zh>GitHub 公开快照 2026-12-30 · stars 是热度信号，不是质量排名</span><span data-en>GitHub public snapshot 2026-12-30 · stars are a popularity signal, not a quality ranking</span></span></figcaption>
 <div class="cx-body"><svg class="cx-svg" viewBox="0 0 680 82" role="img" aria-label="横条图：场景内仓库 stars 排行" data-ui-aria-label-zh="横条图：场景内仓库 stars 排行" data-ui-aria-label-en="Bar chart: repository stars in this scene" xmlns="http://www.w3.org/2000/svg"><text x="182" y="23.5" class="cx-bar-label" data-zh text-anchor="end">Whisper</text><text x="182" y="23.5" class="cx-bar-label" data-en text-anchor="end">Whisper</text><rect class="cx-bar-bg" x="190" y="14" width="426" height="12" rx="3"/><rect class="cx-bar" x="190" y="14" width="426.0" height="12" rx="3" fill="var(--brand)"><title>Whisper 116880</title></rect><text x="622" y="23.5" class="cx-bar-val" data-zh>116880 ★</text><text x="622" y="23.5" class="cx-bar-val" data-en>116880 ★</text><text x="182" y="47.5" class="cx-bar-label" data-zh text-anchor="end">GPT-SoVITS</text><text x="182" y="47.5" class="cx-bar-label" data-en text-anchor="end">GPT-SoVITS</text><rect class="cx-bar-bg" x="190" y="38" width="426" height="12" rx="3"/><rect class="cx-bar" x="190" y="38" width="2.0" height="12" rx="3" fill="var(--cyan)"><title>GPT-SoVITS 381</title></rect><text x="198" y="47.5" class="cx-bar-val" data-zh>381 ★</text><text x="198" y="47.5" class="cx-bar-val" data-en>381 ★</text></svg></div>
@@ -98,7 +99,7 @@
 <figcaption class="cx-cap"><span class="cx-tag"><span data-zh>构成条</span><span data-en>Stacked share</span></span><b class="cx-title"><span data-zh>2 个仓库：许可标注构成</span><span data-en>2 repositories: licence tag breakdown</span></b><span class="cx-meta"><span data-zh>按本页仓库清单 tags 计数</span><span data-en>Counted from repository tags in this scene</span></span></figcaption>
 <div class="cx-body"><div class="cx-stacks"><div class="cx-stack-row">
   <div class="cx-stack-head"><b><span data-zh>构成</span><span data-en>Breakdown</span></b><span class="cx-stack-total">2 个</span></div>
-  <div class="cx-stack-bar" role="img" aria-label="构成" data-ui-aria-label-zh="构成" data-ui-aria-label-en="Breakdown"><i class="cx-seg" style="width:100%;background:var(--brand)" title="MIT 2（100%）"><b>2</b></i></div>
+  <div class="cx-stack-bar" role="img" aria-label="构成" data-ui-aria-label-zh="构成" data-ui-aria-label-en="Breakdown"><i class="cx-seg" style="width:100%;background:var(--brand)" title="MIT 2（100%）" data-ui-title-zh="MIT 2（100%）" data-ui-title-en="MIT 2 (100%)"><b>2</b></i></div>
   <div class="cx-legend cx-legend-inline"><span class="cx-lg"><b class="cx-dot" style="background:var(--brand)" aria-hidden="true"></b><span data-zh>MIT</span><span data-en>MIT</span> <em>2</em> <small>100%</small></span></div>
 </div></div></div>
 <details class="cx-data"><summary><span data-zh>看数据表</span><span data-en>View data table</span></summary><div class="cx-data-wrap"><table class="cx-tbl"><thead><tr><th scope="col"><span data-zh>项目</span><span data-en>Item</span></th><th scope="col"><span data-zh>MIT</span><span data-en>MIT</span></th></tr></thead><tbody><tr><th scope="row">构成</th><td>2 (100%)</td></tr></tbody></table></div></details><p class="cx-note"><span data-zh>只统计本页场景仓库；标签缺失归入“未标注/其他”，不代表没有许可。</span><span data-en>Scene repositories only; missing tags fall into “未标注/其他”, not “no licence”.</span></p>
@@ -106,298 +107,298 @@
 <figcaption class="cx-cap"><span class="cx-tag"><span data-zh>构成条</span><span data-en>Stacked share</span></span><b class="cx-title"><span data-zh>2 个仓库：编程语言构成</span><span data-en>2 repositories: language breakdown</span></b><span class="cx-meta"><span data-zh>按本页仓库清单 tags 计数</span><span data-en>Counted from repository tags in this scene</span></span></figcaption>
 <div class="cx-body"><div class="cx-stacks"><div class="cx-stack-row">
   <div class="cx-stack-head"><b><span data-zh>构成</span><span data-en>Breakdown</span></b><span class="cx-stack-total">2 个</span></div>
-  <div class="cx-stack-bar" role="img" aria-label="构成" data-ui-aria-label-zh="构成" data-ui-aria-label-en="Breakdown"><i class="cx-seg" style="width:100%;background:var(--brand)" title="Python 2（100%）"><b>2</b></i></div>
+  <div class="cx-stack-bar" role="img" aria-label="构成" data-ui-aria-label-zh="构成" data-ui-aria-label-en="Breakdown"><i class="cx-seg" style="width:100%;background:var(--brand)" title="Python 2（100%）" data-ui-title-zh="Python 2（100%）" data-ui-title-en="Python 2 (100%)"><b>2</b></i></div>
   <div class="cx-legend cx-legend-inline"><span class="cx-lg"><b class="cx-dot" style="background:var(--brand)" aria-hidden="true"></b><span data-zh>Python</span><span data-en>Python</span> <em>2</em> <small>100%</small></span></div>
 </div></div></div>
 <details class="cx-data"><summary><span data-zh>看数据表</span><span data-en>View data table</span></summary><div class="cx-data-wrap"><table class="cx-tbl"><thead><tr><th scope="col"><span data-zh>项目</span><span data-en>Item</span></th><th scope="col"><span data-zh>Python</span><span data-en>Python</span></th></tr></thead><tbody><tr><th scope="row">构成</th><td>2 (100%)</td></tr></tbody></table></div></details><p class="cx-note"><span data-zh>只统计本页场景仓库；标签缺失归入“未标注/其他”，不代表没有许可。</span><span data-en>Scene repositories only; missing tags fall into “未标注/其他”, not “no licence”.</span></p>
 </figure>
 
-<p class="lede"><span data-zh="">语音分识别（ASR）与合成（TTS）两条链。先看语言、实时性、说话人分离和授权，再选模型。</span><span data-en="">Transcribe, synthesise and separate speakers: check language coverage, latency, streaming and data handling.</span></p>
+  <p class="lede"><span data-zh>语音分识别（ASR）与合成（TTS）两条链。先看语言、实时性、说话人分离和授权，再选模型。</span><span data-en>Transcribe, synthesise and separate speakers: check language coverage, latency, streaming and data handling.</span></p>
 </header>
 <div class="hero-actions">
-<a class="btn primary" href="../all.html?scene=speech-audio"><span data-zh="">看这个场景的全部 →</span><span data-en="">See all in this scene →</span></a>
-<a class="btn" href="../compare.html?ids=whisper,llada3-live,tinyasr"><span data-zh="">并排对比前 3 个</span><span data-en="">Compare first 3</span></a>
-<a class="btn" href="../index.html"><span data-zh="">回首页</span><span data-en="">Home</span></a>
+  <a class="btn primary" href="../all.html?scene=speech-audio"><span data-zh>看这个场景的全部 →</span><span data-en>See all in this scene →</span></a>
+  <a class="btn" href="../compare.html?ids=whisper,llada3-live,tinyasr"><span data-zh>并排对比前 3 个</span><span data-en>Compare first 3</span></a>
+  <a class="btn" href="../index.html"><span data-zh>回首页</span><span data-en>Home</span></a>
 </div>
-<div class="stats"><div><b>21</b><span><span data-zh="">个场景精选</span><span data-en="">selected repos</span></span></div><div><b><span data-zh="">适合会议转写、字幕、配音、语音助手与音频内容生产的人。</span><span data-en="">For meeting notes, voice interfaces and audio archives.</span></b><span><span data-zh="">适合谁</span><span data-en="">Who it is for</span></span></div></div>
-<div class="section-head"><h2><span data-zh="">怎么选</span><span data-en="">How to choose</span></h2><span class="sub"><span data-zh="">先看条件，再对到仓库</span><span data-en="">Find your constraint, then the repo</span></span></div>
-<div class="dec-board"><div class="dec-row"><span class="dec-idx">01</span><div class="dec-if"><span data-zh="">多语言转写基线</span><span data-en="">Fast local transcription</span></div><span aria-hidden="true" class="dec-arrow">→</span><div class="dec-pick"><span data-zh="">Whisper；更快更省：faster-whisper。</span><span data-en="">Whisper variants; streaming: check chunking and VAD.</span></div></div><div class="dec-row"><span class="dec-idx">02</span><div class="dec-if"><span data-zh="">中文会议与标点</span><span data-en="">Speaker labels and timestamps</span></div><span aria-hidden="true" class="dec-arrow">→</span><div class="dec-pick"><span data-zh="">FunASR；词级时间戳：WhisperX。</span><span data-en="">test on your own recordings.</span></div></div><div class="dec-row dec-row--tip"><span class="dec-idx">03</span><div class="dec-if"><span data-zh="">中文 TTS：CosyVoice；少样本克隆：GPT-SoVITS（必须授权）。</span><span data-en="">Voice cloning needs explicit consent and an abuse-review path.</span></div></div></div>
-<div class="note"><b><span data-zh="">不适合：</span><span data-en="">Not for: </span></b><span data-zh="">声音克隆不是玩具。没有本人授权，不要克隆、不要冒充、不要商用。</span><span data-en="">Do not upload confidential audio to a service you have not reviewed.</span></div>
-<div class="section-head"><h2>21 <span data-zh="">个仓库</span><span data-en="">repos</span></h2><span class="sub"><span data-zh="">按上手顺序，不是按 star</span><span data-en="">Ordered by onboarding, not stars</span></span></div>
-<div class="repo-grid"><article class="repo-card" data-id="whisper" data-lang="Python" data-license="permissive" data-scene="speech-audio" data-search="whisper openai 的语音识别模型与推理代码，多语言、带时间戳，安装简单。 python mit asr" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="../repos/whisper.html">Whisper</a></h3>
-<p class="repo-owner">openai / whisper</p>
-<p><span data-zh="">OpenAI 的语音识别模型与推理代码，多语言、带时间戳，安装简单。</span><span data-en="">OpenAI’s speech-recognition models and inference code, multilingual and timestamp-capable, with a simple install.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>113.0k</dd></div>
-<div><dt>最近推送</dt><dd>2026-08-31</dd></div>
-</dl>
-<a class="repo-link" href="../repos/whisper.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="llada3-live" data-lang="—" data-license="other" data-scene="speech-audio" data-search="llada3.0-live 蚂蚁 inclusionai 的中英文全双工语音到语音模型仓库：流式音频编码器把 400ms 音频块压成 5 个 embedding，7.9b moe thinker（每 token 激活 1.3b）边听边说并决定回应/确认/沉默，talker 流式输出 24khz 语音；可把搜索、computer-use、桌面 agent 任务异步委派，后台执行时继续对话；thinker 同时优化自回归与块扩散做自推测解码（官方称 2.63 token/次前向）。推理代码 apache-2.0（部分源自 sglang / sglang-omni），thinker 随附 apache license 2.0；第三方报道称 talker 语音合成器权重未单独标注许可；arxiv 2612.44721。 apache-2.0 code thinker apache-2.0 full-duplex speech-to-speech async delegation inclusionai" data-tier="scale">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-scale"><span data-zh="">规模 / 性能</span><span data-en="">Scale / performance</span></span></div>
-<h3 class="repo-name"><a href="../repos/llada3-live.html">LLaDA3.0-Live</a></h3>
-<p class="repo-owner">inclusionAI / LLaDA3.0-Live</p>
-<p><span data-zh="">蚂蚁 inclusionAI 的中英文全双工语音到语音模型仓库：流式音频编码器把 400ms 音频块压成 5 个 embedding，7.9B MoE Thinker（每 token 激活 1.3B）边听边说并决定回应/确认/沉默，Talker 流式输出 24kHz 语音；可把搜索、computer-use、桌面 Agent 任务异步委派，后台执行时继续对话；Thinker 同时优化自回归与块扩散做自推测解码（官方称 2.63 token/次前向）。推理代码 Apache-2.0（部分源自 SGLang / SGLang-Omni），Thinker 随附 Apache License 2.0；第三方报道称 Talker 语音合成器权重未单独标注许可；arXiv 2612.44721。</span><span data-en="">Ant inclusionAI’s Chinese-English full-duplex speech-to-speech repository: a streaming encoder turns 400ms audio chunks into five embeddings for a 7.9B MoE Thinker (1.3B active per token) that listens while speaking and chooses to answer, acknowledge or stay silent; a Talker streams 24kHz speech; search, computer-use and desktop-agent tasks can be delegated asynchronously while conversation continues; the Thinker jointly optimises autoregressive and block-diffusion objectives for self-speculative decoding (vendor-reported 2.63 tokens per forward). Inference code is Apache-2.0 (partly from SGLang / SGLang-Omni), the Thinker ships with Apache License 2.0, and third-party reports say the Talker speech-synthesizer weights have no separately stated licence; arXiv 2612.44721.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>见仓库</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/llada3-live.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="tinyasr" data-lang="—" data-license="permissive" data-scene="speech-audio" data-search="tinyasr telegram 开源的超轻端侧语音识别库与模型集：38 个 int4 zipformer 模型覆盖 75 种语言/文字变体，每模型 gzip 压缩后约 30–38 mib；支持流式与整段二遍解码、标点/大小写、词级时间戳、长文段落切分、silero vad、末尾检测与 78 语言的 tinylid（约 4 mib）。rust 库带 c api 与 webassembly，可在手机/桌面/浏览器离线跑；readme 自报约 39× 实时（galaxy z fold7）、约 120× 实时（m5 pro 4 线程）、约 60× 实时（chrome wasm，m5 pro 4 线程）。2026-12-29 仓库及 models/ 权重改为 apache-2.0（此前 gpl-3.0）；hugging face 页面元数据在 12-30 检索仍显示旧 gpl-3.0，使用前以仓库 license 为准。作者自报 73 种语言 209 项测试平均 wer 12.3%，无独立复现。 apache-2.0 asr on-device int4 zipformer webassembly rust" data-tier="local">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-local"><span data-zh="">本地优先</span><span data-en="">Local-first</span></span></div>
-<h3 class="repo-name"><a href="../repos/tinyasr.html">TinyASR</a></h3>
-<p class="repo-owner">dkaraush / tinyasr</p>
-<p><span data-zh="">Telegram 开源的超轻端侧语音识别库与模型集：38 个 INT4 Zipformer 模型覆盖 75 种语言/文字变体，每模型 gzip 压缩后约 30–38 MiB；支持流式与整段二遍解码、标点/大小写、词级时间戳、长文段落切分、Silero VAD、末尾检测与 78 语言的 tinylid（约 4 MiB）。Rust 库带 C API 与 WebAssembly，可在手机/桌面/浏览器离线跑；README 自报约 39× 实时（Galaxy Z Fold7）、约 120× 实时（M5 Pro 4 线程）、约 60× 实时（Chrome WASM，M5 Pro 4 线程）。2026-12-29 仓库及 models/ 权重改为 Apache-2.0（此前 GPL-3.0）；Hugging Face 页面元数据在 12-30 检索仍显示旧 gpl-3.0，使用前以仓库 LICENSE 为准。作者自报 73 种语言 209 项测试平均 WER 12.3%，无独立复现。</span><span data-en="">Telegram’s ultra-light on-device speech-recognition library and model set: 38 INT4 Zipformer models cover 75 languages/script variants at about 30–38 MiB gzipped per model; supports streaming plus a full-context second pass, punctuation/capitalisation, word timestamps, paragraph splitting for long text, Silero VAD, end-of-turn detection and 78-language tinylid (about 4 MiB). The Rust library ships a C API and WebAssembly for offline mobile, desktop and browser use; the README claims about 39× real time on Galaxy Z Fold7, 120× on M5 Pro with four threads and 60× in Chrome WASM on M5 Pro. The repository and models/ weights switched to Apache-2.0 on 29 December 2026 (previously GPL-3.0), while Hugging Face metadata still showed gpl-3.0 on 30 December — rely on the repository LICENSE. The author reports 12.3% average WER across 209 tests in 73 languages with no independent reproduction.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/tinyasr.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="faster-whisper" data-lang="Python" data-license="permissive" data-scene="speech-audio" data-search="faster-whisper 用 ctranslate2 重写 whisper 推理，速度更快、显存更省。 python mit ctranslate2" data-tier="light">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-light"><span data-zh="">轻量</span><span data-en="">Lightweight</span></span></div>
-<h3 class="repo-name"><a href="../repos/faster-whisper.html">faster-whisper</a></h3>
-<p class="repo-owner">SYSTRAN / faster-whisper</p>
-<p><span data-zh="">用 CTranslate2 重写 Whisper 推理，速度更快、显存更省。</span><span data-en="">A CTranslate2 reimplementation of Whisper inference with faster speed and lower memory use.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>26.9k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-12</dd></div>
-</dl>
-<a class="repo-link" href="../repos/faster-whisper.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="funasr" data-lang="Python" data-license="permissive" data-scene="speech-audio" data-search="funasr 阿里达摩院的语音识别工具链，中文 asr、标点、热词、说话人分离齐全。 python mit 中文 asr" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/funasr.html">FunASR</a></h3>
-<p class="repo-owner">modelscope / FunASR</p>
-<p><span data-zh="">阿里达摩院的语音识别工具链，中文 ASR、标点、热词、说话人分离齐全。</span><span data-en="">Alibaba DAMO’s speech-recognition toolchain with Chinese ASR, punctuation, hotwords and speaker diarisation.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>21.1k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-18</dd></div>
-</dl>
-<a class="repo-link" href="../repos/funasr.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="cosyvoice" data-lang="Python" data-license="permissive" data-scene="speech-audio" data-search="cosyvoice 零样本语音合成与音色克隆，支持多语言与情感控制。 python apache-2.0 tts" data-tier="niche">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-niche"><span data-zh="">特定场景</span><span data-en="">Niche</span></span></div>
-<h3 class="repo-name"><a href="../repos/cosyvoice.html">CosyVoice</a></h3>
-<p class="repo-owner">FunAudioLLM / CosyVoice</p>
-<p><span data-zh="">零样本语音合成与音色克隆，支持多语言与情感控制。</span><span data-en="">Zero-shot speech synthesis and voice cloning with multilingual and emotional control.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>24.4k</dd></div>
-<div><dt>最近推送</dt><dd>2026-05-25</dd></div>
-</dl>
-<a class="repo-link" href="../repos/cosyvoice.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="chattts" data-lang="Python" data-license="strong" data-scene="speech-audio" data-search="chattts 面向对话场景的 tts，韵律自然，支持中英文与笑声等副语言。 python mit 对话 tts" data-tier="light">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-light"><span data-zh="">轻量</span><span data-en="">Lightweight</span></span></div>
-<h3 class="repo-name"><a href="../repos/chattts.html">ChatTTS</a></h3>
-<p class="repo-owner">2noise / ChatTTS</p>
-<p><span data-zh="">面向对话场景的 TTS，韵律自然，支持中英文与笑声等副语言。</span><span data-en="">A conversational TTS model with natural prosody, Chinese and English support and paralinguistic cues such as laughter.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>AGPL-3.0</dd></div>
-<div><dt>Stars</dt><dd>40.0k</dd></div>
-<div><dt>最近推送</dt><dd>2026-04-10</dd></div>
-</dl>
-<a class="repo-link" href="../repos/chattts.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="fish-speech" data-lang="Python" data-license="other" data-scene="speech-audio" data-search="fish speech 多语言 tts 与音色克隆，强调少样本、跨语言与情感表达。 python apache-2.0 tts" data-tier="niche">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-niche"><span data-zh="">特定场景</span><span data-en="">Niche</span></span></div>
-<h3 class="repo-name"><a href="../repos/fish-speech.html">Fish Speech</a></h3>
-<p class="repo-owner">fishaudio / fish-speech</p>
-<p><span data-zh="">多语言 TTS 与音色克隆，强调少样本、跨语言与情感表达。</span><span data-en="">Multilingual TTS and voice cloning with a focus on few-shot, cross-lingual and emotional expression.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>NOASSERTION</dd></div>
-<div><dt>Stars</dt><dd>33.8k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-14</dd></div>
-</dl>
-<a class="repo-link" href="../repos/fish-speech.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="whisperx" data-lang="Python" data-license="permissive" data-scene="speech-audio" data-search="whisperx whisper 的批处理加速版：vad 切分、词级对齐与说话人分离，输出带时间戳的转写与字幕。 python bsd-2-clause 词级时间戳" data-tier="light">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-light"><span data-zh="">轻量</span><span data-en="">Lightweight</span></span></div>
-<h3 class="repo-name"><a href="../repos/whisperx.html">WhisperX</a></h3>
-<p class="repo-owner">m-bain / whisperX</p>
-<p><span data-zh="">Whisper 的批处理加速版：VAD 切分、词级对齐与说话人分离，输出带时间戳的转写与字幕。</span><span data-en="">A batched and accelerated Whisper pipeline with VAD segmentation, word-level alignment and speaker diarisation, producing timestamped transcripts and subtitles.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>BSD-2-Clause</dd></div>
-<div><dt>Stars</dt><dd>25.5k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-12</dd></div>
-</dl>
-<a class="repo-link" href="../repos/whisperx.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="gpt-sovits" data-lang="Python" data-license="permissive" data-scene="speech-audio" data-search="gpt-sovits 少样本语音克隆与 tts：约 1 分钟干净语音就能微调，支持中英日跨语言，带训练与推理 webui。 python mit 语音克隆" data-tier="niche">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-niche"><span data-zh="">特定场景</span><span data-en="">Niche</span></span></div>
-<h3 class="repo-name"><a href="../repos/gpt-sovits.html">GPT-SoVITS</a></h3>
-<p class="repo-owner">RVC-Boss / GPT-SoVITS</p>
-<p><span data-zh="">少样本语音克隆与 TTS：约 1 分钟干净语音就能微调，支持中英日跨语言，带训练与推理 WebUI。</span><span data-en="">Few-shot voice cloning and TTS: fine-tune on about one minute of clean speech, support Chinese, English and Japanese cross-lingual output, with training and inference web UIs.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>64.1k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-11</dd></div>
-</dl>
-<a class="repo-link" href="../repos/gpt-sovits.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="vibevoice" data-lang="Python" data-license="permissive" data-scene="speech-audio" data-search="vibevoice 微软开源语音模型家族：60 分钟长音频转写（谁在何时说了什么）、50+ 语言与流式 asr；tts 代码已因滥用下架。 python mit 语音识别 长音频 50+ 语言" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="../repos/vibevoice.html">VibeVoice</a></h3>
-<p class="repo-owner">microsoft / VibeVoice</p>
-<p><span data-zh="">微软开源语音模型家族：60 分钟长音频转写（谁在何时说了什么）、50+ 语言与流式 ASR；TTS 代码已因滥用下架。</span><span data-en="">Microsoft’s open speech model family: 60-minute audio transcription with who spoke when, 50+ languages and streaming ASR; the TTS code was withdrawn because of misuse.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>57.3k</dd></div>
-<div><dt>最近推送</dt><dd>2026-10-08</dd></div>
-</dl>
-<a class="repo-link" href="../repos/vibevoice.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="sensevoice" data-lang="C" data-license="permissive" data-scene="speech-audio" data-search="sensevoice 多语言语音理解模型，做 asr、语种识别、情感识别和音频事件检测，非自回归，推理延迟低。 python mit asr 多语言 情感识别" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/sensevoice.html">SenseVoice</a></h3>
-<p class="repo-owner">FunAudioLLM / SenseVoice</p>
-<p><span data-zh="">多语言语音理解模型，做 ASR、语种识别、情感识别和音频事件检测，非自回归，推理延迟低。</span><span data-en="">A multilingual speech-understanding model for ASR, language identification, emotion recognition and audio-event detection, with low non-autoregressive latency.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>C</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>9.8k</dd></div>
-<div><dt>最近推送</dt><dd>2026-09-30</dd></div>
-</dl>
-<a class="repo-link" href="../repos/sensevoice.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="index-tts" data-lang="Python" data-license="other" data-scene="speech-audio" data-search="indextts b 站开源的工业级 tts，支持零样本音色克隆、情感与语速控制，中文/英文，非自回归。 python tts 音色克隆 中文 情感控制" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/index-tts.html">IndexTTS</a></h3>
-<p class="repo-owner">index-tts / index-tts</p>
-<p><span data-zh="">B 站开源的工业级 TTS，支持零样本音色克隆、情感与语速控制，中文/英文，非自回归。</span><span data-en="">Bilibili’s industrial-grade open TTS with zero-shot voice cloning, emotion and speed control, Chinese and English, non-autoregressive.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>NOASSERTION</dd></div>
-<div><dt>Stars</dt><dd>25.2k</dd></div>
-<div><dt>最近推送</dt><dd>2026-09-29</dd></div>
-</dl>
-<a class="repo-link" href="../repos/index-tts.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="pyannote-audio" data-lang="Jupyter Notebook" data-license="permissive" data-scene="speech-audio" data-search="pyannote.audio 说话人日志工具包，覆盖 vad、speaker embedding、聚类和端到端 diarization pipeline。 python mit 说话人分离 diarization 会议" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/pyannote-audio.html">pyannote.audio</a></h3>
-<p class="repo-owner">pyannote / pyannote-audio</p>
-<p><span data-zh="">说话人日志工具包，覆盖 VAD、speaker embedding、聚类和端到端 diarization pipeline。</span><span data-en="">A speaker-diarisation toolkit covering VAD, speaker embeddings, clustering and end-to-end diarisation pipelines.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Jupyter Notebook</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>10.8k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-19</dd></div>
-</dl>
-<a class="repo-link" href="../repos/pyannote-audio.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="kokoro" data-lang="Python" data-license="permissive" data-scene="speech-audio" data-search="kokoro 82m 参数的开源 tts 推理库：轻量、快，apache 权重，提供多语言 voicepack 与 pip 包，适合本地与边缘部署。 python apache-2.0 tts 82m" data-tier="light">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-light"><span data-zh="">轻量</span><span data-en="">Lightweight</span></span></div>
-<h3 class="repo-name"><a href="../repos/kokoro.html">Kokoro</a></h3>
-<p class="repo-owner">hexgrad / kokoro</p>
-<p><span data-zh="">82M 参数的开源 TTS 推理库：轻量、快，Apache 权重，提供多语言 voicepack 与 pip 包，适合本地与边缘部署。</span><span data-en="">An 82M-parameter open TTS inference library: lightweight and fast, with Apache-licensed weights, multilingual voice packs and a pip package for local or edge deployment.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>10.3k</dd></div>
-<div><dt>最近推送</dt><dd>2025-08-06</dd></div>
-</dl>
-<a class="repo-link" href="../repos/kokoro.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="f5-tts" data-lang="Python" data-license="permissive" data-scene="speech-audio" data-search="f5-tts 基于 flow matching 与 diffusion transformer 的 tts：用短参考音频做零样本声音克隆，支持中英与速度控制，提供训练与推理代码。 python mit tts 声音克隆" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/f5-tts.html">F5-TTS</a></h3>
-<p class="repo-owner">SWivid / F5-TTS</p>
-<p><span data-zh="">基于 Flow Matching 与 Diffusion Transformer 的 TTS：用短参考音频做零样本声音克隆，支持中英与速度控制，提供训练与推理代码。</span><span data-en="">A TTS model based on Flow Matching and a Diffusion Transformer: zero-shot voice cloning from a short reference, Chinese and English, with speed control and training code.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>MIT</dd></div>
-<div><dt>Stars</dt><dd>15.6k</dd></div>
-<div><dt>最近推送</dt><dd>2026-11-03</dd></div>
-</dl>
-<a class="repo-link" href="../repos/f5-tts.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="livekit-agents" data-lang="—" data-license="permissive" data-scene="speech-audio" data-search="livekit agents 实时语音/视频 agent 框架：webrtc 传输、语音活动检测、打断、工具调用与多模态管线放在一套运行时里。 python apache-2.0 实时语音 webrtc" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/livekit-agents.html">LiveKit Agents</a></h3>
-<p class="repo-owner">livekit / agents</p>
-<p><span data-zh="">实时语音/视频 Agent 框架：WebRTC 传输、语音活动检测、打断、工具调用与多模态管线放在一套运行时里。</span><span data-en="">A realtime voice/video agent framework: WebRTC transport, VAD, interruption, tool calls and multimodal pipelines in one runtime.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/livekit-agents.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="pipecat" data-lang="—" data-license="permissive" data-scene="speech-audio" data-search="pipecat 面向语音与多模态应用的实时管线框架：把 transport、vad、stt、llm、tts 与打断串成可观测的帧流。 python bsd-2-clause 实时语音 多模态管线" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/pipecat.html">Pipecat</a></h3>
-<p class="repo-owner">pipecat-ai / pipecat</p>
-<p><span data-zh="">面向语音与多模态应用的实时管线框架：把 transport、VAD、STT、LLM、TTS 与打断串成可观测的帧流。</span><span data-en="">A realtime pipeline framework for voice and multimodal apps: transport, VAD, STT, LLM, TTS and interruption as an observable frame stream.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>BSD-2-Clause</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/pipecat.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="speech-to-speech" data-lang="Python" data-license="permissive" data-scene="speech-audio" data-search="speech-to-speech hugging face 的开源语音 agent 流水线：把 vad、asr、llm、tts 串成可本地跑的实时语音对话。 python apache-2.0 语音对话 本地优先" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="../repos/speech-to-speech.html">Speech-to-Speech</a></h3>
-<p class="repo-owner">huggingface / speech-to-speech</p>
-<p><span data-zh="">Hugging Face 的开源语音 agent 流水线：把 VAD、ASR、LLM、TTS 串成可本地跑的实时语音对话。</span><span data-en="">Hugging Face’s open voice-agent pipeline: VAD, ASR, LLM and TTS chained into a real-time spoken dialogue you can run locally.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>Python</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>14.0k</dd></div>
-<div><dt>最近推送</dt><dd>2026-12-05</dd></div>
-</dl>
-<a class="repo-link" href="../repos/speech-to-speech.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="zyphra-zonos3-small" data-lang="—" data-license="permissive" data-scene="speech-audio" data-search="zonos3-small zyphra 开源的 61b 总参 / 3.9b 激活 moe 音频-语言模型：单一模型覆盖 tts、asr 与通用音频理解，支持 1–240 秒参考音频克隆、声音设计、多说话人、流式输出和 195 种语言翻译；仓库含推理引擎、openai 兼容服务端、python 库与 web studio。 python apache-2.0 moe tts asr audio-language zyphra" data-tier="prod">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh="">生产可用</span><span data-en="">Production</span></span></div>
-<h3 class="repo-name"><a href="../repos/zyphra-zonos3-small.html">ZONOS3-Small</a></h3>
-<p class="repo-owner">Zyphra / ZONOS3-Small</p>
-<p><span data-zh="">Zyphra 开源的 61B 总参 / 3.9B 激活 MoE 音频-语言模型：单一模型覆盖 TTS、ASR 与通用音频理解，支持 1–240 秒参考音频克隆、声音设计、多说话人、流式输出和 195 种语言翻译；仓库含推理引擎、OpenAI 兼容服务端、Python 库与 Web Studio。</span><span data-en="">Zyphra’s open-weight 61B-total / 3.9B-active MoE audio-language model: one model covers TTS, ASR and general audio understanding, with 1–240s reference-audio cloning, voice design, multi-speaker scenes, streaming and translation into 195 languages; the repo ships an inference engine, OpenAI-compatible server, Python library and web studio.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/zyphra-zonos3-small.html">看仓库卡 →</a>
-</article><article class="repo-card" data-id="liveact" data-lang="—" data-license="permissive" data-scene="speech-audio" data-search="liveact 全双工语音 agent 框架：在 minicpm-o 4.5 8b 前端上以约 1.32% 可训练参数（lora/mlp 适配器）加入 1 秒时钟楼层控制、非阻塞工具调用与连续感知-行动；配 1,082 小时语音训练与开源适配器。 python apache-2.0 full-duplex voice agent tool calling minicpm-o" data-tier="start">
-<div class="repo-top"><span class="badge"><span data-zh="">语音与音频</span><span data-en="">Speech &amp; Audio</span></span><span class="badge tier-start"><span data-zh="">先试这个</span><span data-en="">Start here</span></span></div>
-<h3 class="repo-name"><a href="../repos/liveact.html">LiveAct</a></h3>
-<p class="repo-owner">ictnlp / LiveAct</p>
-<p><span data-zh="">全双工语音 Agent 框架：在 MiniCPM-o 4.5 8B 前端上以约 1.32% 可训练参数（LoRA/MLP 适配器）加入 1 秒时钟楼层控制、非阻塞工具调用与连续感知-行动；配 1,082 小时语音训练与开源适配器。</span><span data-en="">A full-duplex voice-agent framework that adds a one-second clock for floor control, non-blocking tool calling and continuous perception–action to a MiniCPM-o 4.5 8B front end using about 1.32% trainable parameters (LoRA/MLP adapters), with 1,082 hours of speech training and released adapters.</span></p>
-<dl class="repo-facts">
-<div><dt>语言</dt><dd>—</dd></div>
-<div><dt>许可</dt><dd>Apache-2.0</dd></div>
-<div><dt>Stars</dt><dd>—</dd></div>
-<div><dt>最近推送</dt><dd>—</dd></div>
-</dl>
-<a class="repo-link" href="../repos/liveact.html">看仓库卡 →</a>
+<div class="stats"><div><b>21</b><span><span data-zh>个场景精选</span><span data-en>selected repos</span></span></div><div><b><span data-zh>适合会议转写、字幕、配音、语音助手与音频内容生产的人。</span><span data-en>For meeting notes, voice interfaces and audio archives.</span></b><span><span data-zh>适合谁</span><span data-en>Who it is for</span></span></div></div>
+<div class="section-head"><h2><span data-zh>怎么选</span><span data-en>How to choose</span></h2><span class="sub"><span data-zh>先看条件，再对到仓库</span><span data-en>Find your constraint, then the repo</span></span></div>
+<div class="dec-board"><div class="dec-row"><span class="dec-idx">01</span><div class="dec-if"><span data-zh>多语言转写基线</span><span data-en>Fast local transcription</span></div><span class="dec-arrow" aria-hidden="true">→</span><div class="dec-pick"><span data-zh>Whisper；更快更省：faster-whisper。</span><span data-en>Whisper variants; streaming: check chunking and VAD.</span></div></div><div class="dec-row"><span class="dec-idx">02</span><div class="dec-if"><span data-zh>中文会议与标点</span><span data-en>Speaker labels and timestamps</span></div><span class="dec-arrow" aria-hidden="true">→</span><div class="dec-pick"><span data-zh>FunASR；词级时间戳：WhisperX。</span><span data-en>test on your own recordings.</span></div></div><div class="dec-row dec-row--tip"><span class="dec-idx">03</span><div class="dec-if"><span data-zh>中文 TTS：CosyVoice；少样本克隆：GPT-SoVITS（必须授权）。</span><span data-en>Voice cloning needs explicit consent and an abuse-review path.</span></div></div></div>
+<div class="note"><b><span data-zh>不适合：</span><span data-en>Not for: </span></b><span data-zh>声音克隆不是玩具。没有本人授权，不要克隆、不要冒充、不要商用。</span><span data-en>Do not upload confidential audio to a service you have not reviewed.</span></div>
+<div class="section-head"><h2>21 <span data-zh>个仓库</span><span data-en>repos</span></h2><span class="sub"><span data-zh>按上手顺序，不是按 star</span><span data-en>Ordered by onboarding, not stars</span></span></div>
+<div class="repo-grid"><article class="repo-card" data-id="whisper" data-scene="speech-audio" data-lang="Python" data-license="permissive" data-tier="start" data-search="whisper openai 的语音识别模型与推理代码，多语言、带时间戳，安装简单。 python mit asr">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-start"><span data-zh>先试这个</span><span data-en>Start here</span></span></div>
+  <h3 class="repo-name"><a href="../repos/whisper.html">Whisper</a></h3>
+  <p class="repo-owner">openai / whisper</p>
+  <p><span data-zh>OpenAI 的语音识别模型与推理代码，多语言、带时间戳，安装简单。</span><span data-en>OpenAI’s speech-recognition models and inference code, multilingual and timestamp-capable, with a simple install.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>113.0k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-08-31</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/whisper.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="llada3-live" data-scene="speech-audio" data-lang="—" data-license="other" data-tier="scale" data-search="llada3.0-live 蚂蚁 inclusionai 的中英文全双工语音到语音模型仓库：流式音频编码器把 400ms 音频块压成 5 个 embedding，7.9b moe thinker（每 token 激活 1.3b）边听边说并决定回应/确认/沉默，talker 流式输出 24khz 语音；可把搜索、computer-use、桌面 agent 任务异步委派，后台执行时继续对话；thinker 同时优化自回归与块扩散做自推测解码（官方称 2.63 token/次前向）。推理代码 apache-2.0（部分源自 sglang / sglang-omni），thinker 随附 apache license 2.0；第三方报道称 talker 语音合成器权重未单独标注许可；arxiv 2612.44721。 apache-2.0 code thinker apache-2.0 full-duplex speech-to-speech async delegation inclusionai">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-scale"><span data-zh>规模 / 性能</span><span data-en>Scale / performance</span></span></div>
+  <h3 class="repo-name"><a href="../repos/llada3-live.html">LLaDA3.0-Live</a></h3>
+  <p class="repo-owner">inclusionAI / LLaDA3.0-Live</p>
+  <p><span data-zh>蚂蚁 inclusionAI 的中英文全双工语音到语音模型仓库：流式音频编码器把 400ms 音频块压成 5 个 embedding，7.9B MoE Thinker（每 token 激活 1.3B）边听边说并决定回应/确认/沉默，Talker 流式输出 24kHz 语音；可把搜索、computer-use、桌面 Agent 任务异步委派，后台执行时继续对话；Thinker 同时优化自回归与块扩散做自推测解码（官方称 2.63 token/次前向）。推理代码 Apache-2.0（部分源自 SGLang / SGLang-Omni），Thinker 随附 Apache License 2.0；第三方报道称 Talker 语音合成器权重未单独标注许可；arXiv 2612.44721。</span><span data-en>Ant inclusionAI’s Chinese-English full-duplex speech-to-speech repository: a streaming encoder turns 400ms audio chunks into five embeddings for a 7.9B MoE Thinker (1.3B active per token) that listens while speaking and chooses to answer, acknowledge or stay silent; a Talker streams 24kHz speech; search, computer-use and desktop-agent tasks can be delegated asynchronously while conversation continues; the Thinker jointly optimises autoregressive and block-diffusion objectives for self-speculative decoding (vendor-reported 2.63 tokens per forward). Inference code is Apache-2.0 (partly from SGLang / SGLang-Omni), the Thinker ships with Apache License 2.0, and third-party reports say the Talker speech-synthesizer weights have no separately stated licence; arXiv 2612.44721.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>见仓库</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/llada3-live.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="tinyasr" data-scene="speech-audio" data-lang="—" data-license="permissive" data-tier="local" data-search="tinyasr telegram 开源的超轻端侧语音识别库与模型集：38 个 int4 zipformer 模型覆盖 75 种语言/文字变体，每模型 gzip 压缩后约 30–38 mib；支持流式与整段二遍解码、标点/大小写、词级时间戳、长文段落切分、silero vad、末尾检测与 78 语言的 tinylid（约 4 mib）。rust 库带 c api 与 webassembly，可在手机/桌面/浏览器离线跑；readme 自报约 39× 实时（galaxy z fold7）、约 120× 实时（m5 pro 4 线程）、约 60× 实时（chrome wasm，m5 pro 4 线程）。2026-12-29 仓库及 models/ 权重改为 apache-2.0（此前 gpl-3.0）；hugging face 页面元数据在 12-30 检索仍显示旧 gpl-3.0，使用前以仓库 license 为准。作者自报 73 种语言 209 项测试平均 wer 12.3%，无独立复现。 apache-2.0 asr on-device int4 zipformer webassembly rust">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-local"><span data-zh>本地优先</span><span data-en>Local-first</span></span></div>
+  <h3 class="repo-name"><a href="../repos/tinyasr.html">TinyASR</a></h3>
+  <p class="repo-owner">dkaraush / tinyasr</p>
+  <p><span data-zh>Telegram 开源的超轻端侧语音识别库与模型集：38 个 INT4 Zipformer 模型覆盖 75 种语言/文字变体，每模型 gzip 压缩后约 30–38 MiB；支持流式与整段二遍解码、标点/大小写、词级时间戳、长文段落切分、Silero VAD、末尾检测与 78 语言的 tinylid（约 4 MiB）。Rust 库带 C API 与 WebAssembly，可在手机/桌面/浏览器离线跑；README 自报约 39× 实时（Galaxy Z Fold7）、约 120× 实时（M5 Pro 4 线程）、约 60× 实时（Chrome WASM，M5 Pro 4 线程）。2026-12-29 仓库及 models/ 权重改为 Apache-2.0（此前 GPL-3.0）；Hugging Face 页面元数据在 12-30 检索仍显示旧 gpl-3.0，使用前以仓库 LICENSE 为准。作者自报 73 种语言 209 项测试平均 WER 12.3%，无独立复现。</span><span data-en>Telegram’s ultra-light on-device speech-recognition library and model set: 38 INT4 Zipformer models cover 75 languages/script variants at about 30–38 MiB gzipped per model; supports streaming plus a full-context second pass, punctuation/capitalisation, word timestamps, paragraph splitting for long text, Silero VAD, end-of-turn detection and 78-language tinylid (about 4 MiB). The Rust library ships a C API and WebAssembly for offline mobile, desktop and browser use; the README claims about 39× real time on Galaxy Z Fold7, 120× on M5 Pro with four threads and 60× in Chrome WASM on M5 Pro. The repository and models/ weights switched to Apache-2.0 on 29 December 2026 (previously GPL-3.0), while Hugging Face metadata still showed gpl-3.0 on 30 December — rely on the repository LICENSE. The author reports 12.3% average WER across 209 tests in 73 languages with no independent reproduction.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/tinyasr.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="faster-whisper" data-scene="speech-audio" data-lang="Python" data-license="permissive" data-tier="light" data-search="faster-whisper 用 ctranslate2 重写 whisper 推理，速度更快、显存更省。 python mit ctranslate2">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-light"><span data-zh>轻量</span><span data-en>Lightweight</span></span></div>
+  <h3 class="repo-name"><a href="../repos/faster-whisper.html">faster-whisper</a></h3>
+  <p class="repo-owner">SYSTRAN / faster-whisper</p>
+  <p><span data-zh>用 CTranslate2 重写 Whisper 推理，速度更快、显存更省。</span><span data-en>A CTranslate2 reimplementation of Whisper inference with faster speed and lower memory use.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>26.9k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-12</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/faster-whisper.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="funasr" data-scene="speech-audio" data-lang="Python" data-license="permissive" data-tier="prod" data-search="funasr 阿里达摩院的语音识别工具链，中文 asr、标点、热词、说话人分离齐全。 python mit 中文 asr">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/funasr.html">FunASR</a></h3>
+  <p class="repo-owner">modelscope / FunASR</p>
+  <p><span data-zh>阿里达摩院的语音识别工具链，中文 ASR、标点、热词、说话人分离齐全。</span><span data-en>Alibaba DAMO’s speech-recognition toolchain with Chinese ASR, punctuation, hotwords and speaker diarisation.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>21.1k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-18</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/funasr.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="cosyvoice" data-scene="speech-audio" data-lang="Python" data-license="permissive" data-tier="niche" data-search="cosyvoice 零样本语音合成与音色克隆，支持多语言与情感控制。 python apache-2.0 tts">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-niche"><span data-zh>特定场景</span><span data-en>Niche</span></span></div>
+  <h3 class="repo-name"><a href="../repos/cosyvoice.html">CosyVoice</a></h3>
+  <p class="repo-owner">FunAudioLLM / CosyVoice</p>
+  <p><span data-zh>零样本语音合成与音色克隆，支持多语言与情感控制。</span><span data-en>Zero-shot speech synthesis and voice cloning with multilingual and emotional control.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>24.4k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-05-25</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/cosyvoice.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="chattts" data-scene="speech-audio" data-lang="Python" data-license="strong" data-tier="light" data-search="chattts 面向对话场景的 tts，韵律自然，支持中英文与笑声等副语言。 python mit 对话 tts">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-light"><span data-zh>轻量</span><span data-en>Lightweight</span></span></div>
+  <h3 class="repo-name"><a href="../repos/chattts.html">ChatTTS</a></h3>
+  <p class="repo-owner">2noise / ChatTTS</p>
+  <p><span data-zh>面向对话场景的 TTS，韵律自然，支持中英文与笑声等副语言。</span><span data-en>A conversational TTS model with natural prosody, Chinese and English support and paralinguistic cues such as laughter.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>AGPL-3.0</dd></div>
+    <div><dt>Stars</dt><dd>40.0k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-04-10</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/chattts.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="fish-speech" data-scene="speech-audio" data-lang="Python" data-license="other" data-tier="niche" data-search="fish speech 多语言 tts 与音色克隆，强调少样本、跨语言与情感表达。 python apache-2.0 tts">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-niche"><span data-zh>特定场景</span><span data-en>Niche</span></span></div>
+  <h3 class="repo-name"><a href="../repos/fish-speech.html">Fish Speech</a></h3>
+  <p class="repo-owner">fishaudio / fish-speech</p>
+  <p><span data-zh>多语言 TTS 与音色克隆，强调少样本、跨语言与情感表达。</span><span data-en>Multilingual TTS and voice cloning with a focus on few-shot, cross-lingual and emotional expression.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>NOASSERTION</dd></div>
+    <div><dt>Stars</dt><dd>33.8k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-14</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/fish-speech.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="whisperx" data-scene="speech-audio" data-lang="Python" data-license="permissive" data-tier="light" data-search="whisperx whisper 的批处理加速版：vad 切分、词级对齐与说话人分离，输出带时间戳的转写与字幕。 python bsd-2-clause 词级时间戳">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-light"><span data-zh>轻量</span><span data-en>Lightweight</span></span></div>
+  <h3 class="repo-name"><a href="../repos/whisperx.html">WhisperX</a></h3>
+  <p class="repo-owner">m-bain / whisperX</p>
+  <p><span data-zh>Whisper 的批处理加速版：VAD 切分、词级对齐与说话人分离，输出带时间戳的转写与字幕。</span><span data-en>A batched and accelerated Whisper pipeline with VAD segmentation, word-level alignment and speaker diarisation, producing timestamped transcripts and subtitles.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>BSD-2-Clause</dd></div>
+    <div><dt>Stars</dt><dd>25.5k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-12</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/whisperx.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="gpt-sovits" data-scene="speech-audio" data-lang="Python" data-license="permissive" data-tier="niche" data-search="gpt-sovits 少样本语音克隆与 tts：约 1 分钟干净语音就能微调，支持中英日跨语言，带训练与推理 webui。 python mit 语音克隆">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-niche"><span data-zh>特定场景</span><span data-en>Niche</span></span></div>
+  <h3 class="repo-name"><a href="../repos/gpt-sovits.html">GPT-SoVITS</a></h3>
+  <p class="repo-owner">RVC-Boss / GPT-SoVITS</p>
+  <p><span data-zh>少样本语音克隆与 TTS：约 1 分钟干净语音就能微调，支持中英日跨语言，带训练与推理 WebUI。</span><span data-en>Few-shot voice cloning and TTS: fine-tune on about one minute of clean speech, support Chinese, English and Japanese cross-lingual output, with training and inference web UIs.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>64.1k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-11</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/gpt-sovits.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="vibevoice" data-scene="speech-audio" data-lang="Python" data-license="permissive" data-tier="start" data-search="vibevoice 微软开源语音模型家族：60 分钟长音频转写（谁在何时说了什么）、50+ 语言与流式 asr；tts 代码已因滥用下架。 python mit 语音识别 长音频 50+ 语言">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-start"><span data-zh>先试这个</span><span data-en>Start here</span></span></div>
+  <h3 class="repo-name"><a href="../repos/vibevoice.html">VibeVoice</a></h3>
+  <p class="repo-owner">microsoft / VibeVoice</p>
+  <p><span data-zh>微软开源语音模型家族：60 分钟长音频转写（谁在何时说了什么）、50+ 语言与流式 ASR；TTS 代码已因滥用下架。</span><span data-en>Microsoft’s open speech model family: 60-minute audio transcription with who spoke when, 50+ languages and streaming ASR; the TTS code was withdrawn because of misuse.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>57.3k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-10-08</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/vibevoice.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="sensevoice" data-scene="speech-audio" data-lang="C" data-license="permissive" data-tier="prod" data-search="sensevoice 多语言语音理解模型，做 asr、语种识别、情感识别和音频事件检测，非自回归，推理延迟低。 python mit asr 多语言 情感识别">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/sensevoice.html">SenseVoice</a></h3>
+  <p class="repo-owner">FunAudioLLM / SenseVoice</p>
+  <p><span data-zh>多语言语音理解模型，做 ASR、语种识别、情感识别和音频事件检测，非自回归，推理延迟低。</span><span data-en>A multilingual speech-understanding model for ASR, language identification, emotion recognition and audio-event detection, with low non-autoregressive latency.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>C</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>9.8k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-09-30</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/sensevoice.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="index-tts" data-scene="speech-audio" data-lang="Python" data-license="other" data-tier="prod" data-search="indextts b 站开源的工业级 tts，支持零样本音色克隆、情感与语速控制，中文/英文，非自回归。 python tts 音色克隆 中文 情感控制">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/index-tts.html">IndexTTS</a></h3>
+  <p class="repo-owner">index-tts / index-tts</p>
+  <p><span data-zh>B 站开源的工业级 TTS，支持零样本音色克隆、情感与语速控制，中文/英文，非自回归。</span><span data-en>Bilibili’s industrial-grade open TTS with zero-shot voice cloning, emotion and speed control, Chinese and English, non-autoregressive.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>NOASSERTION</dd></div>
+    <div><dt>Stars</dt><dd>25.2k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-09-29</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/index-tts.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="pyannote-audio" data-scene="speech-audio" data-lang="Jupyter Notebook" data-license="permissive" data-tier="prod" data-search="pyannote.audio 说话人日志工具包，覆盖 vad、speaker embedding、聚类和端到端 diarization pipeline。 python mit 说话人分离 diarization 会议">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/pyannote-audio.html">pyannote.audio</a></h3>
+  <p class="repo-owner">pyannote / pyannote-audio</p>
+  <p><span data-zh>说话人日志工具包，覆盖 VAD、speaker embedding、聚类和端到端 diarization pipeline。</span><span data-en>A speaker-diarisation toolkit covering VAD, speaker embeddings, clustering and end-to-end diarisation pipelines.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Jupyter Notebook</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>10.8k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-19</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/pyannote-audio.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="kokoro" data-scene="speech-audio" data-lang="Python" data-license="permissive" data-tier="light" data-search="kokoro 82m 参数的开源 tts 推理库：轻量、快，apache 权重，提供多语言 voicepack 与 pip 包，适合本地与边缘部署。 python apache-2.0 tts 82m">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-light"><span data-zh>轻量</span><span data-en>Lightweight</span></span></div>
+  <h3 class="repo-name"><a href="../repos/kokoro.html">Kokoro</a></h3>
+  <p class="repo-owner">hexgrad / kokoro</p>
+  <p><span data-zh>82M 参数的开源 TTS 推理库：轻量、快，Apache 权重，提供多语言 voicepack 与 pip 包，适合本地与边缘部署。</span><span data-en>An 82M-parameter open TTS inference library: lightweight and fast, with Apache-licensed weights, multilingual voice packs and a pip package for local or edge deployment.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>10.3k</dd></div>
+    <div><dt>最近推送</dt><dd>2025-08-06</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/kokoro.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="f5-tts" data-scene="speech-audio" data-lang="Python" data-license="permissive" data-tier="prod" data-search="f5-tts 基于 flow matching 与 diffusion transformer 的 tts：用短参考音频做零样本声音克隆，支持中英与速度控制，提供训练与推理代码。 python mit tts 声音克隆">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/f5-tts.html">F5-TTS</a></h3>
+  <p class="repo-owner">SWivid / F5-TTS</p>
+  <p><span data-zh>基于 Flow Matching 与 Diffusion Transformer 的 TTS：用短参考音频做零样本声音克隆，支持中英与速度控制，提供训练与推理代码。</span><span data-en>A TTS model based on Flow Matching and a Diffusion Transformer: zero-shot voice cloning from a short reference, Chinese and English, with speed control and training code.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>MIT</dd></div>
+    <div><dt>Stars</dt><dd>15.6k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-11-03</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/f5-tts.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="livekit-agents" data-scene="speech-audio" data-lang="—" data-license="permissive" data-tier="prod" data-search="livekit agents 实时语音/视频 agent 框架：webrtc 传输、语音活动检测、打断、工具调用与多模态管线放在一套运行时里。 python apache-2.0 实时语音 webrtc">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/livekit-agents.html">LiveKit Agents</a></h3>
+  <p class="repo-owner">livekit / agents</p>
+  <p><span data-zh>实时语音/视频 Agent 框架：WebRTC 传输、语音活动检测、打断、工具调用与多模态管线放在一套运行时里。</span><span data-en>A realtime voice/video agent framework: WebRTC transport, VAD, interruption, tool calls and multimodal pipelines in one runtime.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/livekit-agents.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="pipecat" data-scene="speech-audio" data-lang="—" data-license="permissive" data-tier="prod" data-search="pipecat 面向语音与多模态应用的实时管线框架：把 transport、vad、stt、llm、tts 与打断串成可观测的帧流。 python bsd-2-clause 实时语音 多模态管线">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/pipecat.html">Pipecat</a></h3>
+  <p class="repo-owner">pipecat-ai / pipecat</p>
+  <p><span data-zh>面向语音与多模态应用的实时管线框架：把 transport、VAD、STT、LLM、TTS 与打断串成可观测的帧流。</span><span data-en>A realtime pipeline framework for voice and multimodal apps: transport, VAD, STT, LLM, TTS and interruption as an observable frame stream.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>BSD-2-Clause</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/pipecat.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="speech-to-speech" data-scene="speech-audio" data-lang="Python" data-license="permissive" data-tier="start" data-search="speech-to-speech hugging face 的开源语音 agent 流水线：把 vad、asr、llm、tts 串成可本地跑的实时语音对话。 python apache-2.0 语音对话 本地优先">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-start"><span data-zh>先试这个</span><span data-en>Start here</span></span></div>
+  <h3 class="repo-name"><a href="../repos/speech-to-speech.html">Speech-to-Speech</a></h3>
+  <p class="repo-owner">huggingface / speech-to-speech</p>
+  <p><span data-zh>Hugging Face 的开源语音 agent 流水线：把 VAD、ASR、LLM、TTS 串成可本地跑的实时语音对话。</span><span data-en>Hugging Face’s open voice-agent pipeline: VAD, ASR, LLM and TTS chained into a real-time spoken dialogue you can run locally.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>Python</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>14.0k</dd></div>
+    <div><dt>最近推送</dt><dd>2026-12-05</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/speech-to-speech.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="zyphra-zonos3-small" data-scene="speech-audio" data-lang="—" data-license="permissive" data-tier="prod" data-search="zonos3-small zyphra 开源的 61b 总参 / 3.9b 激活 moe 音频-语言模型：单一模型覆盖 tts、asr 与通用音频理解，支持 1–240 秒参考音频克隆、声音设计、多说话人、流式输出和 195 种语言翻译；仓库含推理引擎、openai 兼容服务端、python 库与 web studio。 python apache-2.0 moe tts asr audio-language zyphra">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-prod"><span data-zh>生产可用</span><span data-en>Production</span></span></div>
+  <h3 class="repo-name"><a href="../repos/zyphra-zonos3-small.html">ZONOS3-Small</a></h3>
+  <p class="repo-owner">Zyphra / ZONOS3-Small</p>
+  <p><span data-zh>Zyphra 开源的 61B 总参 / 3.9B 激活 MoE 音频-语言模型：单一模型覆盖 TTS、ASR 与通用音频理解，支持 1–240 秒参考音频克隆、声音设计、多说话人、流式输出和 195 种语言翻译；仓库含推理引擎、OpenAI 兼容服务端、Python 库与 Web Studio。</span><span data-en>Zyphra’s open-weight 61B-total / 3.9B-active MoE audio-language model: one model covers TTS, ASR and general audio understanding, with 1–240s reference-audio cloning, voice design, multi-speaker scenes, streaming and translation into 195 languages; the repo ships an inference engine, OpenAI-compatible server, Python library and web studio.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/zyphra-zonos3-small.html">看仓库卡 →</a>
+</article><article class="repo-card" data-id="liveact" data-scene="speech-audio" data-lang="—" data-license="permissive" data-tier="start" data-search="liveact 全双工语音 agent 框架：在 minicpm-o 4.5 8b 前端上以约 1.32% 可训练参数（lora/mlp 适配器）加入 1 秒时钟楼层控制、非阻塞工具调用与连续感知-行动；配 1,082 小时语音训练与开源适配器。 python apache-2.0 full-duplex voice agent tool calling minicpm-o">
+  <div class="repo-top"><span class="badge"><span data-zh>语音与音频</span><span data-en>Speech &amp; Audio</span></span><span class="badge tier-start"><span data-zh>先试这个</span><span data-en>Start here</span></span></div>
+  <h3 class="repo-name"><a href="../repos/liveact.html">LiveAct</a></h3>
+  <p class="repo-owner">ictnlp / LiveAct</p>
+  <p><span data-zh>全双工语音 Agent 框架：在 MiniCPM-o 4.5 8B 前端上以约 1.32% 可训练参数（LoRA/MLP 适配器）加入 1 秒时钟楼层控制、非阻塞工具调用与连续感知-行动；配 1,082 小时语音训练与开源适配器。</span><span data-en>A full-duplex voice-agent framework that adds a one-second clock for floor control, non-blocking tool calling and continuous perception–action to a MiniCPM-o 4.5 8B front end using about 1.32% trainable parameters (LoRA/MLP adapters), with 1,082 hours of speech training and released adapters.</span></p>
+  <dl class="repo-facts">
+    <div><dt>语言</dt><dd>—</dd></div>
+    <div><dt>许可</dt><dd>Apache-2.0</dd></div>
+    <div><dt>Stars</dt><dd>—</dd></div>
+    <div><dt>最近推送</dt><dd>—</dd></div>
+  </dl>
+  <a class="repo-link" href="../repos/liveact.html">看仓库卡 →</a>
 </article></div>
-<div class="section-head"><h2><span data-zh="">并排看</span><span data-en="">Side by side</span></h2><span class="sub"><span data-zh="">许可、语言、活跃度、适合 / 不适合</span><span data-en="">Licence, language, activity, fit / not fit</span></span></div>
-<div class="compare-wrap"><table class="compare-table"><thead><tr><th><span data-zh="">字段</span><span data-en="">Field</span></th><th><a href="../repos/whisper.html">Whisper</a></th><th><a href="../repos/llada3-live.html">LLaDA3.0-Live</a></th><th><a href="../repos/tinyasr.html">TinyASR</a></th><th><a href="../repos/faster-whisper.html">faster-whisper</a></th><th><a href="../repos/funasr.html">FunASR</a></th><th><a href="../repos/cosyvoice.html">CosyVoice</a></th><th><a href="../repos/chattts.html">ChatTTS</a></th><th><a href="../repos/fish-speech.html">Fish Speech</a></th><th><a href="../repos/whisperx.html">WhisperX</a></th><th><a href="../repos/gpt-sovits.html">GPT-SoVITS</a></th><th><a href="../repos/vibevoice.html">VibeVoice</a></th><th><a href="../repos/sensevoice.html">SenseVoice</a></th><th><a href="../repos/index-tts.html">IndexTTS</a></th><th><a href="../repos/pyannote-audio.html">pyannote.audio</a></th><th><a href="../repos/kokoro.html">Kokoro</a></th><th><a href="../repos/f5-tts.html">F5-TTS</a></th><th><a href="../repos/livekit-agents.html">LiveKit Agents</a></th><th><a href="../repos/pipecat.html">Pipecat</a></th><th><a href="../repos/speech-to-speech.html">Speech-to-Speech</a></th><th><a href="../repos/zyphra-zonos3-small.html">ZONOS3-Small</a></th><th><a href="../repos/liveact.html">LiveAct</a></th></tr></thead><tbody>
-<tr><td><span data-zh="">上手层</span><span data-en="">Starting tier</span></td><td><span data-zh="">先试这个</span><span data-en="">Start here</span></td><td><span data-zh="">规模 / 性能</span><span data-en="">Scale / performance</span></td><td><span data-zh="">本地优先</span><span data-en="">Local-first</span></td><td><span data-zh="">轻量</span><span data-en="">Lightweight</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td><td><span data-zh="">特定场景</span><span data-en="">Niche</span></td><td><span data-zh="">轻量</span><span data-en="">Lightweight</span></td><td><span data-zh="">特定场景</span><span data-en="">Niche</span></td><td><span data-zh="">轻量</span><span data-en="">Lightweight</span></td><td><span data-zh="">特定场景</span><span data-en="">Niche</span></td><td><span data-zh="">先试这个</span><span data-en="">Start here</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td><td><span data-zh="">轻量</span><span data-en="">Lightweight</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td><td><span data-zh="">先试这个</span><span data-en="">Start here</span></td><td><span data-zh="">生产可用</span><span data-en="">Production</span></td><td><span data-zh="">先试这个</span><span data-en="">Start here</span></td></tr>
-<tr><td><span data-zh="">语言</span><span data-en="">Language</span></td><td>Python</td><td>—</td><td>—</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>C</td><td>Python</td><td>Jupyter Notebook</td><td>Python</td><td>Python</td><td>—</td><td>—</td><td>Python</td><td>—</td><td>—</td></tr>
-<tr><td><span data-zh="">许可</span><span data-en="">Licence</span></td><td>MIT</td><td>见仓库</td><td>Apache-2.0</td><td>MIT</td><td>MIT</td><td>Apache-2.0</td><td>AGPL-3.0</td><td>NOASSERTION</td><td>BSD-2-Clause</td><td>MIT</td><td>MIT</td><td>MIT</td><td>NOASSERTION</td><td>MIT</td><td>Apache-2.0</td><td>MIT</td><td>Apache-2.0</td><td>BSD-2-Clause</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td></tr>
+<div class="section-head"><h2><span data-zh>并排看</span><span data-en>Side by side</span></h2><span class="sub"><span data-zh>许可、语言、活跃度、适合 / 不适合</span><span data-en>Licence, language, activity, fit / not fit</span></span></div>
+<div class="compare-wrap"><table class="compare-table"><thead><tr><th><span data-zh>字段</span><span data-en>Field</span></th><th><a href="../repos/whisper.html">Whisper</a></th><th><a href="../repos/llada3-live.html">LLaDA3.0-Live</a></th><th><a href="../repos/tinyasr.html">TinyASR</a></th><th><a href="../repos/faster-whisper.html">faster-whisper</a></th><th><a href="../repos/funasr.html">FunASR</a></th><th><a href="../repos/cosyvoice.html">CosyVoice</a></th><th><a href="../repos/chattts.html">ChatTTS</a></th><th><a href="../repos/fish-speech.html">Fish Speech</a></th><th><a href="../repos/whisperx.html">WhisperX</a></th><th><a href="../repos/gpt-sovits.html">GPT-SoVITS</a></th><th><a href="../repos/vibevoice.html">VibeVoice</a></th><th><a href="../repos/sensevoice.html">SenseVoice</a></th><th><a href="../repos/index-tts.html">IndexTTS</a></th><th><a href="../repos/pyannote-audio.html">pyannote.audio</a></th><th><a href="../repos/kokoro.html">Kokoro</a></th><th><a href="../repos/f5-tts.html">F5-TTS</a></th><th><a href="../repos/livekit-agents.html">LiveKit Agents</a></th><th><a href="../repos/pipecat.html">Pipecat</a></th><th><a href="../repos/speech-to-speech.html">Speech-to-Speech</a></th><th><a href="../repos/zyphra-zonos3-small.html">ZONOS3-Small</a></th><th><a href="../repos/liveact.html">LiveAct</a></th></tr></thead><tbody>
+<tr><td><span data-zh>上手层</span><span data-en>Starting tier</span></td><td><span data-zh>先试这个</span><span data-en>Start here</span></td><td><span data-zh>规模 / 性能</span><span data-en>Scale / performance</span></td><td><span data-zh>本地优先</span><span data-en>Local-first</span></td><td><span data-zh>轻量</span><span data-en>Lightweight</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td><td><span data-zh>特定场景</span><span data-en>Niche</span></td><td><span data-zh>轻量</span><span data-en>Lightweight</span></td><td><span data-zh>特定场景</span><span data-en>Niche</span></td><td><span data-zh>轻量</span><span data-en>Lightweight</span></td><td><span data-zh>特定场景</span><span data-en>Niche</span></td><td><span data-zh>先试这个</span><span data-en>Start here</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td><td><span data-zh>轻量</span><span data-en>Lightweight</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td><td><span data-zh>先试这个</span><span data-en>Start here</span></td><td><span data-zh>生产可用</span><span data-en>Production</span></td><td><span data-zh>先试这个</span><span data-en>Start here</span></td></tr>
+<tr><td><span data-zh>语言</span><span data-en>Language</span></td><td>Python</td><td>—</td><td>—</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>Python</td><td>C</td><td>Python</td><td>Jupyter Notebook</td><td>Python</td><td>Python</td><td>—</td><td>—</td><td>Python</td><td>—</td><td>—</td></tr>
+<tr><td><span data-zh>许可</span><span data-en>Licence</span></td><td>MIT</td><td>见仓库</td><td>Apache-2.0</td><td>MIT</td><td>MIT</td><td>Apache-2.0</td><td>AGPL-3.0</td><td>NOASSERTION</td><td>BSD-2-Clause</td><td>MIT</td><td>MIT</td><td>MIT</td><td>NOASSERTION</td><td>MIT</td><td>Apache-2.0</td><td>MIT</td><td>Apache-2.0</td><td>BSD-2-Clause</td><td>Apache-2.0</td><td>Apache-2.0</td><td>Apache-2.0</td></tr>
 <tr><td>Stars</td><td>113.0k</td><td>—</td><td>—</td><td>26.9k</td><td>21.1k</td><td>24.4k</td><td>40.0k</td><td>33.8k</td><td>25.5k</td><td>64.1k</td><td>57.3k</td><td>9.8k</td><td>25.2k</td><td>10.8k</td><td>10.3k</td><td>15.6k</td><td>—</td><td>—</td><td>14.0k</td><td>—</td><td>—</td></tr>
-<tr><td><span data-zh="">最近推送</span><span data-en="">Last push</span></td><td>2026-08-31</td><td>—</td><td>—</td><td>2026-11-12</td><td>2026-11-18</td><td>2026-05-25</td><td>2026-04-10</td><td>2026-11-14</td><td>2026-11-12</td><td>2026-11-11</td><td>2026-10-08</td><td>2026-09-30</td><td>2026-09-29</td><td>2026-11-19</td><td>2025-08-06</td><td>2026-11-03</td><td>—</td><td>—</td><td>2026-12-05</td><td>—</td><td>—</td></tr>
-<tr><td><span data-zh="">适合</span><span data-en="">Fit</span></td><td><span data-zh="">多语言识别稳，适合做转写基线。</span><span data-en="">Strong multilingual recognition.</span></td><td><span data-zh="">把「边听边说」与「后台 Agent 委派」做在同一因果时间线，是少数开放权重的全双工语音 Agent 基线。</span><span data-en="">It puts listen-while-speaking and background-agent delegation on one causal timeline — a rare open-weight full-duplex voice-agent baseline.</span></td><td><span data-zh="">把多语言流式 ASR 压到每语言约 30–38 MiB，并在手机、桌面和浏览器本地运行，适合离线语音入口与隐私敏感场景。</span><span data-en="">It shrinks multilingual streaming ASR to about 30–38 MiB per language and runs locally on phones, desktops and browsers — useful for offline voice entry and privacy-sensitive use.</span></td><td><span data-zh="">比原版 Whisper 快数倍，显存占用低。</span><span data-en="">Faster than the reference implementation on the same hardware.</span></td><td><span data-zh="">中文识别与标点恢复成熟。</span><span data-en="">Chinese ASR and punctuation are bundled.</span></td><td><span data-zh="">中文 TTS 自然度与音色相似度表现好。</span><span data-en="">Zero-shot cloning from a short reference.</span></td><td><span data-zh="">对话语气自然，不像传统 TTS 念稿。</span><span data-en="">Prosody is tuned for dialogue.</span></td><td><span data-zh="">少样本克隆效果好，支持多语言。</span><span data-en="">Few-shot cloning from short references.</span></td><td><span data-zh="">词级时间戳比原版 Whisper 细，做字幕与剪辑对齐省事。</span><span data-en="">Word-level alignment improves subtitles.</span></td><td><span data-zh="">少样本克隆效果突出，中文韵律自然。</span><span data-en="">Very small fine-tuning data requirement.</span></td><td><span data-zh="">VibeVoice-ASR 一次处理 60 分钟音频，输出带 speaker、timestamp、content 的结构化转写，不是只有一行文本。</span><span data-en="">Long-form transcription with speaker and time context.</span></td><td><span data-zh="">中文/粤语/日韩语音转写想低延迟本地跑，SenseVoice-Small 比 Whisper 更快。</span><span data-en="">Multiple speech tasks in one model.</span></td><td><span data-zh="">中文 TTS 里音色克隆和韵律自然度兼顾，适合短视频配音、有声书。</span><span data-en="">Zero-shot cloning and emotion control.</span></td><td><span data-zh="">会议转写、播客切片必须知道谁在说；它的 diarization pipeline 仍是开源常用基线。</span><span data-en="">The full diarisation pipeline is available.</span></td><td><span data-zh="">模型小，CPU 也能跑，成本远低于大 TTS。</span><span data-en="">Very small and fast.</span></td><td><span data-zh="">克隆相似度与自然度在开源 TTS 里靠前，推理代码完整。</span><span data-en="">Zero-shot cloning from a short reference.</span></td><td><span data-zh="">端到端实时链路是它的主场：WebRTC 传输、VAD、打断与轮次控制都有现成实现。</span><span data-en="">Built for the realtime path: WebRTC transport, VAD, interruption and turn control are already implemented.</span></td><td><span data-zh="">帧流模型清楚：每个处理器的输入输出可观测，延迟卡在哪一段容易定位。</span><span data-en="">The frame-stream model is clear: each processor’s input and output are observable, so latency is easy to localise.</span></td><td><span data-zh="">开源可本地跑，语音数据不必上云。</span><span data-en="">Runs locally so voice data need not leave your machine.</span></td><td><span data-zh="">一个模型统一语音生成、识别、翻译与音频理解，而不是把 TTS/ASR/Omni 拆成三条流水线；48 层混合 Gated DeltaNet + 全局注意力 MoE 配 ZAC 1 编解码器。</span><span data-en="">One model unifies speech generation, recognition, translation and audio understanding rather than three separate pipelines; a 48-layer hybrid Gated DeltaNet + global-attention MoE pairs with the ZAC 1 codec.</span></td><td><span data-zh="">把「边听边说」与工具调用接到同一条时间线：1 秒时钟做楼层控制，函数调用时冻结动作，避免半双工等待或工具结果被对话覆盖。</span><span data-en="">Puts listen-and-speak and tool calling on one timeline: a one-second clock controls turns and actions freeze during a function call, avoiding half-duplex waits or tool results being overwritten by speech.</span></td></tr>
-<tr><td><span data-zh="">不适合</span><span data-en="">Not for</span></td><td><span data-zh="">实时低延迟流式识别要额外工程。</span><span data-en="">You need real-time streaming on a CPU.</span></td><td><span data-zh="">商用前直接假定所有组件都可商用：Talker 语音合成器权重许可未单独标注，需向官方核对。</span><span data-en="">Assuming every component is commercially cleared: the Talker speech-synthesizer weights have no separately stated licence; confirm with the vendor.</span></td><td><span data-zh="">把它当全场景最准 ASR：作者自报平均 WER 12.3%，且不同语言表现差异大；无独立大规模评测。</span><span data-en="">Treating it as the most accurate ASR everywhere: the author reports 12.3% average WER and per-language results vary widely; no independent large-scale evaluation.</span></td><td><span data-zh="">需要原版 Whisper 的全部研究接口，直接用原版。</span><span data-en="">You need features only present in the reference Whisper pipeline.</span></td><td><span data-zh="">非中文场景不一定比 Whisper 好。</span><span data-en="">You need a single minimal Whisper-style script.</span></td><td><span data-zh="">声音克隆有授权与滥用风险，必须取得同意。</span><span data-en="">You need a hosted API with no local GPU.</span></td><td><span data-zh="">音色克隆与细粒度控制有限。</span><span data-en="">You need studio-grade control over every phoneme.</span></td><td><span data-zh="">克隆他人声音必须得到授权。</span><span data-en="">You cannot obtain consent for the reference voice.</span></td><td><span data-zh="">偏离线批处理，不是实时流式 ASR。</span><span data-en="">You need a minimal single-file transcriber.</span></td><td><span data-zh="">声音克隆必须取得本人明确授权，禁止冒充与诈骗。</span><span data-en="">You need a one-click hosted service.</span></td><td><span data-zh="">TTS 代码已在 2025-09 从仓库移除；现在主仓库是 ASR / Realtime，不要把它当“开箱即用 TTS”。</span><span data-en="">You need the TTS component; it is no longer available.</span></td><td><span data-zh="">需要逐字时间戳或说话人分离；要另配 forced alignment 与 diarization。</span><span data-en="">You need word-level timestamps for subtitles.</span></td><td><span data-zh="">需要多说话人对话式 TTS 或极低延迟流式；要另做流式改造。</span><span data-en="">You need a hosted API with no GPU.</span></td><td><span data-zh="">超低延迟实时单通道；pipeline 有窗口和聚类延迟。</span><span data-en="">You need a turnkey transcription product.</span></td><td><span data-zh="">不是声音克隆或情感控制平台；音色与语言受 voicepack 限制。</span><span data-en="">You need studio-grade expressive control.</span></td><td><span data-zh="">声音克隆涉及声音权与诈骗风险，必须取得授权并披露。</span><span data-en="">You need a CPU-only real-time engine.</span></td><td><span data-zh="">只做离线转写或批量音频处理，不需要实时房间与 WebRTC。</span><span data-en="">Offline transcription or batch audio does not need realtime rooms and WebRTC.</span></td><td><span data-zh="">只做文本聊天，不需要音频帧与实时打断。</span><span data-en="">Text-only chat does not need audio frames or realtime interruption.</span></td><td><span data-zh="">只要转写或只要合成，用 whisper.cpp / Kokoro 更轻。</span><span data-en="">Transcription or synthesis alone — whisper.cpp or Kokoro is lighter.</span></td><td><span data-zh="">笔记本/手机/浏览器端部署：官方明确推荐 ZONOS3-Mini 及其 WebGPU/GGML 运行时，而不是为服务器设计的 ZONOS3-Small。</span><span data-en="">Laptop, phone or browser deployment: Zyphra recommends ZONOS3-Mini with its WebGPU/GGML runtimes, not the server-class ZONOS3-Small.</span></td><td><span data-zh="">想直接当生产级电话/客服系统：仓库是研究框架与适配器，未提供生产 SLA、多租户或独立安全审计。</span><span data-en="">A production call-centre or customer-service system: this is a research framework and adapter with no production SLA, multi-tenancy or independent security audit.</span></td></tr>
+<tr><td><span data-zh>最近推送</span><span data-en>Last push</span></td><td>2026-08-31</td><td>—</td><td>—</td><td>2026-11-12</td><td>2026-11-18</td><td>2026-05-25</td><td>2026-04-10</td><td>2026-11-14</td><td>2026-11-12</td><td>2026-11-11</td><td>2026-10-08</td><td>2026-09-30</td><td>2026-09-29</td><td>2026-11-19</td><td>2025-08-06</td><td>2026-11-03</td><td>—</td><td>—</td><td>2026-12-05</td><td>—</td><td>—</td></tr>
+<tr><td><span data-zh>适合</span><span data-en>Fit</span></td><td><span data-zh>多语言识别稳，适合做转写基线。</span><span data-en>Strong multilingual recognition.</span></td><td><span data-zh>把「边听边说」与「后台 Agent 委派」做在同一因果时间线，是少数开放权重的全双工语音 Agent 基线。</span><span data-en>It puts listen-while-speaking and background-agent delegation on one causal timeline — a rare open-weight full-duplex voice-agent baseline.</span></td><td><span data-zh>把多语言流式 ASR 压到每语言约 30–38 MiB，并在手机、桌面和浏览器本地运行，适合离线语音入口与隐私敏感场景。</span><span data-en>It shrinks multilingual streaming ASR to about 30–38 MiB per language and runs locally on phones, desktops and browsers — useful for offline voice entry and privacy-sensitive use.</span></td><td><span data-zh>比原版 Whisper 快数倍，显存占用低。</span><span data-en>Faster than the reference implementation on the same hardware.</span></td><td><span data-zh>中文识别与标点恢复成熟。</span><span data-en>Chinese ASR and punctuation are bundled.</span></td><td><span data-zh>中文 TTS 自然度与音色相似度表现好。</span><span data-en>Zero-shot cloning from a short reference.</span></td><td><span data-zh>对话语气自然，不像传统 TTS 念稿。</span><span data-en>Prosody is tuned for dialogue.</span></td><td><span data-zh>少样本克隆效果好，支持多语言。</span><span data-en>Few-shot cloning from short references.</span></td><td><span data-zh>词级时间戳比原版 Whisper 细，做字幕与剪辑对齐省事。</span><span data-en>Word-level alignment improves subtitles.</span></td><td><span data-zh>少样本克隆效果突出，中文韵律自然。</span><span data-en>Very small fine-tuning data requirement.</span></td><td><span data-zh>VibeVoice-ASR 一次处理 60 分钟音频，输出带 speaker、timestamp、content 的结构化转写，不是只有一行文本。</span><span data-en>Long-form transcription with speaker and time context.</span></td><td><span data-zh>中文/粤语/日韩语音转写想低延迟本地跑，SenseVoice-Small 比 Whisper 更快。</span><span data-en>Multiple speech tasks in one model.</span></td><td><span data-zh>中文 TTS 里音色克隆和韵律自然度兼顾，适合短视频配音、有声书。</span><span data-en>Zero-shot cloning and emotion control.</span></td><td><span data-zh>会议转写、播客切片必须知道谁在说；它的 diarization pipeline 仍是开源常用基线。</span><span data-en>The full diarisation pipeline is available.</span></td><td><span data-zh>模型小，CPU 也能跑，成本远低于大 TTS。</span><span data-en>Very small and fast.</span></td><td><span data-zh>克隆相似度与自然度在开源 TTS 里靠前，推理代码完整。</span><span data-en>Zero-shot cloning from a short reference.</span></td><td><span data-zh>端到端实时链路是它的主场：WebRTC 传输、VAD、打断与轮次控制都有现成实现。</span><span data-en>Built for the realtime path: WebRTC transport, VAD, interruption and turn control are already implemented.</span></td><td><span data-zh>帧流模型清楚：每个处理器的输入输出可观测，延迟卡在哪一段容易定位。</span><span data-en>The frame-stream model is clear: each processor’s input and output are observable, so latency is easy to localise.</span></td><td><span data-zh>开源可本地跑，语音数据不必上云。</span><span data-en>Runs locally so voice data need not leave your machine.</span></td><td><span data-zh>一个模型统一语音生成、识别、翻译与音频理解，而不是把 TTS/ASR/Omni 拆成三条流水线；48 层混合 Gated DeltaNet + 全局注意力 MoE 配 ZAC 1 编解码器。</span><span data-en>One model unifies speech generation, recognition, translation and audio understanding rather than three separate pipelines; a 48-layer hybrid Gated DeltaNet + global-attention MoE pairs with the ZAC 1 codec.</span></td><td><span data-zh>把「边听边说」与工具调用接到同一条时间线：1 秒时钟做楼层控制，函数调用时冻结动作，避免半双工等待或工具结果被对话覆盖。</span><span data-en>Puts listen-and-speak and tool calling on one timeline: a one-second clock controls turns and actions freeze during a function call, avoiding half-duplex waits or tool results being overwritten by speech.</span></td></tr>
+<tr><td><span data-zh>不适合</span><span data-en>Not for</span></td><td><span data-zh>实时低延迟流式识别要额外工程。</span><span data-en>You need real-time streaming on a CPU.</span></td><td><span data-zh>商用前直接假定所有组件都可商用：Talker 语音合成器权重许可未单独标注，需向官方核对。</span><span data-en>Assuming every component is commercially cleared: the Talker speech-synthesizer weights have no separately stated licence; confirm with the vendor.</span></td><td><span data-zh>把它当全场景最准 ASR：作者自报平均 WER 12.3%，且不同语言表现差异大；无独立大规模评测。</span><span data-en>Treating it as the most accurate ASR everywhere: the author reports 12.3% average WER and per-language results vary widely; no independent large-scale evaluation.</span></td><td><span data-zh>需要原版 Whisper 的全部研究接口，直接用原版。</span><span data-en>You need features only present in the reference Whisper pipeline.</span></td><td><span data-zh>非中文场景不一定比 Whisper 好。</span><span data-en>You need a single minimal Whisper-style script.</span></td><td><span data-zh>声音克隆有授权与滥用风险，必须取得同意。</span><span data-en>You need a hosted API with no local GPU.</span></td><td><span data-zh>音色克隆与细粒度控制有限。</span><span data-en>You need studio-grade control over every phoneme.</span></td><td><span data-zh>克隆他人声音必须得到授权。</span><span data-en>You cannot obtain consent for the reference voice.</span></td><td><span data-zh>偏离线批处理，不是实时流式 ASR。</span><span data-en>You need a minimal single-file transcriber.</span></td><td><span data-zh>声音克隆必须取得本人明确授权，禁止冒充与诈骗。</span><span data-en>You need a one-click hosted service.</span></td><td><span data-zh>TTS 代码已在 2025-09 从仓库移除；现在主仓库是 ASR / Realtime，不要把它当“开箱即用 TTS”。</span><span data-en>You need the TTS component; it is no longer available.</span></td><td><span data-zh>需要逐字时间戳或说话人分离；要另配 forced alignment 与 diarization。</span><span data-en>You need word-level timestamps for subtitles.</span></td><td><span data-zh>需要多说话人对话式 TTS 或极低延迟流式；要另做流式改造。</span><span data-en>You need a hosted API with no GPU.</span></td><td><span data-zh>超低延迟实时单通道；pipeline 有窗口和聚类延迟。</span><span data-en>You need a turnkey transcription product.</span></td><td><span data-zh>不是声音克隆或情感控制平台；音色与语言受 voicepack 限制。</span><span data-en>You need studio-grade expressive control.</span></td><td><span data-zh>声音克隆涉及声音权与诈骗风险，必须取得授权并披露。</span><span data-en>You need a CPU-only real-time engine.</span></td><td><span data-zh>只做离线转写或批量音频处理，不需要实时房间与 WebRTC。</span><span data-en>Offline transcription or batch audio does not need realtime rooms and WebRTC.</span></td><td><span data-zh>只做文本聊天，不需要音频帧与实时打断。</span><span data-en>Text-only chat does not need audio frames or realtime interruption.</span></td><td><span data-zh>只要转写或只要合成，用 whisper.cpp / Kokoro 更轻。</span><span data-en>Transcription or synthesis alone — whisper.cpp or Kokoro is lighter.</span></td><td><span data-zh>笔记本/手机/浏览器端部署：官方明确推荐 ZONOS3-Mini 及其 WebGPU/GGML 运行时，而不是为服务器设计的 ZONOS3-Small。</span><span data-en>Laptop, phone or browser deployment: Zyphra recommends ZONOS3-Mini with its WebGPU/GGML runtimes, not the server-class ZONOS3-Small.</span></td><td><span data-zh>想直接当生产级电话/客服系统：仓库是研究框架与适配器，未提供生产 SLA、多租户或独立安全审计。</span><span data-en>A production call-centre or customer-service system: this is a research framework and adapter with no production SLA, multi-tenancy or independent security audit.</span></td></tr>
 </tbody></table></div>
 </div>
-</main>
-<footer class="site-footer foot-single">
-<div class="container foot-line">
-<div class="foot-brand">
-<span class="foot-brand-main">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
-</span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
-</div>
-<nav class="foot-sites" aria-label="Footer site links">
+  </main>
+  <footer class="site-footer foot-single">
+    <div class="container foot-line">
+      <div class="foot-brand">
+        <span class="foot-brand-main">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
+        </span><span class="sep foot-brand-sep" aria-hidden="true">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
+      </div>
+      <nav class="foot-sites" aria-label="Footer site links">
         <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
@@ -407,12 +408,12 @@
         <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
       </nav>
-<nav aria-label="Legal and privacy" class="foot-legal">
-<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a>
-</nav>
-</div>
-</footer>
+      <nav class="foot-legal" aria-label="Legal and privacy">
+        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a>
+      </nav>
+    </div>
+  </footer>
 <nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
     <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
     <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
