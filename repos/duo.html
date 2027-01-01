@@ -1,41 +1,42 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>Duo · 开源 AI 工具库</title>
-<meta content="Duo：蚂蚁 inclusionAI 的全双工音视频世界模型开源仓库：支持视频生成、交错式视觉问答与实时双向音视频交互；causal base 154.1GB、4 步蒸馏 2.8GB、FP8 约 47GB；官方 8 卡参考配置每卡加载… 许可 见仓库，—，— stars（2026-11-20 快照）。" name="description"/>
-<link href="https://oss.specul.com/repos/duo.html" rel="canonical"/>
-<meta content="website" property="og:type"/>
-<meta content="Duo · 开源 AI 工具库" property="og:site_name"/>
-<meta content="https://oss.specul.com/repos/duo.html" property="og:url"/>
-<meta content="Duo · 开源 AI 工具库" property="og:title"/>
-<meta content="Duo：蚂蚁 inclusionAI 的全双工音视频世界模型开源仓库：支持视频生成、交错式视觉问答与实时双向音视频交互；causal base 154.1GB、4 步蒸馏 2.8GB、FP8 约 47GB；官方 8 卡参考配置每卡加载… 许可 见仓库，—，— stars（2026-11-20 快照）。" property="og:description"/>
-<meta content="zh_CN" property="og:locale"/>
-<meta content="en_US" property="og:locale:alternate"/>
-<meta content="#16121f" name="theme-color"/>
-<link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
-<link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
-<script defer="" src="../brand.js?v=338780e3ba19"></script>
-<link href="../brand.css?v=338780e3ba19" rel="stylesheet"/>
-<link href="../site.css?v=376d37211798" rel="stylesheet"/>
-<link href="../oss.css?v=4977b6b027ca" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Duo · 开源 AI 工具库","description":"Duo：蚂蚁 inclusionAI 的全双工音视频世界模型开源仓库：支持视频生成、交错式视觉问答与实时双向音视频交互；causal base 154.1GB、4 步蒸馏 2.8GB、FP8 约 47GB；官方 8 卡参考配置每卡加载… 许可 见仓库，—，— stars（2026-11-20 快照）。","url":"https://oss.specul.com/repos/duo.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link href="https://oss.specul.com/repos/duo.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/repos/duo.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/repos/duo.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=1ecd6f666868"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Duo · 开源 AI 工具库</title>
+  <meta name="description" content="Duo：蚂蚁 inclusionAI 的全双工音视频世界模型开源仓库：支持视频生成、交错式视觉问答与实时双向音视频交互；causal base 154.1GB、4 步蒸馏 2.8GB、FP8 约 47GB；官方 8 卡参考配置每卡加载… 许可 见仓库，—，— stars（2026-11-20 快照）。" />
+  <link rel="canonical" href="https://oss.specul.com/repos/duo.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Duo · 开源 AI 工具库" />
+  <meta property="og:url" content="https://oss.specul.com/repos/duo.html" />
+  <meta property="og:title" content="Duo · 开源 AI 工具库" />
+  <meta property="og:description" content="Duo：蚂蚁 inclusionAI 的全双工音视频世界模型开源仓库：支持视频生成、交错式视觉问答与实时双向音视频交互；causal base 154.1GB、4 步蒸馏 2.8GB、FP8 约 47GB；官方 8 卡参考配置每卡加载… 许可 见仓库，—，— stars（2026-11-20 快照）。" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="theme-color" content="#FFF8EC" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#17100D" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" type="image/png" href="../assets/brand/dandelion-favicon-site.png" />
+  <link rel="apple-touch-icon" href="../assets/brand/dandelion-apple-touch-site.png" />
+  <script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
+  <script defer src="../brand.js?v=4d7fe45087a6"></script>
+  <link rel="stylesheet" href="../brand.css?v=4d7fe45087a6" />
+  <link rel="stylesheet" href="../site.css?v=376d37211798" />
+  <link rel="stylesheet" href="../oss.css?v=0fbfd94f8978" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Duo · 开源 AI 工具库","description":"Duo：蚂蚁 inclusionAI 的全双工音视频世界模型开源仓库：支持视频生成、交错式视觉问答与实时双向音视频交互；causal base 154.1GB、4 步蒸馏 2.8GB、FP8 约 47GB；官方 8 卡参考配置每卡加载… 许可 见仓库，—，— stars（2026-11-20 快照）。","url":"https://oss.specul.com/repos/duo.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<link rel="stylesheet" href="../brand-compat.css?v=e77f474b249f"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
-<header class="site-header">
-<div class="container site-bar">
-<a class="brand" href="https://specul.com/" title="投机取巧">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="brand-text">
-<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
-</span>
-</a>
-<nav class="nav-links" aria-label="站点导航">
+  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
+  <header class="site-header">
+    <div class="container site-bar">
+      <a class="brand" href="https://specul.com/" title="投机取巧">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
+          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="站点导航">
         <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
         <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
         <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
@@ -45,32 +46,32 @@
         <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
         <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
       </nav>
-<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-<span class="nav-tools">
-<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="Switch to English" class="icon-btn" href="/en/repos/duo.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
-</span>
-<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+      <span class="nav-tools">
+        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
+      </span>
+      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
-<i></i><i></i><i></i>
-</button>
-</div>
-</header>
-<div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
-<div class="nav-drawer-h">
-<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
-</div>
-<nav class="nav-drawer-list">
+      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </header>
+  <div class="nav-scrim"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
+    <div class="nav-drawer-h">
+      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
+      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
+    </div>
+    <nav class="nav-drawer-list">
       <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
       <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
       <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
@@ -80,61 +81,62 @@
       <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
       <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
     </nav>
-<div class="nav-drawer-foot">
-<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
-</div>
-</aside>
-<main id="main">
+    <div class="nav-drawer-foot">
+      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
+    </div>
+  </aside>
+  <main id="main">
 <div class="container">
 <header class="detail-hero">
-<div class="top"><span class="badge"><span data-zh="">多模态与图像视频</span><span data-en="">Multimodal, Image &amp; Video</span></span><span class="badge tier-scale"><span data-zh="">规模 / 性能</span><span data-en="">Scale / performance</span></span></div>
-<h1>Duo</h1>
-<p class="owner">inclusionAI / Duo</p>
-<p class="sub"><span data-zh="">蚂蚁 inclusionAI 的全双工音视频世界模型开源仓库：支持视频生成、交错式视觉问答与实时双向音视频交互；causal base 154.1GB、4 步蒸馏 2.8GB、FP8 约 47GB；官方 8 卡参考配置每卡加载 107.50GB，3 小时连续交互演示。代码 Apache-2.0；权重 MiniMax H3 Community License，排除欧盟/英国/韩国/美国，达到大型企业营收门槛需单独授权。</span><span data-en="">Ant inclusionAI’s open-source full-duplex audio-video world model repository covers video generation, interleaved visual QA and live two-way audio-video interaction; causal base 154.1GB, four-step distill 2.8GB and FP8 about 47GB; the official eight-GPU reference loads 107.50GB per GPU and the demo runs three hours. Code is Apache-2.0; weights use the MiniMax H3 Community License, excluding the EU, UK, South Korea and United States, with separate permission above its large-company revenue threshold.</span></p>
+  <div class="top"><span class="badge"><span data-zh>多模态与图像视频</span><span data-en>Multimodal, Image &amp; Video</span></span><span class="badge tier-scale"><span data-zh>规模 / 性能</span><span data-en>Scale / performance</span></span></div>
+  <h1>Duo</h1>
+  <p class="owner">inclusionAI / Duo</p>
+  <p class="sub"><span data-zh>蚂蚁 inclusionAI 的全双工音视频世界模型开源仓库：支持视频生成、交错式视觉问答与实时双向音视频交互；causal base 154.1GB、4 步蒸馏 2.8GB、FP8 约 47GB；官方 8 卡参考配置每卡加载 107.50GB，3 小时连续交互演示。代码 Apache-2.0；权重 MiniMax H3 Community License，排除欧盟/英国/韩国/美国，达到大型企业营收门槛需单独授权。</span><span data-en>Ant inclusionAI’s open-source full-duplex audio-video world model repository covers video generation, interleaved visual QA and live two-way audio-video interaction; causal base 154.1GB, four-step distill 2.8GB and FP8 about 47GB; the official eight-GPU reference loads 107.50GB per GPU and the demo runs three hours. Code is Apache-2.0; weights use the MiniMax H3 Community License, excluding the EU, UK, South Korea and United States, with separate permission above its large-company revenue threshold.</span></p>
 </header>
 <div class="factbar">
-<span><b>—</b> stars</span>
-<span><b>—</b> forks</span>
-<span><b>—</b> <span data-zh="">语言</span><span data-en="">Language</span></span>
-<span><b>见仓库</b> <span data-zh="">许可</span><span data-en="">License</span></span>
-<span><span data-zh="">最近推送</span><span data-en="">Last push</span> <b>—</b></span>
+  <span><b>—</b> stars</span>
+  <span><b>—</b> forks</span>
+  <span><b>—</b> <span data-zh>语言</span><span data-en>Language</span></span>
+  <span><b>见仓库</b> <span data-zh>许可</span><span data-en>License</span></span>
+  <span><span data-zh>最近推送</span><span data-en>Last push</span> <b>—</b></span>
 </div>
+
 <div class="detail-body">
-<h2><span data-zh="">为什么选</span><span data-en="">Why choose it</span></h2>
-<ul><li><span data-zh="">Duo 把「边看、边听、边说、边生成」放进同一个模型，是少见的全双工音视频交互开放权重基线。</span><span data-en="">Duo puts watching, listening, speaking and generating into one model — a rare open-weight full-duplex audio-video interaction baseline.</span></li><li><span data-zh="">4 步蒸馏把权重压到 2.8GB，显著降低实时交互研究的硬件门槛；代码 Apache-2.0 可改推理循环与多模态输入。</span><span data-en="">A four-step distill cuts weights to 2.8GB, lowering hardware needs for real-time interaction research; Apache-2.0 code lets teams change the inference loop and multimodal inputs.</span></li></ul>
-<h2><span data-zh="">不适合</span><span data-en="">Not for</span></h2>
-<p class="warn"><span data-zh="">生产级实时数字人或 SLA：无独立评测，3 小时演示是官方演示；基础版仍需 8 卡参考配置。</span><span data-en="">Production real-time avatars or SLAs: no independent evaluation and the three-hour demo is official; the base still needs the eight-GPU reference setup.</span><br/><span data-zh="">把权重当 OSI 开源：MiniMax H3 Community License 有地域与营收限制，不是 Apache-2.0。</span><span data-en="">Treating the weights as OSI open source: the MiniMax H3 Community License has regional and revenue limits and is not Apache-2.0.</span></p>
-<h2><span data-zh="">最小上手</span><span data-en="">Minimum setup</span></h2>
-<ol><li><span data-zh="">先在 Hugging Face 阅读 Duo 1.2 权重许可并确认所在地区/机构符合条件，再拉取 2.8GB 四步蒸馏版权重试跑。</span><span data-en="">Read the Duo 1.2 weight licence on Hugging Face and confirm your region/organisation qualifies, then fetch the 2.8GB four-step distill for a first run.</span></li><li><span data-zh="">按 HF 模型卡的 vLLM-Omni 或 Lite 脚本搭环境；先用官方示例检查视频生成、交错式视觉问答与音视频同步。</span><span data-en="">Set up per the model card’s vLLM-Omni or Lite scripts and check video generation, interleaved visual QA and audio-video sync on official examples.</span></li><li><span data-zh="">需要基础版时准备 8 卡参考配置；分开测试实时回应、长程一致性与失败边界，不要直接接生产。</span><span data-en="">For the base, prepare the eight-GPU reference setup; test live-response, long-horizon consistency and failure boundaries separately before any production use.</span></li></ol>
-<h2><span data-zh="">依赖与成本</span><span data-en="">Dependencies and cost</span></h2>
-<p><span data-zh="">Python / PyTorch；vLLM-Omni 或 Lite 脚本；4 步蒸馏约 2.8GB，causal base 154.1GB（8 卡参考配置）。</span><span data-en="">Python/PyTorch; vLLM-Omni or Lite scripts; 2.8GB four-step distill or 154.1GB causal base (eight-GPU reference).</span></p>
-<h2><span data-zh="">许可与使用边界</span><span data-en="">License and usage boundaries</span></h2>
-<p><span data-zh="">代码 Apache-2.0；权重 MiniMax H3 Community License，排除欧盟/英国/韩国/美国，达到大型企业营收门槛需另行授权。</span><span data-en="">Code Apache-2.0; weights use the MiniMax H3 Community License, excluding the EU, UK, South Korea and United States; separate permission above its large-company revenue threshold.</span></p>
-<p><span data-zh="">开源不等于可商用：GPL / AGPL 有传染性；代码许可、模型许可、生成内容许可要分开看。上线前读仓库 LICENSE 与模型卡，必要时让法务确认。</span><span data-en="">Open source is not automatically commercial-use friendly: GPL / AGPL are copyleft; code, model and output licenses are separate. Read the LICENSE and model card before launch, and involve legal when needed.</span></p>
-<h2><span data-zh="">替代与相邻</span><span data-en="">Alternatives and neighbors</span></h2>
-<p><span data-zh="">暂无同场景替代卡。</span><span data-en="">No alternative cards in this scene yet.</span></p>
-<h2><span data-zh="">下一步</span><span data-en="">Next steps</span></h2>
-<ul>
-<li><span data-zh="">打开 GitHub，先读 README、LICENSE、最近 release 与 issue。</span><span data-en="">Open GitHub and read the README, LICENSE, latest release and issues first.</span></li>
-<li><span data-zh="">按“部署依赖 / 显存 / 数据 / 网络 / 权限”列一张上手清单。</span><span data-en="">Make an onboarding checklist for deployment dependencies, VRAM, data, network and permissions.</span></li>
-<li><span data-zh="">用一个小样本跑通，再决定是否进生产；不要直接上生产数据。</span><span data-en="">Run a small sample first, then decide on production; never start with production data.</span></li>
-</ul>
-<p><a class="btn" href="https://github.com/inclusionAI/Duo" rel="noopener" target="_blank"><span data-zh="">GitHub 仓库 ↗</span><span data-en="">GitHub repository ↗</span></a> <a class="btn" href="https://huggingface.co/inclusionAI/Duo-1.2-causal-base" rel="noopener" target="_blank"><span data-zh="">文档 ↗</span><span data-en="">Docs ↗</span></a> <a class="btn" href="../compare.html?ids=duo"><span data-zh="">加入对比</span><span data-en="">Add to compare</span></a></p>
+  <h2><span data-zh>为什么选</span><span data-en>Why choose it</span></h2>
+  <ul><li><span data-zh>Duo 把「边看、边听、边说、边生成」放进同一个模型，是少见的全双工音视频交互开放权重基线。</span><span data-en>Duo puts watching, listening, speaking and generating into one model — a rare open-weight full-duplex audio-video interaction baseline.</span></li><li><span data-zh>4 步蒸馏把权重压到 2.8GB，显著降低实时交互研究的硬件门槛；代码 Apache-2.0 可改推理循环与多模态输入。</span><span data-en>A four-step distill cuts weights to 2.8GB, lowering hardware needs for real-time interaction research; Apache-2.0 code lets teams change the inference loop and multimodal inputs.</span></li></ul>
+  <h2><span data-zh>不适合</span><span data-en>Not for</span></h2>
+  <p class="warn"><span data-zh>生产级实时数字人或 SLA：无独立评测，3 小时演示是官方演示；基础版仍需 8 卡参考配置。</span><span data-en>Production real-time avatars or SLAs: no independent evaluation and the three-hour demo is official; the base still needs the eight-GPU reference setup.</span><br><span data-zh>把权重当 OSI 开源：MiniMax H3 Community License 有地域与营收限制，不是 Apache-2.0。</span><span data-en>Treating the weights as OSI open source: the MiniMax H3 Community License has regional and revenue limits and is not Apache-2.0.</span></p>
+  <h2><span data-zh>最小上手</span><span data-en>Minimum setup</span></h2>
+  <ol><li><span data-zh>先在 Hugging Face 阅读 Duo 1.2 权重许可并确认所在地区/机构符合条件，再拉取 2.8GB 四步蒸馏版权重试跑。</span><span data-en>Read the Duo 1.2 weight licence on Hugging Face and confirm your region/organisation qualifies, then fetch the 2.8GB four-step distill for a first run.</span></li><li><span data-zh>按 HF 模型卡的 vLLM-Omni 或 Lite 脚本搭环境；先用官方示例检查视频生成、交错式视觉问答与音视频同步。</span><span data-en>Set up per the model card’s vLLM-Omni or Lite scripts and check video generation, interleaved visual QA and audio-video sync on official examples.</span></li><li><span data-zh>需要基础版时准备 8 卡参考配置；分开测试实时回应、长程一致性与失败边界，不要直接接生产。</span><span data-en>For the base, prepare the eight-GPU reference setup; test live-response, long-horizon consistency and failure boundaries separately before any production use.</span></li></ol>
+  <h2><span data-zh>依赖与成本</span><span data-en>Dependencies and cost</span></h2>
+  <p><span data-zh>Python / PyTorch；vLLM-Omni 或 Lite 脚本；4 步蒸馏约 2.8GB，causal base 154.1GB（8 卡参考配置）。</span><span data-en>Python/PyTorch; vLLM-Omni or Lite scripts; 2.8GB four-step distill or 154.1GB causal base (eight-GPU reference).</span></p>
+  <h2><span data-zh>许可与使用边界</span><span data-en>License and usage boundaries</span></h2>
+  <p><span data-zh>代码 Apache-2.0；权重 MiniMax H3 Community License，排除欧盟/英国/韩国/美国，达到大型企业营收门槛需另行授权。</span><span data-en>Code Apache-2.0; weights use the MiniMax H3 Community License, excluding the EU, UK, South Korea and United States; separate permission above its large-company revenue threshold.</span></p>
+  <p><span data-zh>开源不等于可商用：GPL / AGPL 有传染性；代码许可、模型许可、生成内容许可要分开看。上线前读仓库 LICENSE 与模型卡，必要时让法务确认。</span><span data-en>Open source is not automatically commercial-use friendly: GPL / AGPL are copyleft; code, model and output licenses are separate. Read the LICENSE and model card before launch, and involve legal when needed.</span></p>
+  <h2><span data-zh>替代与相邻</span><span data-en>Alternatives and neighbors</span></h2>
+  <p><span data-zh>暂无同场景替代卡。</span><span data-en>No alternative cards in this scene yet.</span></p>
+  <h2><span data-zh>下一步</span><span data-en>Next steps</span></h2>
+  <ul>
+    <li><span data-zh>打开 GitHub，先读 README、LICENSE、最近 release 与 issue。</span><span data-en>Open GitHub and read the README, LICENSE, latest release and issues first.</span></li>
+    <li><span data-zh>按“部署依赖 / 显存 / 数据 / 网络 / 权限”列一张上手清单。</span><span data-en>Make an onboarding checklist for deployment dependencies, VRAM, data, network and permissions.</span></li>
+    <li><span data-zh>用一个小样本跑通，再决定是否进生产；不要直接上生产数据。</span><span data-en>Run a small sample first, then decide on production; never start with production data.</span></li>
+  </ul>
+  <p><a class="btn" href="https://github.com/inclusionAI/Duo" target="_blank" rel="noopener"><span data-zh>GitHub 仓库 ↗</span><span data-en>GitHub repository ↗</span></a> <a class="btn" href="https://huggingface.co/inclusionAI/Duo-1.2-causal-base" target="_blank" rel="noopener"><span data-zh>文档 ↗</span><span data-en>Docs ↗</span></a> <a class="btn" href="../compare.html?ids=duo"><span data-zh>加入对比</span><span data-en>Add to compare</span></a></p>
 </div>
-<div class="note"><span data-zh="">快照口径：stars / forks / language / license / pushed_at 来自 GitHub API 2026-11-20 快照；之后的变化没有回写。标签与“适合 / 不适合”是编辑判断，不是 GitHub 元数据。</span><span data-en="">Snapshot: stars / forks / language / license / pushed_at come from the GitHub API snapshot on 2026-11-20; later changes are not written back. Tags and “fit / not fit” are editorial judgments, not GitHub metadata.</span></div>
-<div class="note"><span data-zh="">不背书：本站只做索引与风险提示，不审计代码、不保证安全、不替你做许可判断。仓库脚本与模型权重请自行审查。</span><span data-en="">No endorsement: this site only indexes and flags risks; it does not audit code, guarantee security or make license decisions for you. Review repository scripts and model weights yourself.</span></div>
+<div class="note"><span data-zh>快照口径：stars / forks / language / license / pushed_at 来自 GitHub API 2026-11-20 快照；之后的变化没有回写。标签与“适合 / 不适合”是编辑判断，不是 GitHub 元数据。</span><span data-en>Snapshot: stars / forks / language / license / pushed_at come from the GitHub API snapshot on 2026-11-20; later changes are not written back. Tags and “fit / not fit” are editorial judgments, not GitHub metadata.</span></div>
+<div class="note"><span data-zh>不背书：本站只做索引与风险提示，不审计代码、不保证安全、不替你做许可判断。仓库脚本与模型权重请自行审查。</span><span data-en>No endorsement: this site only indexes and flags risks; it does not audit code, guarantee security or make license decisions for you. Review repository scripts and model weights yourself.</span></div>
 </div>
-</main>
-<footer class="site-footer foot-single">
-<div class="container foot-line">
-<div class="foot-brand">
-<span class="foot-brand-main">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
-</span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
-</div>
-<nav class="foot-sites" aria-label="Footer site links">
+  </main>
+  <footer class="site-footer foot-single">
+    <div class="container foot-line">
+      <div class="foot-brand">
+        <span class="foot-brand-main">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
+        </span><span class="sep foot-brand-sep" aria-hidden="true">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
+      </div>
+      <nav class="foot-sites" aria-label="Footer site links">
         <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
@@ -144,12 +146,12 @@
         <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
       </nav>
-<nav aria-label="Legal and privacy" class="foot-legal">
-<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a>
-</nav>
-</div>
-</footer>
+      <nav class="foot-legal" aria-label="Legal and privacy">
+        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a>
+      </nav>
+    </div>
+  </footer>
 <nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
     <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
     <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
