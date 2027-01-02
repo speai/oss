@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>2027 开源增补：Meta-Infer 与 SkyCUA | 开源站</title>
+<meta content="2027 开年开源增补：是石科技 Meta-Infer PCIe 长上下文推理引擎，以及 SkyCUA 开放 27B 权重与数据。" name="description"/>
+<link href="https://oss.specul.com/2027.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="2026 开源库增补 | 开源 AI 工具库" property="og:site_name"/>
+<meta content="https://oss.specul.com/2027.html" property="og:url"/>
+<meta content="2027 开源增补：Meta-Infer 与 SkyCUA | 开源站" property="og:title"/>
+<meta content="2027 开年开源增补：是石科技 Meta-Infer PCIe 长上下文推理引擎，以及 SkyCUA 开放 27B 权重与数据。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#FFF8EC" media="(prefers-color-scheme: light)" name="theme-color"/><meta content="#17100D" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
+<script defer="" src="brand.js?v=4d7fe45087a6"></script>
+<link href="brand.css?v=4d7fe45087a6" rel="stylesheet"/>
+<link href="site.css?v=376d37211798" rel="stylesheet"/>
+<link href="/u26.css?v=d695da537a16" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"2027 开源增补：Meta-Infer 与 SkyCUA | 开源站","description":"2027 开年开源增补：是石科技 Meta-Infer PCIe 长上下文推理引擎，以及 SkyCUA 开放 27B 权重与数据。","url":"https://oss.specul.com/2027.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"OSS","url":"https://specul.com/"}}</script>
+
+<link href="lazy-list.css?v=461656db8e43" rel="stylesheet"/>
+<link href="https://oss.specul.com/2027.html" hreflang="zh-CN" rel="alternate"/><link href="https://oss.specul.com/en/2027.html" hreflang="en" rel="alternate"/><link href="https://oss.specul.com/2027.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=e77f474b249f"/>
+</head>
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav class="nav-links" aria-label="站点导航">
+        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
+        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
+        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
+        <a href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a>
+        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
+        <a href="https://oss.specul.com/" aria-current="page"><span data-zh>开源库</span><span data-en>OSS</span></a>
+        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
+        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
+      </nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/2027.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/" aria-current="page"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
+<section class="u26-hero"><div class="container">
+<p class="u26-kicker">开源 · 2027 开年增补 · 2026-12-31 至 2027-01-01</p>
+<h1 class="u26-h1">2027 开年开源：PCIe 长上下文推理引擎与开放 Computer-Use 权重</h1>
+<p class="u26-lede">一件是面向 PCIe GPU 的 Apache-2.0 推理引擎，一件是把 27B Computer-Use Agent 权重、代码和数据一并开放的 SkyCUA；都附许可与性能口径边界。</p>
+<p class="u26-note">本页为 2027 年首批增补，含 2026-12-30 至 2026-12-31 的跨年发布；2026 年度增补见 <a href="2026.html">2026 增补</a>。参数、许可与基准均取官方或公开一手来源，本站不做排名，也不把厂商自评当实测。</p>
+</div></section>
+<section class="u26-section"><div class="container">
+<div class="u26-grid" data-show-all="">
+<article class="u26-card" id="meta-infer">
+<div class="u26-meta"><span class="u26-badge">2027-01-01</span><span class="u26-tag"><span data-zh="">推理引擎</span><span data-en="">Inference engine</span></span></div>
+<h2><span data-zh="">是石科技开源 Meta-Infer：面向 PCIe GPU 长上下文的 Apache-2.0 推理引擎</span><span data-en="">Meta-Stone open-sources Meta-Infer: an Apache-2.0 inference engine for long context on PCIe GPUs</span></h2>
+<p class="u26-p"><span data-zh="">是石科技开源 Meta-Infer 推理引擎，面向 PCIe 互联 GPU 的长上下文负载，主打低比特计算、量化通信与 KV cache 分级卸载；仓库以 Apache-2.0 发布，官方称包含 559 处生产补丁。其对比 SGLang v1.0.1 的「近 10 倍」来自未满足全部 QoS 指标的吞吐测试，不能直接当作同等服务质量下的加速比。</span><span data-en="">Meta-Stone open-sourced Meta-Infer, an inference engine for long-context workloads on PCIe-connected GPUs, focused on low-bit computation, quantised communication and tiered KV-cache offloading. The repository is Apache-2.0 and the company says it contains 559 production patches. Its “nearly 10×” comparison with SGLang v1.0.1 comes from throughput tests that did not meet all QoS targets and should not be read as an equal-quality speedup.</span></p>
+<dl class="u26-dl"><dt><span data-zh="">定位</span><span data-en="">Focus</span></dt><dd><span data-zh="">面向 PCIe 互联 GPU 的长上下文 LLM 推理引擎，硬件感知调度</span><span data-en="">Hardware-aware LLM inference engine for long-context workloads on PCIe-connected GPUs</span></dd><dt><span data-zh="">关键技术</span><span data-en="">Techniques</span></dt><dd><span data-zh="">低比特计算、量化通信、KV cache 优化与分级卸载</span><span data-en="">Low-bit computation, quantised communication, KV-cache optimisation and tiered offloading</span></dd><dt><span data-zh="">许可与规模</span><span data-en="">Licence and scope</span></dt><dd><span data-zh="">Apache-2.0；官方称含 559 处生产补丁</span><span data-en="">Apache-2.0; the company says it contains 559 production patches</span></dd><dt><span data-zh="">对比口径</span><span data-en="">Comparison caveat</span></dt><dd><span data-zh="">“近 10 倍”来自与 SGLang v1.0.1 对照中未满足全部 QoS 指标的吞吐测试</span><span data-en="">The “nearly 10×” figure comes from throughput tests against SGLang v1.0.1 that did not meet all QoS targets</span></dd></dl>
+<div class="u26-block"><b><span data-zh="">为什么值得看</span><span data-en="">Why it matters</span></b><p><span data-zh="">很多团队的长上下文推理卡在 PCIe 多卡通信与 KV cache 容量上，而不是单卡算力；一个专门优化 PCIe 通信与 KV 分层的引擎切中了常见部署痛点，且 Apache-2.0 许可便于评估与二次开发。</span><span data-en="">Many long-context deployments are limited by PCIe multi-GPU communication and KV-cache capacity rather than single-GPU compute; an engine focused on PCIe communication and KV tiering addresses a common bottleneck, and Apache-2.0 makes evaluation and derivative work easier.</span></p></div>
+<div class="u26-block u26-boundary"><b><span data-zh="">边界 / 它没主张什么</span><span data-en="">Boundary / what it does not claim</span></b><p><span data-zh="">“近 10 倍”并非同等 QoS 下的结果：报道明确指出该吞吐测试未满足全部服务质量指标，不能当作与 SGLang 同质量对比；559 处补丁与性能均为厂商口径，未见第三方独立复现。实际收益取决于 GPU 型号、PCIe 拓扑、模型大小与上下文长度，部署前应按自己的工作负载复核。</span><span data-en="">The “nearly 10×” figure is not an equal-QoS result: the report says the throughput test missed some service-quality targets and cannot be treated as a like-for-like comparison with SGLang. Patch count and performance are vendor-reported with no independent reproduction. Gains depend on GPU model, PCIe topology, model size and context length, so validate against your own workload.</span></p></div>
+<p class="u26-src"><span data-zh="">来源：</span><span data-en="">Sources: </span><a href="https://github.com/Meta-Stone-AI/Meta-Infer" rel="noopener" target="_blank"><span data-zh="">GitHub 仓库</span><span data-en="">GitHub repository</span></a> · <a href="https://www.qbitai.com/2027/01/520603.html" rel="noopener" target="_blank"><span data-zh="">量子位报道</span><span data-en="">量子位 report</span></a> · <a href="https://specul.com/news/meta-infer.html" rel="noopener" target="_blank"><span data-zh="">新闻详情</span><span data-en="">Full story</span></a></p>
+</article>
+<article class="u26-card" id="skycua">
+<div class="u26-meta"><span class="u26-badge">2026-12-31</span><span class="u26-tag"><span data-zh="">开放权重</span><span data-en="">Open weights</span></span></div>
+<h2><span data-zh="">SkyCUA 开放 27B 权重：双速架构把实时 Computer-Use 的前向次数压下来</span><span data-en="">SkyCUA releases 27B weights: a dual-speed architecture to cut forward passes in real-time computer use</span></h2>
+<p class="u26-p"><span data-zh="">SkyCUA 提出双速 Computer-Use Agent 框架：冻结的主干上同时学习快速动作预测与显式推理，前者一次前向直接预测点击，困难步骤再交给慢速教师出计划。论文称平均模型时间加速 4.33 倍、WebArena-282 达 62.77%、OSWorld-50 达 65.62%；代码、权重与数据以 Apache-2.0 发布。</span><span data-en="">SkyCUA proposes a dual-speed computer-use agent framework: on one frozen backbone it learns fast direct action prediction alongside explicit reasoning, predicting clicks in one forward pass and routing hard steps to a slow teacher for a short plan. The paper reports a 4.33× average model-time speedup, 62.77% on WebArena-282 and 65.62% on OSWorld-50; code, weights and data are released under Apache-2.0.</span></p>
+<dl class="u26-dl"><dt><span data-zh="">架构</span><span data-en="">Architecture</span></dt><dd><span data-zh="">快慢双速共享冻结主干：快速策略单次前向预测点击，困难步骤路由给慢速教师并留下计划</span><span data-en="">Two-speed design on a shared frozen backbone: a fast policy predicts clicks in one forward pass; hard steps route to a slow teacher that leaves a plan</span></dd><dt><span data-zh="">效率与分数</span><span data-en="">Speed and scores</span></dt><dd><span data-zh="">论文称平均模型时间加速 4.33×；WebArena-282 62.77%、OSWorld-50 65.62%</span><span data-en="">Paper reports 4.33× average model-time speedup; 62.77% on WebArena-282 and 65.62% on OSWorld-50</span></dd><dt><span data-zh="">规模与开放</span><span data-en="">Size and release</span></dt><dd><span data-zh="">27B 权重已放出；代码、权重与数据采用 Apache-2.0</span><span data-en="">27B weights released; code, weights and data under Apache-2.0</span></dd><dt><span data-zh="">发布</span><span data-en="">Release</span></dt><dd><span data-zh="">论文 2026-12-30 提交，权重 2026-12-31 放出</span><span data-en="">Paper submitted 30 December 2026; weights released 31 December 2026</span></dd></dl>
+<div class="u26-block"><b><span data-zh="">为什么值得看</span><span data-en="">Why it matters</span></b><p><span data-zh="">Computer-Use Agent 的瓶颈常常不是不会点，而是每步都先写长推理链导致太慢；SkyCUA 用「简单步骤快速动作、困难步骤慢想」的路由，把延迟与推理能力拆开处理，对实时操作类 Agent 很有参考价值。</span><span data-en="">The bottleneck for computer-use agents is often not knowing where to click but writing a long reasoning trace before every action; SkyCUA routes easy steps to fast actions and hard steps to slow reasoning, separating latency from reasoning capacity — a useful pattern for real-time agents.</span></p></div>
+<div class="u26-block u26-boundary"><b><span data-zh="">边界 / 它没主张什么</span><span data-en="">Boundary / what it does not claim</span></b><p><span data-zh="">论文称 SkyCUA 在 WebArena-282 上超过 OpenAI Computer-Use v2.5（62.77% vs 62.57%）、OSWorld-50 为 65.62%，4.33× 为平均模型时间加速，均为作者口径，未见独立复现；权重为 27B 级，官方标注需 Linux x86-64 与 CUDA，演示与部署前应核对具体显存与依赖。</span><span data-en="">The paper reports SkyCUA edging OpenAI Computer-Use v2.5 on WebArena-282 (62.77% vs 62.57%) and 65.62% on OSWorld-50, with a 4.33× average model-time speedup; all are author-reported and not independently reproduced. The weights are 27B-class and the release lists Linux x86-64 with CUDA, so check VRAM and dependencies before deployment.</span></p></div>
+<p class="u26-src"><span data-zh="">来源：</span><span data-en="">Sources: </span><a href="https://arxiv.org/abs/2612.48821" rel="noopener" target="_blank"><span data-zh="">arXiv 论文</span><span data-en="">arXiv paper</span></a> · <a href="https://github.com/Accio-org/SkyCUA" rel="noopener" target="_blank"><span data-zh="">GitHub 仓库</span><span data-en="">GitHub repository</span></a> · <a href="https://huggingface.co/Accio-Lab/SkyCUA-27B" rel="noopener" target="_blank"><span data-zh="">Hugging Face 模型卡（SkyCUA-27B）</span><span data-en="">Hugging Face model card (SkyCUA-27B)</span></a> · <a href="https://huggingface.co/datasets/Accio-Lab/SkyCUA-Data" rel="noopener" target="_blank"><span data-zh="">Hugging Face 数据集（SkyCUA-Data）</span><span data-en="">Hugging Face dataset (SkyCUA-Data)</span></a> · <a href="https://specul.com/news/skycua.html" rel="noopener" target="_blank"><span data-zh="">新闻详情</span><span data-en="">Full story</span></a></p>
+</article>
+</div>
+<p class="u26-note"><b>下一步：</b><a href="index.html">回到开源站看全部条目</a> → <a href="2026.html">看 2026 增补</a></p>
+</div></section>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
+      </nav>
+<nav aria-label="Legal and privacy" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a>
+</nav>
+</div>
+</footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
+    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
+    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
+    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
+    <a href="https://models.specul.com/"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" data-current="true" data-ui-aria-label-zh="更多（当前栏目在菜单内）" data-ui-aria-label-en="More (current section is in this menu)"><span class="ti" aria-hidden="true">⋯</span><span data-zh>更多</span><span data-en>More</span></button>
+</nav>
+<script defer="" src="lazy-list.js?v=3c72320d17e7"></script>
+</body>
+</html>
