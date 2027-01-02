@@ -13,7 +13,7 @@
 <meta content="Ten AI engineering scenes with representative GitHub repos, rising samples and a filterable list; stars show attention, not quality or fit." property="og:description"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="zh_CN" property="og:locale:alternate"/>
-<meta content="#FFF8EC" name="theme-color" media="(prefers-color-scheme: light)"/><meta content="#17100D" name="theme-color" media="(prefers-color-scheme: dark)"/>
+<meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
@@ -102,53 +102,53 @@
 </section>
 <section class="rd-section">
 <div class="rd-head"><h2 class="rd-h2">Pick a scene first</h2><p class="rd-note">Click a scene card to filter samples below</p></div>
-<div class="rd-scene-grid" id="rdGhScenes"><button aria-label="Filter Agent Frameworks &amp; Orchestration" class="rd-scene-card" data-rd-scene="agent-frameworks" style="--c:#2453f0" type="button">
-<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M26 14c-8 0-10 4-10 10v8c0 4-3 6-6 6 3 0 6 2 6 6v8c0 6 2 10 10 10M46 14c8 0 10 4 10 10v8c0 4 3 6 6 6-3 0-6 2-6 6v8c0 6-2 10-10 10" fill="none" stroke="#2453f0" stroke-linecap="round" stroke-width="4"></path></svg>
+<div class="rd-scene-grid" id="rdGhScenes"><button aria-label="Filter Agent Frameworks &amp; Orchestration" class="rd-scene-card" data-rd-scene="agent-frameworks" style="--c:#2F9BD0" type="button">
+<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M26 14c-8 0-10 4-10 10v8c0 4-3 6-6 6 3 0 6 2 6 6v8c0 6 2 10 10 10M46 14c8 0 10 4 10 10v8c0 4 3 6 6 6-3 0-6 2-6 6v8c0 6-2 10-10 10" fill="none" stroke="#2F9BD0" stroke-linecap="round" stroke-width="4"></path></svg>
 <span aria-hidden="true" class="rd-ico">01</span>
 <h3>Agent Frameworks &amp; Orchestration</h3><p>Wire models, tools, state an…</p>
 <span class="rd-count">13 samples</span>
-</button><button aria-label="Filter RAG &amp; Knowledge Bases" class="rd-scene-card" data-rd-scene="rag-knowledge" style="--c:#25937a" type="button">
-<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><ellipse cx="36" cy="22" fill="none" rx="22" ry="8" stroke="#25937a" stroke-width="4"></ellipse><path d="M14 22v14c0 4.4 9.8 8 22 8s22-3.6 22-8V22M14 36v14c0 4.4 9.8 8 22 8s22-3.6 22-8V36" fill="none" stroke="#25937a" stroke-width="4"></path></svg>
+</button><button aria-label="Filter RAG &amp; Knowledge Bases" class="rd-scene-card" data-rd-scene="rag-knowledge" style="--c:#3FAE5E" type="button">
+<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><ellipse cx="36" cy="22" fill="none" rx="22" ry="8" stroke="#3FAE5E" stroke-width="4"></ellipse><path d="M14 22v14c0 4.4 9.8 8 22 8s22-3.6 22-8V22M14 36v14c0 4.4 9.8 8 22 8s22-3.6 22-8V36" fill="none" stroke="#3FAE5E" stroke-width="4"></path></svg>
 <span aria-hidden="true" class="rd-ico">02</span>
 <h3>RAG &amp; Knowledge Bases</h3><p>Retrieval quality depends on…</p>
 <span class="rd-count">2 samples</span>
-</button><button aria-label="Filter Local Inference &amp; Serving" class="rd-scene-card" data-rd-scene="local-inference" style="--c:#8a5cf6" type="button">
-<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><rect fill="#8a5cf6" height="22" rx="2" width="10" x="12" y="38"></rect><rect fill="#8a5cf6" fill-opacity=".7" height="34" rx="2" width="10" x="28" y="26"></rect><rect fill="#8a5cf6" fill-opacity=".45" height="46" rx="2" width="10" x="44" y="14"></rect></svg>
+</button><button aria-label="Filter Local Inference &amp; Serving" class="rd-scene-card" data-rd-scene="local-inference" style="--c:#8B6CF6" type="button">
+<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><rect fill="#8B6CF6" height="22" rx="2" width="10" x="12" y="38"></rect><rect fill="#8B6CF6" fill-opacity=".7" height="34" rx="2" width="10" x="28" y="26"></rect><rect fill="#8B6CF6" fill-opacity=".45" height="46" rx="2" width="10" x="44" y="14"></rect></svg>
 <span aria-hidden="true" class="rd-ico">03</span>
 <h3>Local Inference &amp; Serving</h3><p>Run models on hardware you c…</p>
 <span class="rd-count">4 samples</span>
-</button><button aria-label="Filter Multimodal, Image &amp; Video" class="rd-scene-card" data-rd-scene="multimodal-visual" style="--c:#e85d3f" type="button">
-<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M36 10l26 26-26 26L10 36z" fill="none" stroke="#e85d3f" stroke-width="4"></path><path d="M36 23l13 13-13 13-13-13z" fill="#e85d3f" fill-opacity=".25"></path></svg>
+</button><button aria-label="Filter Multimodal, Image &amp; Video" class="rd-scene-card" data-rd-scene="multimodal-visual" style="--c:#FF6B5E" type="button">
+<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M36 10l26 26-26 26L10 36z" fill="none" stroke="#FF6B5E" stroke-width="4"></path><path d="M36 23l13 13-13 13-13-13z" fill="#FF6B5E" fill-opacity=".25"></path></svg>
 <span aria-hidden="true" class="rd-ico">04</span>
 <h3>Multimodal, Image &amp; Video</h3><p>Generate and edit images or …</p>
 <span class="rd-count">4 samples</span>
-</button><button aria-label="Filter Speech &amp; Audio" class="rd-scene-card" data-rd-scene="speech-audio" style="--c:#d97706" type="button">
-<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M8 26c8-10 16-10 24 0s16 10 24 0 16-10 24 0M8 44c8-10 16-10 24 0s16 10 24 0 16-10 24 0" fill="none" stroke="#d97706" stroke-linecap="round" stroke-width="4"></path></svg>
+</button><button aria-label="Filter Speech &amp; Audio" class="rd-scene-card" data-rd-scene="speech-audio" style="--c:#E8941A" type="button">
+<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M8 26c8-10 16-10 24 0s16 10 24 0 16-10 24 0M8 44c8-10 16-10 24 0s16 10 24 0 16-10 24 0" fill="none" stroke="#E8941A" stroke-linecap="round" stroke-width="4"></path></svg>
 <span aria-hidden="true" class="rd-ico">05</span>
 <h3>Speech &amp; Audio</h3><p>Transcribe, synthesise and s…</p>
 <span class="rd-count">3 samples</span>
-</button><button aria-label="Filter Evaluation &amp; Observability" class="rd-scene-card" data-rd-scene="eval-observability" style="--c:#0e7490" type="button">
-<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><circle cx="34" cy="34" fill="none" r="19" stroke="#0e7490" stroke-width="5"></circle><line stroke="#0e7490" stroke-linecap="round" stroke-width="6" x1="48" x2="63" y1="48" y2="63"></line></svg>
+</button><button aria-label="Filter Evaluation &amp; Observability" class="rd-scene-card" data-rd-scene="eval-observability" style="--c:#2BB3A3" type="button">
+<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><circle cx="34" cy="34" fill="none" r="19" stroke="#2BB3A3" stroke-width="5"></circle><line stroke="#2BB3A3" stroke-linecap="round" stroke-width="6" x1="48" x2="63" y1="48" y2="63"></line></svg>
 <span aria-hidden="true" class="rd-ico">06</span>
 <h3>Evaluation &amp; Observability</h3><p>Measure quality and trace fa…</p>
 <span class="rd-count">2 samples</span>
-</button><button aria-label="Filter Training &amp; Fine-tuning" class="rd-scene-card" data-rd-scene="training-finetune" style="--c:#1f6feb" type="button">
-<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M36 8l7 20 20 7-20 7-7 20-7-20-20-7 20-7z" fill="none" stroke="#1f6feb" stroke-linejoin="round" stroke-width="4"></path><circle cx="36" cy="35" fill="#1f6feb" fill-opacity=".4" r="5"></circle></svg>
+</button><button aria-label="Filter Training &amp; Fine-tuning" class="rd-scene-card" data-rd-scene="training-finetune" style="--c:#4C7FE8" type="button">
+<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M36 8l7 20 20 7-20 7-7 20-7-20-20-7 20-7z" fill="none" stroke="#4C7FE8" stroke-linejoin="round" stroke-width="4"></path><circle cx="36" cy="35" fill="#4C7FE8" fill-opacity=".4" r="5"></circle></svg>
 <span aria-hidden="true" class="rd-ico">07</span>
 <h3>Training &amp; Fine-tuning</h3><p>Turn a base model into your …</p>
 <span class="rd-count">2 samples</span>
-</button><button aria-label="Filter Data Curation, Labelling &amp; Synthetic Data" class="rd-scene-card" data-rd-scene="data-curation" style="--c:#b45309" type="button">
-<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M16 20h22l18 18v14H16z" fill="none" stroke="#b45309" stroke-linejoin="round" stroke-width="4"></path><path d="M38 20v18h18" fill="none" stroke="#b45309" stroke-width="4"></path></svg>
+</button><button aria-label="Filter Data Curation, Labelling &amp; Synthetic Data" class="rd-scene-card" data-rd-scene="data-curation" style="--c:#C97A12" type="button">
+<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M16 20h22l18 18v14H16z" fill="none" stroke="#C97A12" stroke-linejoin="round" stroke-width="4"></path><path d="M38 20v18h18" fill="none" stroke="#C97A12" stroke-width="4"></path></svg>
 <span aria-hidden="true" class="rd-ico">08</span>
 <h3>Data Curation, Labelling &amp; Synthetic Data</h3><p>Cleaning, deduplication, lab…</p>
 <span class="rd-count">0 samples</span>
-</button><button aria-label="Filter Safety, Guardrails &amp; Governance" class="rd-scene-card" data-rd-scene="safety-governance" style="--c:#c73434" type="button">
-<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M36 9l22 8v16c0 15-9 24-22 30-13-6-22-15-22-30V17z" fill="none" stroke="#c73434" stroke-width="4"></path><path d="M25 36l8 8 15-16" fill="none" stroke="#c73434" stroke-linecap="round" stroke-width="4"></path></svg>
+</button><button aria-label="Filter Safety, Guardrails &amp; Governance" class="rd-scene-card" data-rd-scene="safety-governance" style="--c:#D6453A" type="button">
+<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M36 9l22 8v16c0 15-9 24-22 30-13-6-22-15-22-30V17z" fill="none" stroke="#D6453A" stroke-width="4"></path><path d="M25 36l8 8 15-16" fill="none" stroke="#D6453A" stroke-linecap="round" stroke-width="4"></path></svg>
 <span aria-hidden="true" class="rd-ico">09</span>
 <h3>Safety, Guardrails &amp; Governance</h3><p>Turn safety from prompt word…</p>
 <span class="rd-count">0 samples</span>
-</button><button aria-label="Filter Embodied AI, Robotics &amp; Simulation" class="rd-scene-card" data-rd-scene="embodied" style="--c:#575043" type="button">
-<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><rect fill="none" height="30" rx="8" stroke="#575043" stroke-width="4" width="36" x="18" y="22"></rect><circle cx="29" cy="36" fill="#575043" r="3"></circle><circle cx="43" cy="36" fill="#575043" r="3"></circle><path d="M36 22V12M28 52v6M44 52v6" stroke="#575043" stroke-linecap="round" stroke-width="4"></path></svg>
+</button><button aria-label="Filter Embodied AI, Robotics &amp; Simulation" class="rd-scene-card" data-rd-scene="embodied" style="--c:#8B6F5E" type="button">
+<svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><rect fill="none" height="30" rx="8" stroke="#8B6F5E" stroke-width="4" width="36" x="18" y="22"></rect><circle cx="29" cy="36" fill="#8B6F5E" r="3"></circle><circle cx="43" cy="36" fill="#8B6F5E" r="3"></circle><path d="M36 22V12M28 52v6M44 52v6" stroke="#8B6F5E" stroke-linecap="round" stroke-width="4"></path></svg>
 <span aria-hidden="true" class="rd-ico">10</span>
 <h3>Embodied AI, Robotics &amp; Simulation</h3><p>From VLA foundation models t…</p>
 <span class="rd-count">1 samples</span>
